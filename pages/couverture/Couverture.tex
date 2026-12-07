@@ -1,4 +1,3 @@
-
 % !TeX root = ../../main.tex
 
 % ==========================================
@@ -6,107 +5,74 @@
 % ==========================================
 
 \begin{titlepage}
+\thispagestyle{empty}
 
-    \centering
+% Logos : INSI (gauche) et PHAOS (droite)
+\begin{center}
+	\begin{minipage}{0.45\textwidth}
+		\centering
+		\includegraphics[width=4cm]{pages/couverture/insi.png}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.45\textwidth}
+		\centering
+		\includegraphics[width=4cm]{logo/logo_phaos.jpeg}
+	\end{minipage}
+\end{center}
 
-    % Logo de l'établissement
-    \includegraphics[width=4cm]{pages/couverture/insi.png}
+\begin{center}
+	\textbf{\large INSI UNIVERSITY} \\[-0.1cm]
+	\noindent\makebox[\linewidth]{\texttt{\_ \_ \_ \_ \_ \_ \_ \_ \_ \_}}
 
-    \vspace{0.5cm}
+	\textbf{\large INSTITUT NATIONAL SUPÉRIEUR D'INFORMATIQUE} \\[0.8cm]
 
-    \Large
+	\textbf{\normalsize MÉMOIRE DE PROJET EN VUE DE L'OBTENTION DE LA LICENCE EN INFORMATIQUE} \\[0.4cm]
 
-    \textbf{INSI UNIVERSITY}\\
+	\begin{tabular}{r @{ : } l}
+		\textbf{\textit{Domaine}} & Sciences et Technologies \\
+		\textbf{\textit{Mention}} & Informatique \\
+		\textbf{\textit{Parcours}} & Génie Logiciel \\
+	\end{tabular}
 
-    \vspace{-0.2cm}
+	\vspace{0.4cm}
 
-    % Ligne décorative
-    \begin{tikzpicture}
-        \draw[dashed] (0,0) -- (5,0);
-    \end{tikzpicture}
+	Présenté par : \\
 
-    \vspace{0.2cm}
+	\textbf{Madame ANDRIAMANORO Zinasoa Fiderana}
 
-    \textbf{INSTITUT NATIONAL SUPÉRIEUR D'INFORMATIQUE}\\[1cm]
+	\vspace{0.4cm}
 
+	% ======================================
+	% TITRE DU PROJET
+	% ======================================
 
-    % Informations académiques
-    \normalsize
+	% Évite toute césure dans le titre
+	\hyphenpenalty=10000
+	\exhyphenpenalty=10000
 
-    \textbf{MÉMOIRE DE PROJET EN VUE DE LA VALIDATION DE LA LICENCE 3}\\[0.5cm]
+	\begin{tikzpicture}
+		\node[fill=blue!26, draw=black, line width=0.5pt, rounded corners=5pt,
+		      text width=0.8\textwidth, align=center, minimum height=4cm,
+		      anchor=north, inner sep=10pt] at (0,0)
+		{\textbf{\Large « CONCEPTION D'UNE PLATEFORME DE SUIVI DES ÉQUIPEMENTS ET PRODUITS JUSQU'À LEUR VENTE, GARANTIE ET SAV (SERVICE APRÈS VENTE) »}};
+	\end{tikzpicture}
 
-    \textbf{\textit{Domaine}} : Sciences et Technologies\\
+	\vspace{0.8cm}
 
-    \textbf{\textit{Mention}} : Informatique\\
+	% ======================================
+	% INFORMATIONS DE SOUTENANCE
+	% ======================================
 
-    \textbf{\textit{Parcours}} : Génie Logiciel\\[0.5cm]
+	Soutenu le --/--/2026, devant la Commission d'Examen composée de : \\[0.5cm]
 
+	\begin{tabular}{r @{}c@{\hspace{0.5em}} l}
+		\textbf{Président du Jury} & : & Monsieur \\
+		\textbf{Encadreur Pédagogique}       & : & Monsieur Rochel\\
+		\textbf{Encadreur Professionnel} & : & Monsieur Tokiniaina RAZANAKOLONA\\
+	\end{tabular}
 
-    % Auteur
-    \textit{Par :}\\[0.2cm]
+	\vfill
 
-    \textbf{Madame ANDRIAMANORO Zinasoa Fiderana}\\[1cm]
-
-
-    % ======================================
-    % TITRE DU PROJET
-    % ======================================
-
-    \begin{tcolorbox}[
-        colback=blue!40!white,
-        colframe=blue!90!black,
-        center upper,
-        boxsep=10pt,
-        arc=6mm,
-        width=\textwidth
-    ]
-
-        \centering
-        \LARGE\bfseries
-
-        CONCEPTION D'UN PLATEFORME DE SUIVI
-        DES ÉQUIPEMENTS ET PRODUITS JUSQU'À
-        LEUR VENTE, GARANTIE ET SAV (service après vente)
-
-    \end{tcolorbox}
-
-
-    \vspace{0.5cm}
-
-
-    % ======================================
-    % INFORMATIONS DE SOUTENANCE
-    % ======================================
-
-    \onehalfspacing
-
-    Soutenu le 21 décembre 2026, devant la commission d'examen
-    composée de :\\[0.3cm]
-
-
-    % Membres du jury
-    \begin{tabular}{@{}l l@{}}
-
-        \textbf{\textit{Président du jury}}
-        & : Monsieur \\
-
-        \textbf{\textit{Examinateur}}
-        & : Monsieur \\
-
-        \textbf{\textit{Directeur de mémoire}}
-        & : Monsieur
-
-    \end{tabular}
-
-
-    % ======================================
-    % ANNÉE UNIVERSITAIRE
-    % ======================================
-
-    \vfill
-
-    \raggedleft
-
-    \textbf{Année universitaire : 2025--2026}
-
+	\hfill \textbf{Année universitaire : 2025--2026}
+\end{center}
 \end{titlepage}
