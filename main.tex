@@ -84,8 +84,17 @@
 % Remerciements
 \input{pages/remerciements/remerciements}
 
-% Sommaire
-\input{pages/sommaire/Sommaire}
+\clearpage
+\phantomsection\addcontentsline{toc}{chapter}{Liste des tableaux}
+\listoftables
+
+\clearpage
+\phantomsection\addcontentsline{toc}{chapter}{Liste des figures}
+\listoffigures
+
+\clearpage
+\setcounter{tocdepth}{1}
+\tableofcontents
 
 % Introduction générale
 \input{pages/introduction/Introduction}

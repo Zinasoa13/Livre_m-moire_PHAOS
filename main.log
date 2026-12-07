@@ -1,9 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.4)  7 DEC 2026 14:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.4)  7 DEC 2026 20:57
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
-**./main.tex
-(main.tex
+**e:/PHAOS/SOUTENANCE/developpement_phaos_trace/boky/main.tex
+(e:/PHAOS/SOUTENANCE/developpement_phaos_trace/boky/main.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (E:\installs\miktex\tex/latex/base\article.cls
@@ -994,7 +995,7 @@ Package hyperref Info: Link coloring ON on input line 73.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
 (pages/couverture/Couverture.tex
-<pages/couverture/insi.png, id=187, 501.875pt x 501.875pt>
+<pages/couverture/insi.png, id=186, 501.875pt x 501.875pt>
 File: pages/couverture/insi.png Graphic file (type png)
 <use pages/couverture/insi.png>
 Package pdftex.def Info: pages/couverture/insi.png  used on input line 13.
@@ -1008,11 +1009,34 @@ been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.82 \newpage
-              [1] (pages/remerciements/remerciements.tex)
-(pages/sommaire/Sommaire.tex [2] [3] [4] [5])
-(pages/introduction/Introduction.tex [6] [7])
-(pages/presentation_insi/PresentationINSI.tex
-<pages/presentation_insi/insi_organigramme.png, id=273, 770.88pt x 578.16pt>
+              [1] (pages/remerciements/remerciements.tex) [2]
+No file main.lot.
+\tf@lot=\write5
+\openout5 = `main.lot'.
+
+[3
+
+]
+No file main.lof.
+\tf@lof=\write6
+\openout6 = `main.lof'.
+
+[4
+
+]
+No file main.toc.
+\tf@toc=\write7
+\openout7 = `main.toc'.
+
+(pages/introduction/Introduction.tex [5
+
+]
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 8.
+
+[6] [7]) (pages/presentation_insi/PresentationINSI.tex
+<pages/presentation_insi/insi_organigramme.png, id=231, 770.88pt x 578.16pt>
 File: pages/presentation_insi/insi_organigramme.png Graphic file (type png)
 <use pages/presentation_insi/insi_organigramme.png>
 Package pdftex.def Info: pages/presentation_insi/insi_organigramme.png  used on
@@ -1724,7 +1748,8 @@ Overfull \hbox (14.0273pt too wide) in alignment at lines 338--354
  []
 
 [24]
-ignored error: Infinite glue shrinkage found in box being split [25] [26]
+pages/developpement/developpement.tex:354: ignored error: Infinite glue shrinka
+ge found in box being split [25] [26]
 Overfull \hbox (3.93237pt too wide) in paragraph at lines 377--378
 []\T1/cmr/bx/n/12 Dolibarr \T1/cmr/m/n/12 reste la ré-fé-rence ad-mi-nis-tra-ti
 ve et com-mer-ciale : ges-tion des Tiers (\T1/cmtt/m/n/12 Responsable
@@ -1897,7 +1922,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 l.556 ...tion{ModÃ©lisation des cas d'utilisation}
                                                    [31]
 <pages/developpement/images/usecase_v2/module-1-generation-et-activation-des-qr
--codes.png, id=425, 1747.52875pt x 732.7375pt>
+-codes.png, id=383, 1747.52875pt x 732.7375pt>
 File: pages/developpement/images/usecase_v2/module-1-generation-et-activation-d
 es-qr-codes.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-1-generation-et-activation-de
@@ -1906,7 +1931,7 @@ Package pdftex.def Info: pages/developpement/images/usecase_v2/module-1-generat
 ion-et-activation-des-qr-codes.png  used on input line 566.
 (pdftex.def)             Requested size: 483.67839pt x 202.80598pt.
 <pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistiques-et-c
-ontrole-inventaire-transferts-livraison.png, id=426, 2071.74pt x 2312.64pt>
+ontrole-inventaire-transferts-livraison.png, id=384, 2071.74pt x 2312.64pt>
 File: pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistiques
 -et-controle-inventaire-transferts-livraison.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistiques-
@@ -1918,7 +1943,7 @@ put line 582.
  [32 <./pages/developpement/images/usecase_v2/module-1-generation-et-activation
 -des-qr-codes.png>]
 <pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie-finale
--ventes-et-distributions.png, id=434, 1741.50626pt x 1206.5075pt>
+-ventes-et-distributions.png, id=392, 1741.50626pt x 1206.5075pt>
 File: pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie-f
 inale-ventes-et-distributions.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie-fi
@@ -1930,7 +1955,7 @@ vements-de-sortie-finale-ventes-et-distributions.png  used on input line 594.
 [33 <./pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistique
 s-et-controle-inventaire-transferts-livraison.png>]
 <pages/developpement/images/usecase_v2/module-3-consultation-des-produits-lots-
-et-historiques.png, id=442, 1632.0975pt x 876.27374pt>
+et-historiques.png, id=400, 1632.0975pt x 876.27374pt>
 File: pages/developpement/images/usecase_v2/module-3-consultation-des-produits-
 lots-et-historiques.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-3-consultation-des-produits-l
@@ -1941,7 +1966,7 @@ ation-des-produits-lots-et-historiques.png  used on input line 606.
  [34 <./pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie
 -finale-ventes-et-distributions.png>]
 <pages/developpement/images/usecase_v2/module-4-tableau-de-bord-kpi-et-cartogra
-phie.png, id=449, 1137.24875pt x 1763.58875pt>
+phie.png, id=407, 1137.24875pt x 1763.58875pt>
 File: pages/developpement/images/usecase_v2/module-4-tableau-de-bord-kpi-et-car
 tographie.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-4-tableau-de-bord-kpi-et-cart
@@ -1958,7 +1983,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 l.628 ...ion des donnÃ©es et diagramme de classes}
                                                    [36 <./pages/developpement/i
 mages/usecase_v2/module-4-tableau-de-bord-kpi-et-cartographie.png>]
-<pages/developpement/images/vue-d-ensemble-des-modules.png, id=463, 1349.04pt x
+<pages/developpement/images/vue-d-ensemble-des-modules.png, id=421, 1349.04pt x
  419.5675pt>
 File: pages/developpement/images/vue-d-ensemble-des-modules.png Graphic file (t
 ype png)
@@ -1966,7 +1991,7 @@ ype png)
 Package pdftex.def Info: pages/developpement/images/vue-d-ensemble-des-modules.
 png  used on input line 636.
 (pdftex.def)             Requested size: 459.5115pt x 142.91354pt.
-<pages/developpement/images/module-identite-et-acces.png, id=464, 1104.125pt x 
+<pages/developpement/images/module-identite-et-acces.png, id=422, 1104.125pt x 
 799.98875pt>
 File: pages/developpement/images/module-identite-et-acces.png Graphic file (typ
 e png)
@@ -1975,7 +2000,7 @@ Package pdftex.def Info: pages/developpement/images/module-identite-et-acces.pn
 g  used on input line 648.
 (pdftex.def)             Requested size: 431.97168pt x 312.98311pt.
  [37 <./pages/developpement/images/vue-d-ensemble-des-modules.png>]
-<pages/developpement/images/module-organisations.png, id=471, 1197.47375pt x 62
+<pages/developpement/images/module-organisations.png, id=429, 1197.47375pt x 62
 8.3475pt>
 File: pages/developpement/images/module-organisations.png Graphic file (type pn
 g)
@@ -1984,7 +2009,7 @@ Package pdftex.def Info: pages/developpement/images/module-organisations.png  u
 sed on input line 660.
 (pdftex.def)             Requested size: 459.50311pt x 241.11395pt.
  [38 <./pages/developpement/images/module-identite-et-acces.png>]
-<pages/developpement/images/module-abonnements.png, id=478, 956.57375pt x 750.8
+<pages/developpement/images/module-abonnements.png, id=436, 956.57375pt x 750.8
 05pt>
 File: pages/developpement/images/module-abonnements.png Graphic file (type png)
 
@@ -1993,7 +2018,7 @@ Package pdftex.def Info: pages/developpement/images/module-abonnements.png  use
 d on input line 672.
 (pdftex.def)             Requested size: 398.76602pt x 312.9874pt.
  [39 <./pages/developpement/images/module-organisations.png>]
-<pages/developpement/images/module-produits-lots-et-codes-qr.png, id=485, 713.6
+<pages/developpement/images/module-produits-lots-et-codes-qr.png, id=443, 713.6
 6624pt x 1351.0475pt>
 File: pages/developpement/images/module-produits-lots-et-codes-qr.png Graphic f
 ile (type png)
@@ -2003,7 +2028,7 @@ es-qr.png  used on input line 684.
 (pdftex.def)             Requested size: 165.32675pt x 312.98146pt.
  [40 <./pages/developpement/images/module-abonnements.png>]
 <pages/developpement/images/module-entrepots-et-controle-d-inventaire.png, id=4
-92, 1326.9575pt x 1154.3125pt>
+50, 1326.9575pt x 1154.3125pt>
 File: pages/developpement/images/module-entrepots-et-controle-d-inventaire.png 
 Graphic file (type png)
 <use pages/developpement/images/module-entrepots-et-controle-d-inventaire.png>
@@ -2011,7 +2036,7 @@ Package pdftex.def Info: pages/developpement/images/module-entrepots-et-control
 e-d-inventaire.png  used on input line 696.
 (pdftex.def)             Requested size: 359.78165pt x 312.97192pt.
  [41 <./pages/developpement/images/module-produits-lots-et-codes-qr.png>]
-<pages/developpement/images/module-commandes-et-expeditions.png, id=499, 834.11
+<pages/developpement/images/module-commandes-et-expeditions.png, id=457, 834.11
 626pt x 816.04875pt>
 File: pages/developpement/images/module-commandes-et-expeditions.png Graphic fi
 le (type png)
@@ -2022,7 +2047,7 @@ ions.png  used on input line 708.
 
 [42 <./pages/developpement/images/module-entrepots-et-controle-d-inventaire.png
 >]
-<pages/developpement/images/module-transferts-entre-entrepots.png, id=507, 456.
+<pages/developpement/images/module-transferts-entre-entrepots.png, id=465, 456.
 70625pt x 841.1425pt>
 File: pages/developpement/images/module-transferts-entre-entrepots.png Graphic 
 file (type png)
@@ -2032,7 +2057,7 @@ repots.png  used on input line 720.
 (pdftex.def)             Requested size: 169.93338pt x 312.97623pt.
  [43 <./pages/developpement/images/module-commandes-et-expeditions.png>]
 <pages/developpement/images/module-distribution-beneficiaires-et-projets.png, i
-d=514, 1540.75626pt x 1252.68pt>
+d=472, 1540.75626pt x 1252.68pt>
 File: pages/developpement/images/module-distribution-beneficiaires-et-projets.p
 ng Graphic file (type png)
 <use pages/developpement/images/module-distribution-beneficiaires-et-projets.pn
@@ -2042,7 +2067,7 @@ iaires-et-projets.png  used on input line 732.
 (pdftex.def)             Requested size: 384.95302pt x 312.97809pt.
 
 [44 <./pages/developpement/images/module-transferts-entre-entrepots.png>]
-<pages/developpement/images/module-alertes-et-anomalies.png, id=521, 1737.49126
+<pages/developpement/images/module-alertes-et-anomalies.png, id=479, 1737.49126
 pt x 592.2125pt>
 File: pages/developpement/images/module-alertes-et-anomalies.png Graphic file (
 type png)
@@ -2053,14 +2078,14 @@ Package pdftex.def Info: pages/developpement/images/module-alertes-et-anomalies
 
 [45 <./pages/developpement/images/module-distribution-beneficiaires-et-projets.
 png> <./pages/developpement/images/module-alertes-et-anomalies.png>]
-<pages/developpement/images/module-audit.png, id=530, 192.72pt x 388.45125pt>
+<pages/developpement/images/module-audit.png, id=488, 192.72pt x 388.45125pt>
 File: pages/developpement/images/module-audit.png Graphic file (type png)
 <use pages/developpement/images/module-audit.png>
 Package pdftex.def Info: pages/developpement/images/module-audit.png  used on i
 nput line 756.
 (pdftex.def)             Requested size: 155.28188pt x 312.99007pt.
 <pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png, id=
-531, 940.51375pt x 609.27625pt>
+489, 940.51375pt x 609.27625pt>
 File: pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png
  Graphic file (type png)
 <use pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png>
@@ -2070,7 +2095,7 @@ buts-conceptuel.png  used on input line 768.
 (pdftex.def)             Requested size: 459.50677pt x 297.67407pt.
  [46 <./pages/developpement/images/module-audit.png>]
 <pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.png, i
-d=538, 682.55pt x 726.715pt>
+d=496, 682.55pt x 726.715pt>
 File: pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.p
 ng Graphic file (type png)
 <use pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.pn
@@ -2093,586 +2118,492 @@ pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
                    \relax 
 l.910 ...prÃ©sentation des outils et technologies}
                                                   
-Underfull \hbox (badness 10000) in paragraph at lines 921--921
-[]|\T1/cmr/m/n/12 Dolibarr (API
+<pages/developpement/technologies/icons/svgviewer-png-output.png, id=524, 27.10
+126pt x 26.0975pt>
+File: pages/developpement/technologies/icons/svgviewer-png-output.png Graphic f
+ile (type png)
+<use pages/developpement/technologies/icons/svgviewer-png-output.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/svgviewer-png-o
+utput.png  used on input line 922.
+(pdftex.def)             Requested size: 53.1921pt x 51.21504pt.
+
+Overfull \hbox (8.99583pt too wide) in paragraph at lines 928--929
+\T1/cmr/m/n/12 pro-jet : l'API, l'ap-pli-ca-tion web et l'ap-pli-ca-tion mo-bil
+e. Le pa-quet \T1/cmtt/m/n/12 apps/packages/shared-types
  []
 
+<pages/developpement/technologies/icons/javascript.png, id=527, 486.31688pt x 4
+86.31688pt>
+File: pages/developpement/technologies/icons/javascript.png Graphic file (type 
+png)
+<use pages/developpement/technologies/icons/javascript.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/javascript.png 
+ used on input line 942.
+(pdftex.def)             Requested size: 51.20947pt x 51.21504pt.
+[51 <./pages/developpement/technologies/icons/svgviewer-png-output.png> <./page
+s/developpement/technologies/icons/javascript.png>]
+<pages/developpement/technologies/icons/icons8-nestjs-logo-48.png, id=542, 48.1
+8pt x 48.18pt>
+File: pages/developpement/technologies/icons/icons8-nestjs-logo-48.png Graphic 
+file (type png)
+<use pages/developpement/technologies/icons/icons8-nestjs-logo-48.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/icons8-nestjs-l
+ogo-48.png  used on input line 964.
+(pdftex.def)             Requested size: 51.21461pt x 51.21504pt.
+<pages/developpement/technologies/icons/react.png, id=545, 428.3202pt x 385.44p
+t>
+File: pages/developpement/technologies/icons/react.png Graphic file (type png)
+<use pages/developpement/technologies/icons/react.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/react.png  used
+ on input line 984.
+(pdftex.def)             Requested size: 56.91228pt x 51.21504pt.
+ [52 <./pages/developpement/technologies/icons/icons8-nestjs-logo-48.png> <./pa
+ges/developpement/technologies/icons/react.png>]
+<pages/developpement/technologies/icons/vite.png, id=558, 261.97874pt x 261.225
+94pt>
+File: pages/developpement/technologies/icons/vite.png Graphic file (type png)
+<use pages/developpement/technologies/icons/vite.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/vite.png  used 
+on input line 1004.
+(pdftex.def)             Requested size: 51.35947pt x 51.21504pt.
+<pages/developpement/technologies/icons/react_native.png, id=561, 428.3202pt x 
+385.44pt>
+File: pages/developpement/technologies/icons/react_native.png Graphic file (typ
+e png)
+<use pages/developpement/technologies/icons/react_native.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/react_native.pn
+g  used on input line 1024.
+(pdftex.def)             Requested size: 56.91228pt x 51.21504pt.
+<pages/developpement/technologies/icons/expo.png, id=562, 128.48pt x 128.48pt>
+File: pages/developpement/technologies/icons/expo.png Graphic file (type png)
+<use pages/developpement/technologies/icons/expo.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/expo.png  used 
+on input line 1026.
+(pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
+ [53 <./pages/developpement/technologies/icons/vite.png> <./pages/developpement
+/technologies/icons/react_native.png> <./pages/developpement/technologies/icons
+/expo.png>]
+<pages/developpement/technologies/icons/zustand.png, id=579, 334.24875pt x 335.
+75438pt>
+File: pages/developpement/technologies/icons/zustand.png Graphic file (type png
+)
+<use pages/developpement/technologies/icons/zustand.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/zustand.png  us
+ed on input line 1046.
+(pdftex.def)             Requested size: 50.98178pt x 51.21504pt.
+<pages/developpement/technologies/icons/typeorm_dark.png, id=582, 128.48pt x 12
+8.48pt>
+File: pages/developpement/technologies/icons/typeorm_dark.png Graphic file (typ
+e png)
+<use pages/developpement/technologies/icons/typeorm_dark.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/typeorm_dark.pn
+g  used on input line 1066.
+(pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
+ [54 <./pages/developpement/technologies/icons/zustand.png> <./pages/developpem
+ent/technologies/icons/typeorm_dark.png>]
+<pages/developpement/technologies/icons/socketio.png, id=596, 451.6875pt x 451.
+6875pt>
+File: pages/developpement/technologies/icons/socketio.png Graphic file (type pn
+g)
+<use pages/developpement/technologies/icons/socketio.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/socketio.png  u
+sed on input line 1086.
+(pdftex.def)             Requested size: 51.20894pt x 51.21504pt.
+<pages/developpement/technologies/icons/postgresql.png, id=599, 128.48pt x 128.
+48pt>
+File: pages/developpement/technologies/icons/postgresql.png Graphic file (type 
+png)
+<use pages/developpement/technologies/icons/postgresql.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/postgresql.png 
+ used on input line 1108.
+(pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
+<pages/developpement/technologies/icons/postgis.png, id=600, 333.49594pt x 316.
+18124pt>
+File: pages/developpement/technologies/icons/postgis.png Graphic file (type png
+)
+<use pages/developpement/technologies/icons/postgis.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/postgis.png  us
+ed on input line 1110.
+(pdftex.def)             Requested size: 54.01688pt x 51.21504pt.
 
-Underfull \hbox (badness 1728) in paragraph at lines 923--923
-[]|\T1/cmr/m/n/12 Node.js (Ex-press /
- []
+[55 <./pages/developpement/technologies/icons/socketio.png> <./pages/developpem
+ent/technologies/icons/postgresql.png> <./pages/developpement/technologies/icon
+s/postgis.png>]
+<pages/developpement/technologies/icons/redis.png, id=616, 128.48pt x 128.48pt>
 
+File: pages/developpement/technologies/icons/redis.png Graphic file (type png)
+<use pages/developpement/technologies/icons/redis.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/redis.png  used
+ on input line 1130.
+(pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
+<pages/developpement/technologies/icons/docker.png, id=619, 128.48pt x 128.48pt
+>
+File: pages/developpement/technologies/icons/docker.png Graphic file (type png)
 
-Underfull \hbox (badness 10000) in paragraph at lines 931--931
-[]|\T1/cmr/m/n/12 React Na-tive (ou
- []
+<use pages/developpement/technologies/icons/docker.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/docker.png  use
+d on input line 1150.
+(pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
+ [56 <./pages/developpement/technologies/icons/redis.png> <./pages/developpemen
+t/technologies/icons/docker.png>]
+<pages/developpement/technologies/icons/pnpm.png, id=632, 180.675pt x 180.675pt
+>
+File: pages/developpement/technologies/icons/pnpm.png Graphic file (type png)
+<use pages/developpement/technologies/icons/pnpm.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/pnpm.png  used 
+on input line 1172.
+(pdftex.def)             Requested size: 51.21446pt x 51.21504pt.
+<pages/developpement/technologies/icons/jest.png, id=635, 513.92pt x 513.92pt>
+File: pages/developpement/technologies/icons/jest.png Graphic file (type png)
+<use pages/developpement/technologies/icons/jest.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/jest.png  used 
+on input line 1192.
+(pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
+<pages/developpement/technologies/icons/dolibarr.png, id=638, 142.28156pt x 140
+.02313pt>
+File: pages/developpement/technologies/icons/dolibarr.png Graphic file (type pn
+g)
+<use pages/developpement/technologies/icons/dolibarr.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/dolibarr.png  u
+sed on input line 1212.
+(pdftex.def)             Requested size: 52.04196pt x 51.21504pt.
+ [57 <./pages/developpement/technologies/icons/pnpm.png> <./pages/developpement
+/technologies/icons/jest.png>]
+<pages/developpement/technologies/icons/mariadb.png, id=651, 128.48pt x 128.48p
+t>
+File: pages/developpement/technologies/icons/mariadb.png Graphic file (type png
+)
+<use pages/developpement/technologies/icons/mariadb.png>
+Package pdftex.def Info: pages/developpement/technologies/icons/mariadb.png  us
+ed on input line 1232.
+(pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
 
-
-Underfull \hbox (badness 3396) in paragraph at lines 931--932
-[]|\T1/cmr/m/n/12 Interfaces Res-pon-sable Stock et Agent
- []
-
-[51]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 2}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.949 ... l'application et architecture technique}
-                                                  
+l.1252 ...l'application et architecture technique}
+                                                   [58 <./pages/developpement/t
+echnologies/icons/dolibarr.png> <./pages/developpement/technologies/icons/maria
+db.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 3}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.989 ...ection{Catalogue et conformitÃ© produits}
+l.1292 ...ction{Catalogue et conformitÃ© produits}
                                                   
-Overfull \hbox (42.43544pt too wide) in paragraph at lines 994--997
-\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Créa-tion des tables \T
-1/cmtt/m/n/12 LotImport \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 id \T1/cmr/m/n/12 UUID,
- \T1/cmtt/m/n/12 nom_fichier\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 empreinte_fichier
- []
-
-
-Overfull \hbox (101.54735pt too wide) in paragraph at lines 994--997
-\T1/cmr/m/n/12 SHA-256, \T1/cmtt/m/n/12 nombre_lignes\T1/cmr/m/n/12 , \T1/cmtt/
-m/n/12 statut\T1/cmr/m/n/12 ), \T1/cmtt/m/n/12 LotProduit \T1/cmr/m/n/12 (\T1/c
-mtt/m/n/12 code_lot\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 id_entreprise_ref\T1/cmr/m/
-n/12 , \T1/cmtt/m/n/12 signature_caracteristiques\T1/cmr/m/n/12 )
- []
-
-
-Underfull \hbox (badness 1424) in paragraph at lines 994--997
-\T1/cmr/m/n/12 et \T1/cmtt/m/n/12 Produit \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 numer
-o_serie \T1/cmr/m/n/12 unique, \T1/cmtt/m/n/12 reference_lot\T1/cmr/m/n/12 , \T
-1/cmtt/m/n/12 categorie\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 modele\T1/cmr/m/n/12 , 
-\T1/cmtt/m/n/12 combustible\T1/cmr/m/n/12 ,
- []
-
-
-Underfull \hbox (badness 5417) in paragraph at lines 994--997
-\T1/cmtt/m/n/12 materiau\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 prix_indicatif\T1/cmr/
-m/n/12 , \T1/cmtt/m/n/12 masse\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 rendement\T1/cmr
-/m/n/12 , \T1/cmtt/m/n/12 economie_combustible\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 
-dimensions\T1/cmr/m/n/12 ,
- []
-
-
-Underfull \hbox (badness 1152) in paragraph at lines 994--997
-\T1/cmtt/m/n/12 statut_conformite\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 statut_stock\
-T1/cmr/m/n/12 , \T1/cmtt/m/n/12 unites_en_transit\T1/cmr/m/n/12 ), avec clés ét
-ran-gères \T1/cmtt/m/n/12 1->* \T1/cmr/m/n/12 et
- []
-
-[52]
-Overfull \hbox (77.86852pt too wide) in paragraph at lines 1009--1012
-\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Gé-né-ra-teur au for-ma
-t ins-ti-tu-tion-nel \T1/cmtt/m/n/12 PHS-{ANNEE}-{CODE_ENTREPRISE}-{SEQ_NUM}\T1
-/cmr/m/n/12 ,
- []
-
-
-Underfull \hbox (badness 1107) in paragraph at lines 1009--1012
-\T1/cmr/m/n/12 cal-cul de si-gna-ture tech-nique (ca-té-go-rie, mo-dèle, com-bu
-s-tible, di-men-sions) et mé-thode
- []
-
-[53]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 4}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1027 ...ection{Gestion des stocks et mouvements}
-                                                   [54]
-Overfull \hbox (4.26317pt too wide) in paragraph at lines 1052--1055
-\T1/cmr/m/n/12 GPS vs en-tre-pôt), for-mu-laire de conclu-sion et end-point \T1
-/cmtt/m/n/12 POST /api/v1/inventory/:id/resolve
- []
-
-
-Overfull \hbox (76.78123pt too wide) in paragraph at lines 1057--1060
-\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Créa-tion de la table \
-T1/cmtt/m/n/12 Transfert \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 entrepot_source_id\T1/
-cmr/m/n/12 , \T1/cmtt/m/n/12 entrepot_destination_id\T1/cmr/m/n/12 ,
- []
-
-
-Overfull \hbox (44.83585pt too wide) in paragraph at lines 1057--1060
-\T1/cmtt/m/n/12 statut \T1/cmr/m/n/12 : \T1/cmtt/m/n/12 initie\T1/cmr/m/n/12 , 
-\T1/cmtt/m/n/12 en_transit\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 reception_brouillon\
-T1/cmr/m/n/12 , \T1/cmtt/m/n/12 valide\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 bloque\T
-1/cmr/m/n/12 , \T1/cmtt/m/n/12 anomalie\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 quantit
-e_expediee\T1/cmr/m/n/12 ,
- []
-
-[55] [56]
+l.1300 ...ection{Gestion des stocks et mouvements}
+                                                  
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 5}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1095 \subsection{Identification et QR codes}
-                                              
-LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <12> not available
-(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 1104.
- [57]
-Overfull \hbox (0.13892pt too wide) in paragraph at lines 1110--1113
-\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Classe \T1/cmtt/m/n/12 
-FicheProduitDolibarr \T1/cmr/m/n/12 et mé-thode \T1/cmtt/m/n/12 envoyerFichePro
-duit()
- []
-
-[58]
-Underfull \hbox (badness 2653) in paragraph at lines 1145--1148
-\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 End-point \T1/cmtt/m/n/
-12 GET /api/v1/products/search?q={query}\T1/cmr/m/n/12 , barre
- []
-
-
+l.1308 \subsection{Identification et QR codes}
+                                               [59]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 6}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1153 ...es, affectation et distribution terrain}
-                                                   [59]
-Underfull \hbox (badness 2035) in paragraph at lines 1159--1160
-[]\T1/cmr/bx/n/12 Tâche 2.1 -- Mo-dé-li-sa-tion Com-mande et Ex-pé-di-tion : \T
-1/cmr/m/n/12 tables \T1/cmtt/m/n/12 Commande
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1159--1160
-\T1/cmr/m/n/12 (sta-tuts \T1/cmtt/m/n/12 1 = Validée\T1/cmr/m/n/12 , \T1/cmtt/m
-/n/12 2 = Expédition en cours\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 3 = Délivrée\T1/c
-mr/m/n/12 ), \T1/cmtt/m/n/12 Expedition
- []
-
-
-Overfull \hbox (72.72374pt too wide) in paragraph at lines 1160--1161
-[]\T1/cmr/bx/n/12 Tâche 2.2 -- Connec-teur Do-li-barr com-mande va-li-dée : \T1
-/cmr/m/n/12 mé-thode \T1/cmtt/m/n/12 enregistrerCommandeValidee()
- []
-
-
-Overfull \hbox (22.7096pt too wide) in paragraph at lines 1161--1162
-[]\T1/cmr/bx/n/12 Tâche 2.3 -- In-ter-face Web Su-per-ad-min Com-mande : \T1/cm
-r/m/n/12 page \T1/cmtt/m/n/12 OrdersManagementPage.tsx
- []
-
-
-Underfull \hbox (badness 1735) in paragraph at lines 1161--1162
-\T1/cmr/m/n/12 (\T1/cmtt/m/n/12 /admin/commandes\T1/cmr/m/n/12 ) avec ca-nal \T
-1/cmtt/m/n/12 commande\T1/cmr/m/n/12 , ré-ca-pi-tu-la-tif des uni-tés ré-ser-vé
-es, ex-
- []
-
-
-Overfull \hbox (1.71788pt too wide) in paragraph at lines 1161--1162
-\T1/cmr/m/n/12 port/impression du bon de com-mande et ap-pel \T1/cmtt/m/n/12 PO
-ST /api/v1/commandes/synchroniser\T1/cmr/m/n/12 . 
- []
-
-
-Overfull \hbox (118.86815pt too wide) in paragraph at lines 1162--1163
-[]\T1/cmr/bx/n/12 Tâche 2.4 -- Mo-bile Dé-but d'ex-pé-di-tion (Agent PHAOS) : \
-T1/cmr/m/n/12 écran \T1/cmtt/m/n/12 CommandeExpeditionDepartScreen.tsx
- []
-
-
-Underfull \hbox (badness 1442) in paragraph at lines 1162--1163
-\T1/cmr/m/n/12 ré-servé au pro-fil \T1/cmtt/m/n/12 PHAOS\T1/cmr/m/n/12 , im-po-
-sant pho-tos du char-ge-ment et GPS cer-ti-fié (\T1/cmtt/m/n/12 POST
- []
-
-
-Underfull \hbox (badness 1424) in paragraph at lines 1164--1165
-[]\T1/cmr/bx/n/12 Tâche 2.6 -- Mo-bile Dé-cla-ra-tion de li-vrai-son (Agent PHA
-OS) : \T1/cmr/m/n/12 écran
- []
-
-
-Overfull \hbox (89.3626pt too wide) in paragraph at lines 1166--1167
-[]\T1/cmr/bx/n/12 Tâche 2.8 -- In-ter-face Web rap-pro-che-ment BL vs Brouillon
- : \T1/cmr/m/n/12 page \T1/cmtt/m/n/12 OrdersReconciliationPage.tsx
- []
-
-
-Overfull \hbox (97.09322pt too wide) in paragraph at lines 1166--1167
-\T1/cmr/m/n/12 com-pa-rant BL Do-li-barr et brouillon PHAOS ; le clic sur \T1/c
-mr/m/it/12 Va-li-der \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 POST /api/v1/expeditions/:
-id/valider\T1/cmr/m/n/12 )
- []
-
-
-Overfull \hbox (67.0473pt too wide) in paragraph at lines 1167--1168
-[]\T1/cmr/bx/n/12 Tâche 2.9 -- Dé-tec-tion des écarts et alerte : \T1/cmr/m/n/1
-2 end-point \T1/cmtt/m/n/12 POST /api/v1/expeditions/:id/anomalie
- []
-
-
-Overfull \hbox (105.03244pt too wide) in paragraph at lines 1168--1169
-[]\T1/cmr/bx/n/12 Tâche 2.10 -- Ar-bi-trage Su-per-ad-min (Trai-ter ou Blo-quer
-) : \T1/cmtt/m/n/12 POST /api/v1/expeditions/:id/traiter
- []
-
-
-Overfull \hbox (35.27768pt too wide) in paragraph at lines 1168--1169
-\T1/cmr/m/n/12 (ré-gu-la-ri-sa-tion stock Do-li-barr et clô-ture \T1/cmtt/m/n/1
-2 resolue\T1/cmr/m/n/12 ) ou \T1/cmtt/m/n/12 POST /api/v1/expeditions/:id/bloqu
-er
- []
-
-[60]
-Overfull \hbox (10.07094pt too wide) in paragraph at lines 1174--1175
-[]\T1/cmr/bx/n/12 Tâche 3.2 -- For-mu-laire Mo-bile Vente (Re-ven-deur) : \T1/c
-mr/m/n/12 écran \T1/cmtt/m/n/12 VenteTerrainScreen.tsx
- []
-
-
+l.1316 ...es, affectation et distribution terrain}
+                                                  
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 7}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1193 ...tion{Localisation et historique complet}
-                                                   [61]
+l.1324 ...tion{Localisation et historique complet}
+                                                  
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 8}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1221 \subsection{Garantie, SAV et incidents}
+l.1332 \subsection{Garantie, SAV et incidents}
                                               
-Overfull \hbox (5.14465pt too wide) in paragraph at lines 1223--1224
-[]\T1/cmr/m/n/12 Ce pôle re-groupe l'en-semble du cycle après-vente : ges-tion 
-des re-tours en stock (\T1/cmr/m/it/12 001_tasks.md,
- []
-
-[62]
-Overfull \hbox (34.17477pt too wide) in paragraph at lines 1229--1230
-[]\T1/cmr/bx/n/12 Tâche 4.3 -- Re-cal-cul de stock et re-mise en ser-vice : \T1
-/cmr/m/n/12 end-point \T1/cmtt/m/n/12 POST /api/v1/sav/retours
- []
-
-
-Overfull \hbox (5.50984pt too wide) in paragraph at lines 1234--1235
-\T1/cmtt/m/n/12 origine_mouvement\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 motif \T1/cmr
-/m/n/12 tech-nique obli-ga-toire, GPS, \T1/cmtt/m/n/12 entrepot_id\T1/cmr/m/n/1
-2 ) liée à \T1/cmtt/m/n/12 PiecePreuve\T1/cmr/m/n/12 . 
- []
-
-
-Overfull \hbox (51.72882pt too wide) in paragraph at lines 1242--1243
-[]\T1/cmr/bx/n/12 Tâche 6.2 -- Dé-clen-che-ment au-to-ma-tique à la re-mise : \
-T1/cmr/m/n/12 lis-te-ners \T1/cmtt/m/n/12 @OnEvent('vente.validee')
- []
-
-
-Overfull \hbox (19.03426pt too wide) in paragraph at lines 1243--1244
-[]\T1/cmr/bx/n/12 Tâche 6.3 -- In-ter-face Web sec-tion GA-RAN-TIE : \T1/cmr/m/
-n/12 page \T1/cmtt/m/n/12 WarrantySupervisionPage.tsx
- []
-
-[63]
-Overfull \hbox (17.46504pt too wide) in paragraph at lines 1246--1247
-[]\T1/cmr/bx/n/12 Tâche 6.6 -- Mo-teur ba-ckend Suivi d'usage : \T1/cmr/m/n/12 
-end-point \T1/cmtt/m/n/12 POST /api/v1/sav/suivi-usage
- []
-
-
-Underfull \hbox (badness 1484) in paragraph at lines 1247--1248
-[]\T1/cmr/bx/n/12 Tâche 6.7 -- Ar-bi-trage SAV Su-per-ad-min (*Re-tour vs *Re-b
-ut) : \T1/cmr/m/n/12 page
- []
-
-
-Underfull \hbox (badness 1303) in paragraph at lines 1247--1248
-\T1/cmtt/m/n/12 SavArbitrationPage.tsx \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 /admin/s
-av/arbitrage\T1/cmr/m/n/12 ) per-met-tant au Su-per-ad-min de
- []
-
-
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 9}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1254 ...estion des accÃ¨s et interopÃ©rabilitÃ©}
-                                                  
-Overfull \hbox (42.2145pt too wide) in paragraph at lines 1262--1263
-[]\T1/cmr/bx/n/12 Tâche 1.3 -- Gé-né-ra-tion de mots de passe et ha-chage bcryp
-t : \T1/cmtt/m/n/12 PasswordGeneratorService
- []
-
-[64]
-Overfull \hbox (38.81851pt too wide) in paragraph at lines 1272--1273
-\T1/cmr/m/n/12 points Su-per-ad-min \T1/cmtt/m/n/12 GET /api/v1/abonnements \T1
-/cmr/m/n/12 et \T1/cmtt/m/n/12 POST /api/v1/abonnements/:id/reactiver\T1/cmr/m/
-n/12 . 
- []
-
-[65]
+l.1340 ...estion des accÃ¨s et interopÃ©rabilitÃ©}
+                                                   [60] [61]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1294 ...iques, fonctionnels et organisationnels}
+l.1360 ...iques, fonctionnels et organisationnels}
                                                   
-Underfull \hbox (badness 10000) in paragraph at lines 1300--1300
+Underfull \hbox (badness 10000) in paragraph at lines 1366--1366
 []|\T1/cmr/bx/n/12 Impact /
  []
 
 
-Overfull \hbox (1.63469pt too wide) in alignment at lines 1298--1302
+Overfull \hbox (1.63469pt too wide) in alignment at lines 1364--1368
  [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1304--1304
+Underfull \hbox (badness 10000) in paragraph at lines 1370--1370
 []|\T1/cmr/bx/n/12 Impact /
  []
 
 
-Overfull \hbox (1.63469pt too wide) in alignment at lines 1302--1306
+Overfull \hbox (1.63469pt too wide) in alignment at lines 1368--1372
  [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 4403) in paragraph at lines 1307--1307
+Underfull \hbox (badness 4403) in paragraph at lines 1373--1373
 []|\T1/cmr/m/n/12 Indisponibilité ou la-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1307--1307
+Underfull \hbox (badness 10000) in paragraph at lines 1373--1373
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 3354) in paragraph at lines 1307--1308
+Underfull \hbox (badness 3354) in paragraph at lines 1373--1374
 []|\T1/cmr/m/n/12 Timeouts maî-tri-sés, re-lances (\T1/cmr/m/it/12 re-try\T1/cm
 r/m/n/12 )
  []
 
 
-Underfull \hbox (badness 3396) in paragraph at lines 1309--1309
+Underfull \hbox (badness 3396) in paragraph at lines 1375--1375
 []|\T1/cmr/m/n/12 Échec ou im-pré-ci-sion
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1309--1309
+Underfull \hbox (badness 10000) in paragraph at lines 1375--1375
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 2990) in paragraph at lines 1311--1311
+Underfull \hbox (badness 2990) in paragraph at lines 1377--1377
 []|\T1/cmr/m/n/12 Fuite de don-nées ou
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1311--1311
+Underfull \hbox (badness 10000) in paragraph at lines 1377--1377
 []|\T1/cmr/m/n/12 Critique /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1313--1313
+Underfull \hbox (badness 10000) in paragraph at lines 1379--1379
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1313--1314
+Underfull \hbox (badness 10000) in paragraph at lines 1379--1380
 []|\T1/cmr/m/n/12 Indexation des co-lonnes cri-tiques
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1315--1315
+Underfull \hbox (badness 10000) in paragraph at lines 1381--1381
 []|\T1/cmr/m/n/12 Mélange des don-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1315--1315
+Underfull \hbox (badness 10000) in paragraph at lines 1381--1381
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 1975) in paragraph at lines 1315--1316
+Underfull \hbox (badness 1975) in paragraph at lines 1381--1382
 \T1/cmr/m/n/12 ter-rain ex-clu-si-ve-ment dans PHAOS ;
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1317--1317
+Underfull \hbox (badness 10000) in paragraph at lines 1383--1383
 []|\T1/cmr/m/n/12 Double comp-ta-bi-li-sa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1317--1317
+Underfull \hbox (badness 10000) in paragraph at lines 1383--1383
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1319--1319
+Underfull \hbox (badness 10000) in paragraph at lines 1385--1385
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1321--1321
+Underfull \hbox (badness 10000) in paragraph at lines 1387--1387
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 3977) in paragraph at lines 1323--1323
+Underfull \hbox (badness 3977) in paragraph at lines 1389--1389
 []|\T1/cmr/m/n/12 Erreurs de sai-sie ou
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1323--1323
+Underfull \hbox (badness 10000) in paragraph at lines 1389--1389
 \T1/cmr/m/n/12 preuves man-quantes
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1323--1323
+Underfull \hbox (badness 10000) in paragraph at lines 1389--1389
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1323--1324
+Underfull \hbox (badness 10000) in paragraph at lines 1389--1390
 []|\T1/cmr/m/n/12 Champs obli-ga-toires, cap-ture
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1323--1324
+Underfull \hbox (badness 10000) in paragraph at lines 1389--1390
 \T1/cmr/m/n/12 photo/GPS im-po-sée, listes dé-rou-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1325--1325
+Underfull \hbox (badness 10000) in paragraph at lines 1391--1391
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1327--1327
+Underfull \hbox (badness 10000) in paragraph at lines 1393--1393
 []|\T1/cmr/m/n/12 Ambiguïté liée au
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1327--1327
+Underfull \hbox (badness 10000) in paragraph at lines 1393--1393
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 1668) in paragraph at lines 1329--1329
+Underfull \hbox (badness 1668) in paragraph at lines 1395--1395
 []|\T1/cmr/m/n/12 Goulot d'étran-gle-ment
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1329--1329
+Underfull \hbox (badness 10000) in paragraph at lines 1395--1395
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 3690) in paragraph at lines 1329--1330
+Underfull \hbox (badness 3690) in paragraph at lines 1395--1396
 []|\T1/cmr/m/n/12 Alertes prio-ri-sées par code cou-leur
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1331--1331
+Underfull \hbox (badness 10000) in paragraph at lines 1397--1397
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1333--1333
+Underfull \hbox (badness 10000) in paragraph at lines 1399--1399
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 1314) in paragraph at lines 1333--1334
+Underfull \hbox (badness 1314) in paragraph at lines 1399--1400
 []|\T1/cmr/m/n/12 Documentation des fron-tières et ali-
  []
 
 
-Overfull \hbox (1.63469pt too wide) in alignment at lines 1306--1336
+Overfull \hbox (1.63469pt too wide) in alignment at lines 1372--1402
  [] [] [] [] 
  []
 
-ignored error: Infinite glue shrinkage found in box being split [66]
+pages/developpement/developpement.tex:1402: ignored error: Infinite glue shrink
+age found in box being split [62]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 2}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1342 ... estimation des ressources nÃ©cessaires}
+l.1408 ... estimation des ressources nÃ©cessaires}
                                                   
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 3}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1350 ...ction{Limites de la solution rÃ©alisÃ©e}
+l.1416 ...ction{Limites de la solution rÃ©alisÃ©e}
                                                   
-Underfull \hbox (badness 1264) in paragraph at lines 1361--1361
+Underfull \hbox (badness 1264) in paragraph at lines 1427--1427
 \T1/cmr/m/n/12 ti-vité et aux API ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1363--1363
+Underfull \hbox (badness 10000) in paragraph at lines 1429--1429
 []|\T1/cmr/m/n/12 Séparation stricte
  []
 
 
-Underfull \hbox (badness 1946) in paragraph at lines 1365--1366
+Underfull \hbox (badness 1946) in paragraph at lines 1431--1432
 \T1/cmr/m/it/12 Piste : \T1/cmr/m/n/12 du-rées confi-gu-rables par contrat,
  []
 
 
-Overfull \hbox (12.08066pt too wide) in paragraph at lines 1369--1369
+Overfull \hbox (12.08066pt too wide) in paragraph at lines 1435--1435
 []|\T1/cmr/m/n/12 Organisationnelle| 
  []
 
-[67]
+[63]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 4}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1381 ...olution et amÃ©liorations envisageables}
+l.1447 ...olution et amÃ©liorations envisageables}
                                                   
-Underfull \hbox (badness 1895) in paragraph at lines 1389--1390
+Underfull \hbox (badness 1895) in paragraph at lines 1455--1456
 []\T1/cmr/m/it/12 File d'at-tente hors ligne et re-prise sur er-reur : \T1/cmr/
 m/n/12 suivi d'état (\T1/cmtt/m/n/12 en attente\T1/cmr/m/n/12 ,
  []
 
-[68] [69]) (main.aux)
+[64] [65]) (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: E75871544A33BB907DDC1661460501ED;12192.
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: 4683D8D696A7E5E07CE56635ADA1367F;12214
+(rerunfilecheck)             After:  1E4C21214F26AA97CBB5B093B114B4E0;1507.
  ) 
 Here is how much of TeX's memory you used:
- 33338 strings out of 467870
- 672165 string characters out of 5430855
- 1126853 words of memory out of 5000000
- 61469 multiletter control sequences out of 15000+600000
- 643844 words of font info for 73 fonts, out of 8000000 for 9000
+ 33452 strings out of 467870
+ 679540 string characters out of 5430855
+ 1127853 words of memory out of 5000000
+ 61597 multiletter control sequences out of 15000+600000
+ 644159 words of font info for 74 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 86i,12n,131p,1012b,1505s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 86i,12n,131p,1061b,1505s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ec
-tt0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
-pi600\ecrm0600.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
-pen/ec/dpi600\tcrm0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfo
-ur/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts
-/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\ZINASOA\AppData\Local\MiKT
-eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\ZINASOA\AppData\Lo
-cal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0800.pk> <C:\Users\ZINASOA\Ap
-pData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\ZI
-NASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\
-Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1200.
-pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\t
-crm1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/
-dpi600\ectt1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
-ppen/ec/dpi600\ecbx2074.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljf
-our/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\font
-s/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\ZINASOA\AppData\Local\MiK
-TeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbi1200.pk> <C:\Users\ZINASOA\AppData\L
-ocal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\ZINASOA\A
-ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><E:/installs
-/miktex/fonts/type1/public/amsfonts/cm/cmmi12.pfb><E:/installs/miktex/fonts/typ
-e1/public/amsfonts/cm/cmr12.pfb><E:/installs/miktex/fonts/type1/public/amsfonts
-/cm/cmsy10.pfb><E:/installs/miktex/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
-Output written on main.pdf (70 pages, 1983950 bytes).
+it1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
+pi600\ectt0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
+pen/ec/dpi600\ecrm0600.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfo
+ur/jknappen/ec/dpi600\tcrm0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts
+/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\ZINASOA\AppData\Local\MiKT
+eX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\ZINASOA\AppData\Lo
+cal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\ZINASOA\Ap
+pData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0800.pk> <C:\Users\ZI
+NASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\
+Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.
+pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\e
+ccc1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/
+dpi600\tcrm1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
+ppen/ec/dpi600\ectt1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljf
+our/jknappen/ec/dpi600\ecbx2074.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\font
+s/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\ZINASOA\AppData\Local\MiK
+TeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\ZINASOA\AppData\L
+ocal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbi1200.pk> <C:\Users\ZINASOA\A
+ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\Z
+INASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><E:/
+installs/miktex/fonts/type1/public/amsfonts/cm/cmmi12.pfb><E:/installs/miktex/f
+onts/type1/public/amsfonts/cm/cmsy10.pfb><E:/installs/miktex/fonts/type1/public
+/amsfonts/cm/cmsy8.pfb>
+Output written on main.pdf (66 pages, 2639517 bytes).
 PDF statistics:
- 1523 PDF objects out of 1728 (max. 8388607)
- 196 named destinations out of 1000 (max. 500000)
- 609 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1576 PDF objects out of 1728 (max. 8388607)
+ 181 named destinations out of 1000 (max. 500000)
+ 699 words of extra memory for PDF output out of 10000 (max. 10000000)
 

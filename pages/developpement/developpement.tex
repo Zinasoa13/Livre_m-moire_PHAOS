@@ -909,38 +909,341 @@ Lorsqu'une anomalie majeure survient, l'entité concernée est immédiatement ba
 
 \subsection{Choix et présentation des outils et technologies}
 
-La réalisation du PHAOS TRACE et de son interconnexion avec Dolibarr repose sur une pile technologique adaptée aux contraintes du terrain (mobilité, scan QR, GPS, photos) et au pilotage centralisé (tableaux de bord, arbitrage d'anomalies, synchronisation ERP).
+La plateforme PHAOS TRACE est une solution complète de traçabilité des produits, organisée autour d'une API centrale, d'une application web, d'une application mobile et de plusieurs services complémentaires. Les technologies suivantes ont été retenues pour assurer la cohérence du projet, la maintenabilité du code, le fonctionnement sur le terrain et la performance des traitements métier.
 
-\begin{table}[H]
+Les principaux critères de sélection sont la robustesse, la sécurité, l'interopérabilité, la scalabilité, la disponibilité hors ligne, le coût des licences, la qualité de la documentation et la taille de la communauté.
+
+\subsubsection*{1. Langages de programmation}
+
+\paragraph{TypeScript}
+
+\begin{figure}[H]
     \centering
-    \renewcommand{\arraystretch}{1.35}
-    \begin{tabular}{|p{0.22\textwidth}|p{0.22\textwidth}|p{0.46\textwidth}|}
-        \hline
-        \textbf{Catégorie} & \textbf{Outil / Technologie} & \textbf{Rôle et justification} \\
-        \hline
-        ERP / Gestion & Dolibarr (API REST) & Tiers/Clients, fiches produits (sans QR), commandes, BL, factures et stocks ; solution open source modulaire. \\
-        \hline
-        Backend \& API & Node.js (Express / NestJS) & Orchestration métier, import Excel, génération série/lot, scoring de risque, passerelle Dolibarr ; performances E/S asynchrones. \\
-        \hline
-        Base de données & PostgreSQL & Utilisateurs, abonnements, lots/séries, QR codes, stocks locaux, preuves/GPS, garanties et alertes ; intégrité ACID. \\
-        \hline
-        Sécurité \& Auth & JWT + bcrypt & Hachage salé des mots de passe, authentification stateless Web/Mobile et contrôle RBAC / abonnement. \\
-        \hline
-        Application Web & React (ou Next.js) & Interfaces Superadmin et clients Web (dashboards, validation, export PDF, cartographie). \\
-        \hline
-        Application Mobile & React Native (ou Flutter) & Interfaces Responsable Stock et Agent Terrain : déploiement cross-platform Android/iOS, caméra, scan QR et GPS. \\
-        \hline
-        QR Code \& PDF & API QR + Export PDF & Génération d'images QR à partir du numéro de série et impression de planches A4. \\
-        \hline
-        Géolocalisation & API GPS mobile & Relevé automatique des coordonnées géographiques lors des opérations terrain et cartographie PDV. \\
-        \hline
-        Tableurs & SheetJS / ExcelJS & Lecture et mapping des fichiers Excel importés par le Superadmin. \\
-        \hline
-    \end{tabular}
-    \caption{\textit{Synthèse des choix technologiques retenus pour PHAOS TRACE}}
-\end{table}
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/svgviewer-png-output.png}
+    \caption{\textit{Logo de TypeScript (source : \url{https://www.typescriptlang.org/})}}
+\end{figure}
 
-La séparation stricte entre Dolibarr (Tiers et fiches produits descriptives) et PHAOS (QR codes, agents terrain indépendants, preuves GPS/photo et moteur d'anomalies) évite toute surcharge de l'ERP et garantit l'étanchéité de la traçabilité unitaire.
+\textbf{Description :} TypeScript est un langage typé basé sur JavaScript. Il ajoute au JavaScript la vérification statique des types, l'autocomplétion et les outils de refactorisation nécessaires aux applications de grande taille.
+
+\textbf{Importance pour PHAOS TRACE :} TypeScript est utilisé dans les trois applications du projet : l'API, l'application web et l'application mobile. Le paquet \texttt{apps/packages/shared-types} permet également de partager certains types entre les différents composants. Cette approche améliore la cohérence des échanges entre le frontend, le backend et l'application terrain, tout en réduisant les erreurs liées aux données mal structurées.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Détection précoce des erreurs pendant la compilation ;
+    \item Interopérabilité avec les API, JSON et les bibliothèques JavaScript ;
+    \item Maintien d'une base technologique commune pour tout le monorepo ;
+    \item Écosystème npm vaste, open-source et fortement documenté.
+\end{itemize}
+
+\paragraph{JavaScript}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/javascript.png}
+    \caption{\textit{Logo de JavaScript (source : \url{https://developer.mozilla.org/fr/docs/Web/JavaScript})}}
+\end{figure}
+
+\textbf{Description :} JavaScript est le langage d'exécution standard des applications web et de nombreuses applications Node.js. Dans PHAOS TRACE, il constitue avec TypeScript la base technique des interfaces React et des services exécutés côté serveur.
+
+\textbf{Importance pour PHAOS TRACE :} JavaScript permet à Node.js d'exécuter l'API NestJS, de compiler les applications web avec Vite et de produire les scripts de développement, de test et de migration. Son interopérabilité est essentielle pour intégrer les bibliothèques, les API REST et les services tiers.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Exécution compatible avec les navigateurs modernes et Node.js ;
+    \item Forte disponibilité de bibliothèques spécialisées ;
+    \item Communauté importante et coût de licence nul ;
+    \item Bonne intégration avec les outils modernes de développement.
+\end{itemize}
+
+\subsubsection*{2. Frameworks et bibliothèques principales}
+
+\paragraph{NestJS}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/icons8-nestjs-logo-48.png}
+    \caption{\textit{Logo de NestJS (source : \url{https://nestjs.com/})}}
+\end{figure}
+
+\textbf{Description :} NestJS est un framework Node.js basé sur TypeScript. Il structure les applications serveur autour de modules, de contrôleurs, de services, d'injection de dépendances et de composants tels que les gardes, filtres et intercepteurs.
+
+\textbf{Importance pour PHAOS TRACE :} NestJS constitue le socle de l'API. Il organise les modules métier relatifs aux produits, lots, stocks, entrepôts, inventaires, distributions, transferts, expéditions, QR codes, alertes, utilisateurs, abonnements et intégration Dolibarr. Cette architecture facilite l'évolution d'une plateforme comportant de nombreux domaines fonctionnels.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Architecture modulaire adaptée aux applications métier complexes ;
+    \item Bonne prise en charge de TypeScript, des tests et de l'injection de dépendances ;
+    \item Support de l'authentification, des WebSockets, des tâches planifiées et des modules externes ;
+    \item Séparation claire des responsabilités et maintenance simplifiée.
+\end{itemize}
+
+\paragraph{React}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/react.png}
+    \caption{\textit{Logo de React (source : \url{https://react.dev/})}}
+\end{figure}
+
+\textbf{Description :} React est une bibliothèque JavaScript permettant de construire des interfaces utilisateur à partir de composants réutilisables et de l'état applicatif.
+
+\textbf{Importance pour PHAOS TRACE :} React est utilisé pour l'application web destinée aux tableaux de bord, aux imports, aux rapports, aux inventaires, aux stocks, aux produits, aux projets, aux utilisateurs et aux rapprochements. Les composants React rendent les écrans interactifs et favorisent la réutilisation des éléments d'interface.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Composants réutilisables et maintenables ;
+    \item Écosystème riche pour les formulaires, les cartes, les graphiques et les états ;
+    \item Excellente compatibilité avec TypeScript ;
+    \item Communauté mondiale et documentation abondante.
+\end{itemize}
+
+\paragraph{Vite}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/vite.png}
+    \caption{\textit{Logo de Vite (source : \url{https://vite.dev/})}}
+\end{figure}
+
+\textbf{Description :} Vite est un outil moderne de développement et de compilation des applications web. Il fournit un serveur de développement rapide, le remplacement à chaud des modules et une compilation optimisée pour la production.
+
+\textbf{Importance pour PHAOS TRACE :} Vite sert à lancer et construire l'application web React. Il accélère le cycle de développement et réduit les délais de compilation, tout en produisant des ressources optimisées pour le navigateur.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Démarrage rapide et retour immédiat pendant le développement ;
+    \item Build de production optimisé ;
+    \item Bonne intégration avec React et TypeScript ;
+    \item Configuration simple et adaptée aux projets modernes.
+\end{itemize}
+
+\paragraph{React Native avec Expo}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/react_native.png}
+    \hspace{1cm}
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/expo.png}
+    \caption{\textit{Logos de React Native et Expo (sources : \url{https://reactnative.dev/} et \url{https://expo.dev/})}}
+\end{figure}
+
+\textbf{Description :} React Native permet de développer des applications mobiles avec React et JavaScript. Expo ajoute des outils, des API natives et un environnement simplifié pour créer, tester et déployer les applications.
+
+\textbf{Importance pour PHAOS TRACE :} Cette technologie alimente l'application mobile utilisée sur le terrain. Elle prend en charge les fonctions de lecture de QR codes, les inventaires, les transferts, les distributions, les expéditions, la géolocalisation, les photographies et le stockage local hors ligne.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Partage de compétences avec l'application web React ;
+    \item Accès simplifié aux fonctionnalités natives nécessaires au terrain ;
+    \item Possibilité de couvrir Android, iOS et le web depuis un socle proche ;
+    \item Écosystème actif et mises à jour rapides.
+\end{itemize}
+
+\paragraph{Zustand}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/zustand.png}
+    \caption{\textit{Logo de Zustand (source : \url{https://zustand-demo.pmnd.rs/})}}
+\end{figure}
+
+\textbf{Description :} Zustand est une bibliothèque légère de gestion d'état pour React et React Native.
+
+\textbf{Importance pour PHAOS TRACE :} Elle est utilisée sur le web et sur le mobile pour gérer notamment l'état de connexion et d'autres données applicatives accessibles à plusieurs écrans. Elle évite l'ajout de mécanismes trop lourds tout en maintenant une logique d'état centralisée et prévisible.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item API simple avec peu de code répétitif ;
+    \item Compatibilité avec React et React Native ;
+    \item Faible empreinte de dépendance ;
+    \item Mise à jour réactive des composants consommateurs.
+\end{itemize}
+
+\paragraph{TypeORM}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/typeorm_dark.png}
+    \caption{\textit{Logo de TypeORM (source : \url{https://typeorm.io/})}}
+\end{figure}
+
+\textbf{Description :} TypeORM est un ORM TypeScript qui permet de modéliser les données, d'exécuter des requêtes, de gérer les relations et de produire des migrations pour une base relationnelle.
+
+\textbf{Importance pour PHAOS TRACE :} TypeORM constitue la couche de persistance de l'API avec PostgreSQL. Les entités représentent les produits, lots, stocks, entrepôts, utilisateurs, organisations, transferts et autres objets métier. Les migrations rendent les évolutions du schéma de base de données reproductibles.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Types TypeScript cohérents avec les entités de NestJS ;
+    \item Support des relations, transactions et migrations ;
+    \item Compatibilité avec PostgreSQL ;
+    \item Centralisation des changements de schéma.
+\end{itemize}
+
+\paragraph{Socket.IO}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/socketio.png}
+    \caption{\textit{Logo de Socket.IO (source : \url{https://socket.io/})}}
+\end{figure}
+
+\textbf{Description :} Socket.IO est une bibliothèque de communication bidirectionnelle en temps réel entre un serveur et des clients web ou mobiles.
+
+\textbf{Importance pour PHAOS TRACE :} Le backend expose des fonctionnalités WebSocket pour transmettre des événements en temps réel, notamment les alertes liées aux QR codes. Sur le web, le client reçoit ces informations afin d'actualiser immédiatement les écrans concernés.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Communication temps réel avec reconnexion automatique ;
+    \item Compatibilité avec les navigateurs et les applications mobiles ;
+    \item Support des événements et des groupes de communication ;
+    \item Réduction du besoin de polling périodique.
+\end{itemize}
+
+\subsubsection*{3. Bases de données et services d'infrastructure}
+
+\paragraph{PostgreSQL avec PostGIS}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/postgresql.png}
+    \hspace{1cm}
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/postgis.png}
+    \caption{\textit{Logos de PostgreSQL et PostGIS (sources : \url{https://www.postgresql.org/} et \url{https://postgis.net/})}}
+\end{figure}
+
+\textbf{Description :} PostgreSQL est un système de gestion de base de données relationnelle open-source conforme aux transactions ACID. PostGIS est son extension spécialisée dans les données géographiques.
+
+\textbf{Importance pour PHAOS TRACE :} PostgreSQL sert de stockage principal aux produits, lots, stocks, entrepôts, inventaires, distributions, expéditions, transferts, QR codes et informations utilisateurs. PostGIS apporte les capacités nécessaires à la représentation et à l'analyse des données géospatiales utilisées par les cartes et les localisations.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Fiabilité transactionnelle et intégrité des données ;
+    \item Gestion avancée des relations et des types de données ;
+    \item Capacités géospatiales via PostGIS ;
+    \item Scalabilité, absence de licence et communauté mature.
+\end{itemize}
+
+\paragraph{Redis}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/redis.png}
+    \caption{\textit{Logo de Redis (source : \url{https://redis.io/})}}
+\end{figure}
+
+\textbf{Description :} Redis est un magasin de données en mémoire utilisé pour le cache, les files de traitement, les compteurs et certaines communications rapides entre composants.
+
+\textbf{Importance pour PHAOS TRACE :} Redis est intégré à l'infrastructure du projet pour accélérer les traitements qui bénéficient d'une mémoire rapide et pour prendre en charge les mécanismes asynchrones de l'API. Il permet notamment de réduire la charge sur PostgreSQL pour les opérations temporaires.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Temps d'accès très faible ;
+    \item Structures de données adaptées au cache et aux files ;
+    \item Forte capacité de montée en charge ;
+    \item Intégration simple avec Node.js et NestJS.
+\end{itemize}
+
+\paragraph{Docker et Docker Compose}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/docker.png}
+    \caption{\textit{Logo de Docker (source : \url{https://www.docker.com/})}}
+\end{figure}
+
+\textbf{Description :} Docker permet d'exécuter des applications dans des conteneurs isolés. Docker Compose coordonne plusieurs conteneurs à partir d'un fichier de configuration unique.
+
+\textbf{Importance pour PHAOS TRACE :} Docker Compose démarre PostgreSQL/PostGIS et Redis avec des configurations reproductibles. Il permet également de lancer séparément Dolibarr avec MariaDB. Cette séparation simplifie l'installation, les tests et l'environnement de développement.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Reproduction fiable de l'environnement ;
+    \item Isolation des bases de données et des services ;
+    \item Démarrage et arrêt rapides ;
+    \item Adaptation à plusieurs systèmes d'exploitation.
+\end{itemize}
+
+\subsubsection*{4. Gestionnaire de dépendances, tests et intégration ERP}
+
+\paragraph{pnpm}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/pnpm.png}
+    \caption{\textit{Logo de pnpm (source : \url{https://pnpm.io/})}}
+\end{figure}
+
+\textbf{Description :} pnpm est un gestionnaire de paquets orienté monorepo. Il utilise un stockage optimisé des dépendances et garantit des relations explicites entre les applications et les paquets.
+
+\textbf{Importance pour PHAOS TRACE :} Le dépôt est organisé en monorepo avec des workspaces pour \texttt{apps/*} et \texttt{packages/*}. pnpm permet d'installer les dépendances une seule fois, d'exécuter une commande sur une application précise et de partager le paquet \texttt{@phaos/shared-types}.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Gestion efficace de l'espace disque ;
+    \item Support natif des workspaces ;
+    \item Cohérence des dépendances internes ;
+    \item Exécution ciblée des scripts par application.
+\end{itemize}
+
+\paragraph{Jest}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/jest.png}
+    \caption{\textit{Logo de Jest (source : \url{https://jestjs.io/})}}
+\end{figure}
+
+\textbf{Description :} Jest est un environnement de test JavaScript et TypeScript proposant les assertions, les mocks, les tests unitaires, les tests d'intégration et les rapports de couverture.
+
+\textbf{Importance pour PHAOS TRACE :} Jest est utilisé sur l'API pour tester les services, contrôleurs, modules de sécurité, synchronisations Dolibarr et règles métier. Il est également employé pour les tests unitaires de l'application mobile, afin de vérifier les comportements critiques avant intégration.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Exécution rapide des tests unitaires ;
+    \item Intégration avec TypeScript et TypeORM ;
+    \item Fonctionnalités de mock adaptées aux dépendances externes ;
+    \item Rapport de couverture utilisable pour suivre la qualité.
+\end{itemize}
+
+\paragraph{Dolibarr}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/dolibarr.png}
+    \caption{\textit{Logo de Dolibarr ERP/CRM (source : \url{https://www.dolibarr.org/})}}
+\end{figure}
+
+\textbf{Description :} Dolibarr est une solution open-source de gestion ERP/CRM destinée aux produits, tiers, entrepôts, stocks, commandes et activités commerciales.
+
+\textbf{Importance pour PHAOS TRACE :} Dolibarr est intégré à l'API pour synchroniser les produits, les tiers et certaines opérations commerciales. Son utilisation évite de recréer les fonctions de gestion ERP déjà nécessaires aux organisations et permet à PHAOS TRACE de se concentrer sur la traçabilité opérationnelle.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Interopérabilité via API HTTP ;
+    \item Fonctionnalités ERP existantes et extensibles ;
+    \item Réduction du développement des fonctions commerciales ;
+    \item Solution open-source déployable localement avec Docker.
+\end{itemize}
+
+\paragraph{MariaDB}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/mariadb.png}
+    \caption{\textit{Logo de MariaDB (source : \url{https://mariadb.org/})}}
+\end{figure}
+
+\textbf{Description :} MariaDB est un système de gestion de base de données relationnelle open-source compatible avec les environnements MySQL.
+
+\textbf{Importance pour PHAOS TRACE :} MariaDB sert de base de données au conteneur Dolibarr. Sa séparation avec PostgreSQL permet de conserver une infrastructure cohérente : PostgreSQL pour PHAOS TRACE et MariaDB pour les données propres à Dolibarr.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Compatibilité avec Dolibarr ;
+    \item Robustesse, disponibilité et absence de licence ;
+    \item Déploiement simple avec Docker Compose ;
+    \item Isolation des données ERP et traçabilité.
+\end{itemize}
 
 % ==========================================
 % III.2 STRUCTURE GÉNÉRALE DE L'APPLICATION ET ARCHITECTURE TECHNIQUE
@@ -988,37 +1291,7 @@ L'architecture technique s'organise autour d'un backend central fédérant les i
 
 \subsection{Catalogue et conformité produits}
 
-Ce premier pôle fonctionnel couvre le référencement des équipements (référence, catégorie, modèle, numéro de série/lot, prix, fournisseur/producteur et caractéristiques techniques) ainsi que la gestion des statuts de conformité et la validation unitaire ou en masse avant l'isolation des produits conformes dans la section QR Codes (\textit{Tâches 2.1 à 2.6}).
-
-\subsubsection*{Tâche 2.1 -- Modélisation des entités d'importation, lots et produits}
-\textbf{Description :} Initialise la persistance des campagnes d'importation, des regroupements techniques par lot et des caractéristiques physiques des foyers améliorés.\\
-\textbf{Réalisation technique :} Création des tables \texttt{LotImport} (\texttt{id} UUID, \texttt{nom\_fichier}, \texttt{empreinte\_fichier} SHA-256, \texttt{nombre\_lignes}, \texttt{statut}), \texttt{LotProduit} (\texttt{code\_lot}, \texttt{id\_entreprise\_ref}, \texttt{signature\_caracteristiques}) et \texttt{Produit} (\texttt{numero\_serie} unique, \texttt{reference\_lot}, \texttt{categorie}, \texttt{modele}, \texttt{combustible}, \texttt{materiau}, \texttt{prix\_indicatif}, \texttt{masse}, \texttt{rendement}, \texttt{economie\_combustible}, \texttt{dimensions}, \texttt{statut\_conformite}, \texttt{statut\_stock}, \texttt{unites\_en\_transit}), avec clés étrangères \texttt{1->*} et migrations PostgreSQL.\\
-\textbf{Critères d'acceptation :} Intégrité référentielle garantie entre produits et lots, index unique sur \texttt{numero\_serie} et valeurs par défaut initialisées (\texttt{statut\_stock = 'en\_attente'}, \texttt{unites\_en\_transit = 0}).
-
-\subsubsection*{Tâche 2.2 -- Upload de fichier Excel, calcul d'empreinte SHA-256 et historisation}
-\textbf{Description :} Sécurise la réception des fichiers tableurs (\texttt{.xlsx}, \texttt{.xls}, \texttt{.csv}) téléversés par le Superadmin tout en prévenant les imports redondants.\\
-\textbf{Réalisation technique :} Configuration de \texttt{FileInterceptor} (Multer) sur l'endpoint \texttt{POST /api/v1/imports/excel} avec filtrage MIME, calcul du hash SHA-256 du buffer entrant, vérification d'existence préalable en base et insertion immédiate d'une trace d'historique dans \texttt{LotImport} au statut \texttt{en\_cours}.\\
-\textbf{Critères d'acceptation :} Rejet des formats non autorisés (HTTP 415), stockage exact de l'empreinte SHA-256 et signalement automatique de tout doublon d'import.
-
-\subsubsection*{Tâche 2.3 -- Extraction, mapping des colonnes et normalisation des données techniques}
-\textbf{Description :} Analyse le classeur importé pour transformer les données brutes en objets métier typés et normalisés.\\
-\textbf{Réalisation technique :} Processeur \texttt{exceljs} avec algorithme de mapping tolérant aux variations d'en-têtes (casse, accents, espaces), conversion flottante des grandeurs physiques (rendement, masse, dimensions) et isolement des lignes incomplètes via \texttt{mapperColonnes(buffer)}.\\
-\textbf{Critères d'acceptation :} Extraction intégrale des lignes, conversion numérique sans perte de précision (virgule ou point) et mise à jour du compteur dans \texttt{LotImport}.
-
-\subsubsection*{Tâche 2.4 -- Génération des numéros de série séquentiels et des codes de lot}
-\textbf{Description :} Attribue un identifiant unitaire unique à chaque équipement et regroupe les unités aux caractéristiques identiques sous un même code de lot.\\
-\textbf{Réalisation technique :} Générateur au format institutionnel \texttt{PHS-\{ANNEE\}-\{CODE\_ENTREPRISE\}-\{SEQ\_NUM\}}, calcul de signature technique (catégorie, modèle, combustible, dimensions) et méthode \texttt{genererCodeLot()} (ex. \texttt{LOT-2026-FBA-001}) avec réservation de séquence anti-collision.\\
-\textbf{Critères d'acceptation :} Aucune collision possible avec la base existante et regroupement cohérent des équipements identiques.
-
-\subsubsection*{Tâche 2.5 -- Moteur de contrôle automatique de conformité et calcul du score de risque}
-\textbf{Description :} Inspecte chaque ligne importée par rapport aux seuils normatifs de performance thermique et dimensionnelle.\\
-\textbf{Réalisation technique :} Service \texttt{ControleConformiteService} appliquant les règles métier (rendement $> 25\,\%$, économie $> 30\,\%$, épaisseurs conformes) et qualifiant chaque unité en \texttt{CONFORME}, \texttt{NON\_CONFORME\_MINEUR} ou \texttt{NON\_CONFORME\_MAJEUR} avec génération d'un rapport synthétique.\\
-\textbf{Critères d'acceptation :} Soumission systématique de toutes les lignes, attribution exacte des statuts et explication détaillée des motifs d'écart.
-
-\subsubsection*{Tâche 2.6 -- Interface Web d'aperçu tabulaire, d'édition en ligne et de sauvegarde locale}
-\textbf{Description :} Offre au Superadmin un écran de relecture et de correction avant validation définitive et passage vers la génération de QR codes.\\
-\textbf{Réalisation technique :} Composant \texttt{DataGrid} React avec pagination, filtres, badges couleur (vert/orange/rouge), édition directe en ligne via \texttt{PATCH /api/v1/imports/:id/rows/:rowId} et sauvegarde locale intermédiaire.\\
-\textbf{Critères d'acceptation :} Recalcul en temps réel du statut de conformité après modification d'une cellule et reprise fidèle du tableau sauvegardé sans altération des numéros de série.
+L'implémentation de ce module structure le référencement des équipements à travers la modélisation des lots d'importation et des fiches produits. Lors du téléversement de fichiers Excel, le système calcule une empreinte cryptographique SHA-256 pour prévenir les doubles imports, extrait et normalise les caractéristiques techniques, puis génère des numéros de série séquentiels et des codes de lot uniques. Un moteur de contrôle automatique vérifie les seuils de conformité thermique et dimensionnelle avant de proposer au Superadmin une interface web d'aperçu, d'édition en ligne et de sauvegarde locale.
 
 % ==========================================
 % III.4 FONCTIONNALITÉ 2 : GESTION DES STOCKS ET MOUVEMENTS
@@ -1026,67 +1299,7 @@ Ce premier pôle fonctionnel couvre le référencement des équipements (référ
 
 \subsection{Gestion des stocks et mouvements}
 
-Ce module assure le suivi des entrepôts, des quantités disponibles, des réceptions physiques, des transferts inter-dépôts et des mouvements de stock en lien avec Dolibarr, avec mise à jour automatique des statuts et arbitrage des écarts (\textit{Tâches 5.1 à 5.5} et \textit{8.1 à 8.7}).
-
-\subsubsection*{Tâche 5.1 -- Modélisation de l'entrepôt, du contrôle d'inventaire et des pièces de preuve}
-\textbf{Description :} Structure les entités de stockage et de preuve terrain nécessaires aux réceptions physiques en entrepôt.\\
-\textbf{Réalisation technique :} Création des tables \texttt{Entrepot} (\texttt{nom}, \texttt{libelle\_lieu}, \texttt{latitude}, \texttt{longitude}, contact), \texttt{ControleInventaire} (\texttt{score\_risque} vert/orange/rouge, \texttt{statut}) et \texttt{PiecePreuve} (\texttt{type\_source}, \texttt{url\_fichier}, \texttt{type\_mime}) avec contraintes d'intégrité.\\
-\textbf{Critères d'acceptation :} Association directe des preuves aux contrôles et protection contre la suppression d'un entrepôt actif.
-
-\subsubsection*{Tâche 5.2 -- Formulaire Mobile de réception d'inventaire avec coordonnées GPS et photos}
-\textbf{Description :} Permet au Responsable Stock de déclarer une réception physique sur smartphone avec preuves certifiées.\\
-\textbf{Réalisation technique :} Écran React Native intégrant \texttt{expo-location} (relevé GPS automatique non éditable), \texttt{expo-camera} (clichés obligatoires des colis et étiquettes avec prévisualisation) et verrouillage du bouton de soumission tant que GPS et photos sont absents.\\
-\textbf{Critères d'acceptation :} Capture GPS automatique et au moins une photo nette exigée avant envoi.
-
-\subsubsection*{Tâche 5.3 -- Endpoint de soumission, validation des champs obligatoires et historisation}
-\textbf{Description :} Réceptionne et archive de manière fiable les déclarations d'inventaire mobile.\\
-\textbf{Réalisation technique :} Endpoint multipart \texttt{POST /api/v1/inventory/reception} validant le DTO, stockant les images dans \texttt{PiecePreuve}, enregistrant \texttt{ControleInventaire} au statut \texttt{soumis} avec horodatage serveur et déclenchant le scoring automatique.\\
-\textbf{Critères d'acceptation :} Rejet HTTP 400 si pièce manquante et traçabilité horodatée certifiée côté serveur.
-
-\subsubsection*{Tâche 5.4 -- Algorithme de scoring de risque et classification (Haversine)}
-\textbf{Description :} Évalue la cohérence spatiale et documentaire de chaque réception d'inventaire.\\
-\textbf{Réalisation technique :} Méthode \texttt{calculerScoreRisque()} calculant la distance géodésique (formule de Haversine) entre la position capturée et l'entrepôt théorique : Vert ($\le 200$\,m et preuves complètes), Orange ($200$\,m à $1000$\,m ou justificatif incomplet), Rouge ($> 1000$\,m, absence de preuves ou incohérence de stock) avec création automatique d'\texttt{AlerteAnomalie}.\\
-\textbf{Critères d'acceptation :} Évaluation en moins d'une seconde et génération immédiate d'alerte critique pour tout score Rouge.
-
-\subsubsection*{Tâche 5.5 -- Tableau de bord Superadmin de traitement et résolution des anomalies d'inventaire}
-\textbf{Description :} Permet au Superadmin d'investiguer visuellement et de clôturer les écarts d'inventaire.\\
-\textbf{Réalisation technique :} Écran React avec visionneuse photo HD, carte comparative (position GPS vs entrepôt), formulaire de conclusion et endpoint \texttt{POST /api/v1/inventory/:id/resolve} (\texttt{marquerCommeTraite()}).\\
-\textbf{Critères d'acceptation :} Passage au statut \texttt{resolu} avec conservation de l'identité de l'arbitre et de la date de clôture.
-
-\subsubsection*{Tâche 8.1 -- Modélisation de l'entité Transfert et gestion des unités en transit}
-\textbf{Description :} Formalise les mouvements logistiques inter-entrepôts et le suivi des quantités en cours de déplacement.\\
-\textbf{Réalisation technique :} Création de la table \texttt{Transfert} (\texttt{entrepot\_source\_id}, \texttt{entrepot\_destination\_id}, \texttt{statut} : \texttt{initie}, \texttt{en\_transit}, \texttt{reception\_brouillon}, \texttt{valide}, \texttt{bloque}, \texttt{anomalie}, \texttt{quantite\_expediee}, \texttt{quantite\_recue}, \texttt{quantite\_brouillon\_deduction}, coordonnées GPS départ/arrivée) et colonne \texttt{unites\_en\_transit}.\\
-\textbf{Critères d'acceptation :} Machine à états stricte interdisant tout saut d'étape non autorisé.
-
-\subsubsection*{Tâche 8.2 -- Déclaration mobile de départ de transfert avec photos et GPS}
-\textbf{Description :} Enregistre l'expédition physique depuis l'entrepôt source par l'Agent terrain.\\
-\textbf{Réalisation technique :} Écran mobile avec scan QR des unités ou sélection de lot, photo du chargement, GPS automatique et endpoint \texttt{POST /api/v1/transfers/ship} passant les produits à \texttt{en\_cours\_de\_transfert} et incrémentant \texttt{unites\_en\_transit}.\\
-\textbf{Critères d'acceptation :} Affichage temps réel des unités en transit et preuve photographique obligatoire.
-
-\subsubsection*{Tâche 8.3 -- Déclaration mobile de réception et quantité en état brouillon}
-\textbf{Description :} Constate l'arrivée des équipements sans modifier prématurément les stocks officiels.\\
-\textbf{Réalisation technique :} Écran mobile de réception avec scan des unités arrivées, photos de déchargement, GPS et endpoint \texttt{POST /api/v1/transfers/receive} consignant \texttt{quantite\_recue} dans \texttt{quantite\_brouillon\_deduction} au statut \texttt{reception\_brouillon}.\\
-\textbf{Critères d'acceptation :} Stock définitif inchangé tant que l'arbitrage Superadmin n'est pas effectué.
-
-\subsubsection*{Tâche 8.4 -- Interface Web Superadmin de rapprochement expédition / réception}
-\textbf{Description :} Met en vis-à-vis les données de départ et d'arrivée pour contrôle visuel.\\
-\textbf{Réalisation technique :} Tableau comparatif React (\texttt{quantite\_expediee}, \texttt{quantite\_recue}, écart calculé), affichage côte à côte des photos et coordonnées GPS, et boutons conditionnels (\textit{Valider le transfert} si écart nul, \textit{Déclarer une anomalie} sinon).\\
-\textbf{Critères d'acceptation :} Badges visuels clairs (vert si conforme, orange/rouge en cas d'écart).
-
-\subsubsection*{Tâche 8.5 -- Procédure de validation nominale et mise à jour des stocks}
-\textbf{Description :} Exécute le transfert comptable et physique lorsque les quantités concordent.\\
-\textbf{Réalisation technique :} Endpoint transactionnel \texttt{POST /api/v1/transfers/:id/validate} vérifiant \texttt{quantite\_expediee === quantite\_recue}, décrémentant l'entrepôt source, incrémentant l'entrepôt cible, soldant \texttt{unites\_en\_transit} à zéro et passant le transfert à \texttt{valide}.\\
-\textbf{Critères d'acceptation :} Double écriture atomique et retour des produits au statut \texttt{en\_stock} sur le site cible.
-
-\subsubsection*{Tâche 8.6 -- Moteur de détection des écarts de quantité et alerte d'anomalie}
-\textbf{Description :} Gère les divergences entre quantités expédiées et réceptionnées.\\
-\textbf{Réalisation technique :} Méthode \texttt{detecterEcartTransfert()} calculant le delta (manquant ou excédentaire), créant une \texttt{AlerteAnomalie} (\texttt{ECART\_TRANSFERT\_STOCK}, gravité \texttt{grave}, couleur \texttt{rouge}), basculant le transfert à \texttt{anomalie} et notifiant le Superadmin.\\
-\textbf{Critères d'acceptation :} Gel immédiat de toute écriture automatique de stock dès détection d'écart.
-
-\subsubsection*{Tâche 8.7 -- Procédures d'arbitrage Superadmin : régularisation ou blocage définitif}
-\textbf{Description :} Donne au Superadmin les leviers finaux de résolution d'un contentieux de transfert.\\
-\textbf{Réalisation technique :} Endpoints \texttt{POST /api/v1/transfers/:id/resolve} (ajustement réel des stocks selon arbitrage, clôture \texttt{marquerCommeTraite()} et PV textuel obligatoire) et \texttt{POST /api/v1/transfers/:id/block} (statut \texttt{bloque}, verrouillage des unités en litige).\\
-\textbf{Critères d'acceptation :} Traçabilité complète du motif décisionnel et interdiction de remise en circulation d'un lot bloqué.
+Ce module assure la traçabilité des entrepôts, des réceptions physiques et des transferts inter-dépôts. Sur mobile, le responsable stock soumet les inventaires avec photos obligatoires et géolocalisation GPS automatique, évalués par un algorithme de scoring de risque (distance de Haversine) générant des alertes en cas d'écart. Pour les transferts, les agents déclarent le départ (unités en transit) et la réception en état de brouillon. Le Superadmin rapproche ensuite les quantités et justificatifs sur le portail web afin de valider la mise à jour atomique des stocks, régulariser ou bloquer l'opération.
 
 % ==========================================
 % III.5 FONCTIONNALITÉ 3 : IDENTIFICATION ET QR CODES
@@ -1094,57 +1307,7 @@ Ce module assure le suivi des entrepôts, des quantités disponibles, des récep
 
 \subsection{Identification et QR codes}
 
-Ce module assure la génération, le stockage sécurisé, la synchronisation descriptive sans QR vers Dolibarr, l'activation anti-doublon et la lecture par scan caméra sur Web et Mobile (\textit{Tâches 3.1 à 3.4}, \textit{4.1 à 4.5} et \textit{6.1}).
-
-\subsubsection*{Tâche 3.1 -- Service de génération cryptographique et matricielle des codes QR}
-\textbf{Description :} Produit un identifiant infalsifiable et une image matricielle haute définition pour chaque numéro de série.\\
-\textbf{Réalisation technique :} Service \texttt{QrCodeGeneratorService} basé sur \texttt{qrcode} avec correction d'erreur élevée (\textit{Level H}), encodant l'identifiant normalisé et sa signature de contrôle en PNG/SVG.\\
-\textbf{Critères d'acceptation :} Lisibilité garantie par capteur mobile standard même avec 25\,\% d'obstruction partielle.
-
-\subsubsection*{Tâche 3.2 -- Enregistrement et persistance des QR codes avec statut initial \texttt{non-attribué}}
-\textbf{Description :} Archive les images QR et leurs métadonnées en base PHAOS TRACE.\\
-\textbf{Réalisation technique :} Table \texttt{CodeQR} liée en 1-à-1 à \texttt{Produit} (\texttt{code} unique, \texttt{url\_image}, \texttt{statut}, dates) et endpoint transactionnel \texttt{POST /api/v1/qrcodes/generate-batch}.\\
-\textbf{Critères d'acceptation :} Statut initial obligatoirement \texttt{non-attribue} et insertion atomique par lot.
-
-\subsubsection*{Tâche 3.3 -- Synchronisation des fiches descriptives produits sans QR code vers Dolibarr}
-\textbf{Description :} Publie les nouveaux équipements dans le catalogue commercial Dolibarr tout en conservant la confidentialité des QR codes dans PHAOS TRACE.\\
-\textbf{Réalisation technique :} Classe \texttt{FicheProduitDolibarr} et méthode \texttt{envoyerFicheProduit()} appelant \texttt{/products} de Dolibarr en excluant formellement code brut, URL image et clé de signature, puis sauvegardant l'\texttt{id\_produit\_dolibarr} en retour.\\
-\textbf{Critères d'acceptation :} Zéro donnée QR transmise à l'ERP et traçabilité croisée assurée par l'identifiant Dolibarr.
-
-\subsubsection*{Tâche 3.4 -- Moteur de mise en page et export de planches d'étiquettes PDF}
-\textbf{Description :} Prépare les planches A4 prêtes pour l'impression industrielle en atelier.\\
-\textbf{Réalisation technique :} Service \texttt{pdfkit} sur \texttt{GET /api/v1/qrcodes/export-pdf?lotId=...} assemblant grille standard (3x8 ou 4x10), image QR HD, numéro de série lisible, modèle et repères de massicotage.\\
-\textbf{Critères d'acceptation :} Téléchargement immédiat au format A4 et décodage optique à 100\,\% des étiquettes imprimées.
-
-\subsubsection*{Tâche 4.1 -- Moteur de détection de doublons et contrôle d'intégrité avant activation}
-\textbf{Description :} Inspecte l'unicité intra-lot et inter-lots des QR codes préalablement à toute activation en masse.\\
-\textbf{Réalisation technique :} Méthode \texttt{verifierDoublon(listeCodeQrIds)} croisant \texttt{CodeQR} et \texttt{Produit}, vérifiant le statut préalable \texttt{non-attribue} et séparant les éléments sains des collisions.\\
-\textbf{Critères d'acceptation :} Aucune activation lancée avant achèvement complet du contrôle d'unicité.
-
-\subsubsection*{Tâche 4.2 -- Blocage automatique des QR codes doublons et alerte rouge}
-\textbf{Description :} Confine immédiatement tout QR code conflictuel détecté lors de l'activation.\\
-\textbf{Réalisation technique :} Méthode \texttt{bloquer(qrId, motif)} passant le QR à \texttt{bloque}, insertion d'une \texttt{AlerteAnomalie} (\texttt{DOUBLON\_QR}, gravité \texttt{grave}, couleur \texttt{rouge}) et notification temps réel (WebSocket/SSE) au Superadmin.\\
-\textbf{Critères d'acceptation :} Produit rattaché immédiatement verrouillé contre toute distribution ou transfert.
-
-\subsubsection*{Tâche 4.3 -- Mécanisme de régénération unitaire de QR code pour produit ciblé}
-\textbf{Description :} Permet de corriger un produit en doublon sans rejeter l'ensemble du lot.\\
-\textbf{Réalisation technique :} Endpoint \texttt{POST /api/v1/qrcodes/:id/regenerate} réservé au Superadmin, révoquant l'ancien code (conservé en historique) et liant un nouveau \texttt{CodeQR} sain au statut \texttt{non-attribue}.\\
-\textbf{Critères d'acceptation :} Nouveau QR code unique immédiatement éligible à un nouveau cycle d'activation.
-
-\subsubsection*{Tâche 4.4 -- Traitement transactionnel de l'activation en masse et passage en stock}
-\textbf{Description :} Rend opérationnels les équipements certifiés sans anomalie.\\
-\textbf{Réalisation technique :} Endpoint \texttt{POST /api/v1/qrcodes/activate-batch} sous transaction ACID basculant les \texttt{CodeQR} à \texttt{active} et les \texttt{Produit} à \texttt{en\_stock} / \texttt{valide} avec journalisation d'audit.\\
-\textbf{Critères d'acceptation :} Atomicité totale (rollback en cas d'erreur) et disponibilité immédiate pour les mouvements logistiques.
-
-\subsubsection*{Tâche 4.5 -- Interface Web d'activation par lot, alertes et actions correctives}
-\textbf{Description :} Offre une console de pilotage visuel pour activer les lots et traiter les doublons.\\
-\textbf{Réalisation technique :} Écran React listant les lots en attente, modale d'alerte rouge en cas de blocage, bouton \textit{Régénérer le QR code} par ligne incriminée et bouton \textit{Activer la sélection} avec jauge de progression.\\
-\textbf{Critères d'acceptation :} Actualisation temps réel des compteurs et badges verts \textit{Activé - En stock}.
-
-\subsubsection*{Tâche 6.1 -- Moteur de recherche produit par numéro de série et scanner caméra QR}
-\textbf{Description :} Permet l'identification instantanée d'un équipement sur Web et Mobile.\\
-\textbf{Réalisation technique :} Endpoint \texttt{GET /api/v1/products/search?q=\{query\}}, barre de recherche avec debounce sur Web, lecteur webcam \texttt{html5-qrcode} et scanner mobile \texttt{expo-barcode-scanner} / \texttt{vision-camera}.\\
-\textbf{Critères d'acceptation :} Redirection directe vers la fiche produit dès reconnaissance du QR ou affichage explicite \textit{Produit non trouvé}.
+L'identification unitaire repose sur un service de génération de QR codes haute résolution (correction d'erreur élevée) persistés en base avec le statut initial \texttt{non-attribué} et exportables en planches PDF prêtes pour l'impression. Conformément à l'architecture, seules les fiches descriptives sans QR code sont synchronisées vers Dolibarr. Avant toute activation en masse, un moteur vérifie l'unicité intra-lot et inter-lots, bloque les doublons avec alerte rouge et permet leur régénération unitaire. L'identification rapide s'effectue par recherche textuelle ou scan caméra sur web et mobile.
 
 % ==========================================
 % III.6 FONCTIONNALITÉ 4 : VENTES, AFFECTATION ET DISTRIBUTION TERRAIN
@@ -1152,39 +1315,7 @@ Ce module assure la génération, le stockage sécurisé, la synchronisation des
 
 \subsection{Ventes, affectation et distribution terrain}
 
-Ce module orchestre l'ensemble des flux commerciaux et opérationnels vers les clients et ménages bénéficiaires : commandes et expéditions interfacées avec Dolibarr (\textit{001\_tasks.md, Tâches 2.1 à 2.10}), ventes terrain par les revendeurs (\textit{001\_tasks.md, Tâches 3.1 à 3.5}) et distributions gratuites ou subventionnées avec mode hors ligne (\textit{00\_tasks\_v2.md, Tâches 7.1 à 7.5}).
-
-\subsubsection*{A. Commandes, expéditions et livraisons (Dolibarr)}
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Tâche 2.1 -- Modélisation Commande et Expédition :} tables \texttt{Commande} (statuts \texttt{1 = Validée}, \texttt{2 = Expédition en cours}, \texttt{3 = Délivrée}), \texttt{Expedition} (\texttt{quantite\_brouillon\_deduction}, photos chargement/livraison, GPS départ/arrivée) et \texttt{commande\_produits} avec statut \texttt{reserve}.
-    \item \textbf{Tâche 2.2 -- Connecteur Dolibarr commande validée :} méthode \texttt{enregistrerCommandeValidee()} récupérant le bon de commande officiel Dolibarr et basculant les produits et QR codes associés à \texttt{reserve}.
-    \item \textbf{Tâche 2.3 -- Interface Web Superadmin Commande :} page \texttt{OrdersManagementPage.tsx} (\texttt{/admin/commandes}) avec canal \texttt{commande}, récapitulatif des unités réservées, export/impression du bon de commande et appel \texttt{POST /api/v1/commandes/synchroniser}.
-    \item \textbf{Tâche 2.4 -- Mobile Début d'expédition (Agent PHAOS) :} écran \texttt{CommandeExpeditionDepartScreen.tsx} réservé au profil \texttt{PHAOS}, imposant photos du chargement et GPS certifié (\texttt{POST /api/v1/expeditions/depart}).
-    \item \textbf{Tâche 2.5 -- Synchronisation Dolibarr en cours d'expédition :} passage au statut Dolibarr \texttt{2}, mise en transit du stock et exposition du compteur d'unités en transit dans PHAOS TRACE (avec file d'attente en cas de coupure réseau).
-    \item \textbf{Tâche 2.6 -- Mobile Déclaration de livraison (Agent PHAOS) :} écran \texttt{CommandeLivraisonScreen.tsx} avec photos de déchargement/récépissé et GPS d'arrivée (\texttt{POST /api/v1/expeditions/livraison}).
-    \item \textbf{Tâche 2.7 -- Synchronisation Dolibarr commande délivrée et brouillon :} passage au statut Dolibarr \texttt{3}, récupération du Bon de livraison (BL) et mise en \textbf{brouillon} de la quantité à déduire sans altération immédiate du stock.
-    \item \textbf{Tâche 2.8 -- Interface Web rapprochement BL vs Brouillon :} page \texttt{OrdersReconciliationPage.tsx} comparant BL Dolibarr et brouillon PHAOS ; le clic sur \textit{Valider} (\texttt{POST /api/v1/expeditions/:id/valider}) déclenche la décrémentation définitive du stock dans Dolibarr.
-    \item \textbf{Tâche 2.9 -- Détection des écarts et alerte :} endpoint \texttt{POST /api/v1/expeditions/:id/anomalie} créant une \texttt{AlerteAnomalie} (\texttt{ECART\_LIVRAISON\_COMMANDE}, gravité \texttt{grave}, couleur \texttt{rouge}) et gelant le stock.
-    \item \textbf{Tâche 2.10 -- Arbitrage Superadmin (Traiter ou Bloquer) :} \texttt{POST /api/v1/expeditions/:id/traiter} (régularisation stock Dolibarr et clôture \texttt{resolue}) ou \texttt{POST /api/v1/expeditions/:id/bloquer} (statut \texttt{bloque} et verrouillage des unités en litige).
-\end{itemize}
-
-\subsubsection*{B. Ventes terrain (Agent Revendeur)}
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Tâche 3.1 -- Modélisation Vente :} table \texttt{Vente} (\texttt{agent\_id}, client, \texttt{prix\_vente} et \texttt{montant\_total} en \texttt{decimal}, \texttt{terminal\_id}, \texttt{moyen\_paiement}, \texttt{statut\_paiement}, GPS), liaison \texttt{vente\_produits} et \texttt{PiecePreuve}.
-    \item \textbf{Tâche 3.2 -- Formulaire Mobile Vente (Revendeur) :} écran \texttt{VenteTerrainScreen.tsx} restreint au profil \texttt{Revendeur}, avec scan QR des séries, calcul temps réel du total, choix du moyen de paiement et capture photo obligatoire.
-    \item \textbf{Tâche 3.3 -- Moteur transactionnel Vente :} endpoint \texttt{POST /api/v1/ventes} certifiant GPS et horodatage, passant le paiement à \texttt{paye}, le produit et le QR à \texttt{vendu}, historisant dans la section \textit{Vente} et émettant \texttt{vente.validee}.
-    \item \textbf{Tâche 3.4 -- Connecteur Dolibarr Vente :} méthode \texttt{synchroniserVenteDolibarr()} décrémentant le stock (\texttt{/stockmovements}), générant la facture payée (\texttt{/invoices}, \texttt{/payments}) et mettant à jour la fiche produit (\texttt{PUT /products/:id}) avec mécanisme de réessai.
-    \item \textbf{Tâche 3.5 -- Historique Web Vente :} page \texttt{SalesHistoryPage.tsx} (\texttt{/admin/ventes}) avec filtres avancés, consultation des preuves photo, lien facture Dolibarr, position GPS sur carte et exports Excel/CSV.
-\end{itemize}
-
-\subsubsection*{C. Distributions terrain (gratuite et subventionnée) et mode hors ligne}
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Tâche 7.1 -- Modélisation Distribution :} table \texttt{Distribution} distinguant les canaux \texttt{gratuit} et \texttt{subventionne} (avec \texttt{prix} et \texttt{statut\_paiement} obligatoires si subventionné), localité (région, commune, district), projet et liaison 1-à-1 avec \texttt{Produit} et \texttt{PiecePreuve}.
-    \item \textbf{Tâche 7.2 -- Formulaire Mobile dynamique :} bascule visuelle Gratuit/Subventionné affichant conditionnellement les champs financiers, saisie du ménage bénéficiaire et scan QR direct.
-    \item \textbf{Tâche 7.3 -- Acquisition GPS et preuves terrain :} relevé GPS haute précision verrouillé, capture photo obligatoire (bénéficiaire et fiche d'émargement) avec compression côté client et horodatage.
-    \item \textbf{Tâche 7.4 -- Exécution transactionnelle :} endpoint \texttt{POST /api/v1/distributions} vérifiant l'état \texttt{en\_stock}/\texttt{active}, rejetant les doublons (HTTP 409), décrémentant le stock et passant produit et QR à \texttt{distribue}.
-    \item \textbf{Tâche 7.5 -- Cache local et synchronisation hors ligne :} base locale mobile (SQLite / WatermelonDB), file d'attente \textit{Offline Action Queue}, écoute réseau \texttt{@react-native-community/netinfo}, synchronisation automatique en arrière-plan au retour du réseau et indicateur visuel de dossiers en attente.
-\end{itemize}
+Ce pôle couvre trois flux opérationnels complémentaires. Les commandes validées sont synchronisées avec Dolibarr pour réserver les produits, suivre l'expédition et la livraison mobile (photos, GPS), puis rapprocher le bon de livraison du brouillon système avant déduction du stock. Les ventes terrain des revendeurs génèrent automatiquement la facture payée dans Dolibarr et basculent le QR code à \texttt{vendu}. Enfin, les distributions gratuites ou subventionnées aux ménages bénéficiaires intègrent la capture GPS verrouillée, les preuves photographiques, la décrémentation atomique du stock ainsi qu'un cache local avec synchronisation hors ligne différée.
 
 % ==========================================
 % III.7 FONCTIONNALITÉ 5 : LOCALISATION ET HISTORIQUE COMPLET
@@ -1192,27 +1323,7 @@ Ce module orchestre l'ensemble des flux commerciaux et opérationnels vers les c
 
 \subsection{Localisation et historique complet}
 
-Ce volet assure la restitution unitaire complète de chaque équipement : synchronisation de la fiche commerciale, reconstitution de la frise chronologique de vie, cartographie interactive des points de passage et isolation stricte par organisation (\textit{00\_tasks\_v2.md, Tâches 6.2 à 6.5}).
-
-\subsubsection*{Tâche 6.2 -- Intégration Dolibarr pour récupération synchrone de la fiche produit}
-\textbf{Description :} Fusionne en temps réel les métadonnées commerciales de Dolibarr avec les données de traçabilité internes de PHAOS TRACE.\\
-\textbf{Réalisation technique :} Méthode \texttt{recupererFicheProduit(idProduitDolibarr)} sur \texttt{GET /api/v1/products/:id/details} dotée d'un cache mémoire (Redis, TTL 5 minutes) et d'un mode dégradé affichant les données locales PHAOS si Dolibarr est momentanément indisponible.\\
-\textbf{Critères d'acceptation :} Consultation fluide sans appel redondant à l'ERP et tolérance aux coupures de liaison Dolibarr.
-
-\subsubsection*{Tâche 6.3 -- Reconstitution de l'historique chronologique des mouvements}
-\textbf{Description :} Assemble la frise de vie complète d'un équipement depuis sa fabrication/import jusqu'à sa distribution et ses interventions SAV.\\
-\textbf{Réalisation technique :} Service \texttt{ProductHistoryService} agrégeant chronologiquement \texttt{LotImport}, \texttt{ControleInventaire}, \texttt{Transfert}, \texttt{Distribution} et anomalies, avec restitution sur composant \textit{Timeline} Web et Mobile (acteur, date, lieu, statut et accès direct aux preuves).\\
-\textbf{Critères d'acceptation :} Frise exhaustive incluant anomalies et résolutions avec ouverture directe des photos et bordereaux.
-
-\subsubsection*{Tâche 6.4 -- Cartographie interactive des points de passage, entrepôts et distributions}
-\textbf{Description :} Visualise géographiquement le parcours physique des équipements et les indicateurs de couverture territoriale.\\
-\textbf{Réalisation technique :} Composant cartographique \textbf{Leaflet / OpenStreetMap} sur Web affichant marqueurs différenciés (entrepôt, transit, PDV, bénéficiaire), tracé chronologique du trajet, infobulles détaillées et filtres par entreprise, statut, modèle et période.\\
-\textbf{Critères d'acceptation :} Recadrage automatique sur les points du parcours et mise à jour dynamique selon les filtres.
-
-\subsubsection*{Tâche 6.5 -- Cloisonnement des données par organisation et vues Web / Mobile}
-\textbf{Description :} Garantit l'isolation stricte des données entre entreprises partenaires et adapte l'ergonomie au terminal.\\
-\textbf{Réalisation technique :} Filtre de sécurité vérifiant l'appartenance organisationnelle (accès global pour Superadmin, cloisonné avec rejet HTTP 403 pour Responsable Entreprise), vue Web multi-onglets (\textit{Spécifications, Historique, Carte, Documents}) et vue Mobile synthétique.\\
-\textbf{Critères d'acceptation :} Étanchéité totale inter-entreprises et affichage optimisé sur grand écran comme sur smartphone.
+Ce module garantit la restitution complète du cycle de vie de chaque équipement. La consultation unitaire fusionne les métadonnées commerciales récupérées de Dolibarr (avec mise en cache et mode dégradé) et les événements internes assemblés dans une frise chronologique détaillée incluant preuves et anomalies. Une cartographie interactive Leaflet/OpenStreetMap retrace les entrepôts, points de vente et lieux de distribution avec filtres dynamiques, tout en assurant un cloisonnement strict des données par organisation.
 
 % ==========================================
 % III.8 FONCTIONNALITÉ 6 : GARANTIE, SAV ET INCIDENTS
@@ -1220,32 +1331,7 @@ Ce volet assure la restitution unitaire complète de chaque équipement : synchr
 
 \subsection{Garantie, SAV et incidents}
 
-Ce pôle regroupe l'ensemble du cycle après-vente : gestion des retours en stock (\textit{001\_tasks.md, Tâches 4.1 à 4.3}), déclassement définitif en rebut (\textit{Tâches 5.1 à 5.3}), activation automatique de la garantie d'un mois, suivi d'usage auprès des ménages et arbitrage SAV par le Superadmin (\textit{Tâches 6.1 à 6.7}).
-
-\subsubsection*{A. Retour produit et remise en stock (Tâches 4.1 à 4.3)}
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Tâche 4.1 -- Modélisation Retour SAV :} table \texttt{retours} (\texttt{produit\_id}, \texttt{agent\_id}, \texttt{origine\_mouvement} : \texttt{transfert}, \texttt{vente} ou \texttt{distribution}, \texttt{motif}, GPS, \texttt{entrepot\_id}) liée à \texttt{PiecePreuve}.
-    \item \textbf{Tâche 4.2 -- Canal Mobile Retour multi-profil :} écran \texttt{RetourProduitScreen.tsx} accessible aux profils \texttt{PHAOS}, \texttt{Distributeur} et \texttt{Revendeur}, imposant scan QR/série, origine, motif, photos et GPS automatique.
-    \item \textbf{Tâche 4.3 -- Recalcul de stock et remise en service :} endpoint \texttt{POST /api/v1/sav/retours} enregistrant GPS/horodatage, incrémentant le stock de l'entrepôt cible (\texttt{+1}), repassant produit et QR à \texttt{En stock} et levant tout verrouillage antérieur.
-\end{itemize}
-
-\subsubsection*{B. Rebut et blocage définitif (Tâches 5.1 à 5.3)}
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Tâche 5.1 -- Modélisation Rebut SAV :} table \texttt{rebuts} (\texttt{produit\_id}, \texttt{agent\_id}, \texttt{origine\_mouvement}, \texttt{motif} technique obligatoire, GPS, \texttt{entrepot\_id}) liée à \texttt{PiecePreuve}.
-    \item \textbf{Tâche 5.2 -- Canal Mobile Rebut :} écran \texttt{RebutProduitScreen.tsx} réservé aux profils \texttt{PHAOS} et \texttt{Distributeur}, avec scan QR, sélection d'origine, motif détaillé, photo du dommage et GPS certifié.
-    \item \textbf{Tâche 5.3 -- Moteur de mise au rebut et blocage irréversible :} endpoint \texttt{POST /api/v1/sav/rebuts} décrémentant définitivement le stock (\texttt{-1}), basculant produit et QR à \texttt{Rebuté} / \texttt{bloque} et interdisant toute réutilisation future.
-\end{itemize}
-
-\subsubsection*{C. Garantie (1 mois), suivi d'usage ménager et arbitrage SAV (Tâches 6.1 à 6.7)}
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Tâche 6.1 -- Modélisation Garantie (1 mois) :} table \texttt{garanties} (\texttt{date\_activation}, \texttt{date\_expiration} à J+30, \texttt{statut} \texttt{active}/\texttt{expiree}, \texttt{pourcentage\_restant}) et statut étendu \texttt{Sous-garantie}.
-    \item \textbf{Tâche 6.2 -- Déclenchement automatique à la remise :} listeners \texttt{@OnEvent('vente.validee')} et \texttt{@OnEvent('distribution.enregistree')} dans \texttt{GarantiesService} activant la garantie d'un mois dès la réception effective par le bénéficiaire.
-    \item \textbf{Tâche 6.3 -- Interface Web section GARANTIE :} page \texttt{WarrantySupervisionPage.tsx} (\texttt{/admin/garantie}) affichant la liste des équipements couverts, leur bénéficiaire, la jauge temps réel du pourcentage restant et des alertes visuelles (jaune J-7, rouge J-2/expiré).
-    \item \textbf{Tâche 6.4 -- Modélisation Suivi d'usage SAV :} table \texttt{suivi\_usage\_sav} (\texttt{id\_menage}, \texttt{nom\_menage}, \texttt{sensibilisation\_realisee}, \texttt{categorie\_suivi} \texttt{utilisation}/\texttt{incident}, détails normalisés, \texttt{satisfaction\_etoiles} de 1 à 5, GPS).
-    \item \textbf{Tâche 6.5 -- Formulaire Mobile Suivi d'usage :} écran \texttt{SuiviUsageScreen.tsx} (\texttt{PHAOS} et \texttt{Distributeur}) avec liste déroulante ménages (\texttt{id\_menage - nom\_menage}), toggle \textit{Sensibilisation réalisée}, listes conditionnelles (\textit{Utilisation} : mauvaises pratiques, jamais utilisé, utilisé régulièrement/partiellement ; \textit{Incident} : casse, défaut de fabrication, incompatibilité marmites locales, poignée desserrée, allumage difficile), note 1 à 5 étoiles et GPS auto.
-    \item \textbf{Tâche 6.6 -- Moteur backend Suivi d'usage :} endpoint \texttt{POST /api/v1/sav/suivi-usage} certifiant GPS et horodatage, historisant dans \textit{Suivi d'usage} et émettant une notification en cas d'incident.
-    \item \textbf{Tâche 6.7 -- Arbitrage SAV Superadmin (*Retour vs *Rebut) :} page \texttt{SavArbitrationPage.tsx} (\texttt{/admin/sav/arbitrage}) permettant au Superadmin de vérifier l'état de la garantie puis d'orienter le dossier soit vers \texttt{*Retour} (Tâche 4.3), soit vers \texttt{*Rebut} (Tâche 5.3) avec journalisation d'audit inaltérable.
-\end{itemize}
+Le service après-vente encadre les retours en stock, les mises au rebut et le suivi d'usage. Toute vente ou distribution active automatiquement une garantie d'un mois suivie en temps réel par jauge sur l'interface d'administration. Sur mobile, les agents enregistrent les retours (réintégration en stock), les rebuts (sortie définitive et blocage irréversible du QR code) ainsi que les visites de suivi d'usage auprès des ménages (sensibilisation, incidents et satisfaction). Le Superadmin arbitre ensuite chaque dossier SAV vers un retour ou un rebut audité.
 
 % ==========================================
 % III.9 FONCTIONNALITÉ 7 : TABLEAUX DE BORD, REPORTING, ACCÈS ET INTEROPÉRABILITÉ
@@ -1253,27 +1339,7 @@ Ce pôle regroupe l'ensemble du cycle après-vente : gestion des retours en stoc
 
 \subsection{Tableaux de bord, reporting, gestion des accès et interopérabilité}
 
-Ce dernier volet rassemble la gestion sécurisée des utilisateurs et des abonnements mensuels (\textit{00\_tasks\_v2.md, Tâches 1.1 à 1.6} et \textit{001\_tasks.md, Tâches 1.1 à 1.6}), les tableaux de bord analytiques et cartographiques pour les clients et institutions, ainsi que l'interopérabilité avec Dolibarr et l'orientation d'intégration avec PHAOS FIELD.
-
-\subsubsection*{A. Gestion des utilisateurs, rôles et authentification (00\_tasks\_v2, Tâches 1.1 à 1.6)}
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Tâche 1.1 -- Modélisation Utilisateurs et Rôles :} table \texttt{utilisateurs} (\texttt{id} UUID, \texttt{email} unique, \texttt{mot\_de\_passe\_hash}, \texttt{role} : \texttt{SUPERADMIN}, \texttt{RESPONSABLE\_ENTREPRISE}, \texttt{RESPONSABLE\_STOCK}, \texttt{AGENT\_TERRAIN}, \texttt{dolibarr\_tiers\_id}).
-    \item \textbf{Tâche 1.2 -- Synchronisation Tiers Dolibarr :} service \texttt{TiersDolibarrService} créant ou associant automatiquement le Tiers/Client dans Dolibarr via \texttt{DolibarrApiClient} avec gestion de résilience réseau.
-    \item \textbf{Tâche 1.3 -- Génération de mots de passe et hachage bcrypt :} \texttt{PasswordGeneratorService} ($\ge 12$ caractères, 4 classes) et \texttt{PasswordHashService} (\texttt{bcrypt} salé, sans stockage en clair).
-    \item \textbf{Tâche 1.4 -- Inscription Superadmin :} route \texttt{POST /api/v1/auth/users} et modale Web affichant une seule fois le mot de passe temporaire pour copie en un clic.
-    \item \textbf{Tâche 1.5 -- Authentification JWT et Guards RBAC :} configuration \texttt{@nestjs/jwt}, \texttt{JwtAuthGuard} et \texttt{RolesGuard} avec codes HTTP 401/403.
-    \item \textbf{Tâche 1.6 -- Login et routage dynamique Web/Mobile :} interfaces React/Tailwind et React Native (\texttt{Expo SecureStore}) redirigeant chaque profil vers son espace métier.
-\end{itemize}
-
-\subsubsection*{B. Abonnements mensuels, tableaux de bord et reporting (001\_tasks, Tâches 1.1 à 1.6)}
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Tâche 1.1 -- Modélisation Abonnement (1 mois) :} table \texttt{abonnements} liée en 1-à-1 à \texttt{Utilisateur} (\texttt{statut} : \texttt{actif}, \texttt{expire}, \texttt{suspendu}, \texttt{date\_debut}, \texttt{date\_expiration} à J+30, \texttt{pourcentage\_restant}).
-    \item \textbf{Tâche 1.2 -- Activation automatique à la création de compte :} activation atomique à l'inscription des rôles \texttt{Responsable entreprise}, \texttt{Bailleur} et \texttt{Ministère} (l'Agent terrain indépendant n'étant pas soumis à abonnement).
-    \item \textbf{Tâche 1.3 -- Calcul du pourcentage restant et Cron d'expiration :} formule dynamique linéaire de 100\,\% à 0\,\%, tâche planifiée \texttt{@Cron} basculant les comptes expirés, et endpoints Superadmin \texttt{GET /api/v1/abonnements} et \texttt{POST /api/v1/abonnements/:id/reactiver}.
-    \item \textbf{Tâche 1.4 -- Guard \texttt{SubscriptionActiveGuard} et verrouillage client :} rejet HTTP 403 (\texttt{SUBSCRIPTION\_EXPIRED}) sur les routes protégées et intercepteurs Web/Mobile bloquant l'interface dès expiration.
-    \item \textbf{Tâche 1.5 -- Section Web ABONNEMENT :} page \texttt{SubscriptionsAdminPage.tsx} (\texttt{/admin/abonnements}) avec jauge colorée (vert $> 50\,\%$, orange 20--50\,\%, rouge $< 20\,\%$) et bouton \textit{Activer} réactivant immédiatement pour un mois.
-    \item \textbf{Tâche 1.6 -- Dashboards clients, cartographie PDV et interopérabilité :} page \texttt{DonorMinistryDashboardPage.tsx} (indicateurs agrégés de déploiement et couverture pour Bailleur et Ministère), composant \texttt{PointsDeVenteMap.tsx} (cartographie des revendeurs et stocks pour le Responsable entreprise), et synchronisation bidirectionnelle continue avec Dolibarr API, préparant l'intégration directe des collectes terrain issues de \textbf{PHAOS FIELD}.
-\end{itemize}
+Ce volet sécurise l'accès à la plateforme et consolide le pilotage décisionnel. La gestion des utilisateurs repose sur la synchronisation des tiers vers Dolibarr, la génération de mots de passe hachés par bcrypt, l'authentification JWT et le contrôle d'accès par rôle. Les comptes clients bénéficient d'abonnements mensuels avec calcul du pourcentage restant, verrouillage automatique à expiration et réactivation en un clic. Enfin, des tableaux de bord dédiés aux bailleurs, ministères et entreprises, couplés à la cartographie des points de vente, préparent l'intégration directe des collectes terrain PHAOS FIELD.
 
 % ==========================================
 % PARTIE IV : ÉVALUATION DU PROJET ET PERSPECTIVES

@@ -1,0 +1,42 @@
+\babel@toc {french}{}\relax 
+\contentsline {figure}{\numberline {1}{\ignorespaces \textit {Organigramme de l'INSI (source : INSI, 2025)}}}{9}{figure.caption.4}%
+\contentsline {figure}{\numberline {2}{\ignorespaces \textit {Chaîne de valeur de la plateforme PHAOS TRACE (source : PHAOS, 2026)}}}{17}{figure.caption.6}%
+\contentsline {figure}{\numberline {3}{\ignorespaces \textit {Architecture générale en quatre couches du système PHAOS TRACE}}}{31}{figure.caption.13}%
+\contentsline {figure}{\numberline {4}{\ignorespaces \textit {Cas d'utilisation -- Module 1 : Génération et activation des QR codes}}}{32}{figure.caption.14}%
+\contentsline {figure}{\numberline {5}{\ignorespaces \textit {Cas d'utilisation -- Module 2 (1/2) : Mouvements logistiques et contrôle}}}{33}{figure.caption.16}%
+\contentsline {figure}{\numberline {6}{\ignorespaces \textit {Cas d'utilisation -- Module 2 (2/2) : Mouvements de sortie finale (ventes et distributions)}}}{34}{figure.caption.18}%
+\contentsline {figure}{\numberline {7}{\ignorespaces \textit {Cas d'utilisation -- Module 3 : Consultation des produits, lots et historiques}}}{35}{figure.caption.19}%
+\contentsline {figure}{\numberline {8}{\ignorespaces \textit {Cas d'utilisation -- Module 4 : Tableau de bord, KPI et cartographie}}}{36}{figure.caption.20}%
+\contentsline {figure}{\numberline {9}{\ignorespaces \textit {Vue d'ensemble des 12 modules du modèle de données PHAOS TRACE}}}{37}{figure.caption.21}%
+\contentsline {figure}{\numberline {10}{\ignorespaces \textit {Diagramme de classes -- Module 1 : Identité et accès}}}{38}{figure.caption.22}%
+\contentsline {figure}{\numberline {11}{\ignorespaces \textit {Diagramme de classes -- Module 2 : Organisations}}}{39}{figure.caption.23}%
+\contentsline {figure}{\numberline {12}{\ignorespaces \textit {Diagramme de classes -- Module 3 : Abonnements}}}{40}{figure.caption.24}%
+\contentsline {figure}{\numberline {13}{\ignorespaces \textit {Diagramme de classes -- Module 4 : Produits, lots et codes QR}}}{41}{figure.caption.25}%
+\contentsline {figure}{\numberline {14}{\ignorespaces \textit {Diagramme de classes -- Module 5 : Entrepôts et contrôle d'inventaire}}}{42}{figure.caption.26}%
+\contentsline {figure}{\numberline {15}{\ignorespaces \textit {Diagramme de classes -- Module 6 : Commandes et expéditions}}}{43}{figure.caption.27}%
+\contentsline {figure}{\numberline {16}{\ignorespaces \textit {Diagramme de classes -- Module 7 : Transferts entre entrepôts}}}{44}{figure.caption.28}%
+\contentsline {figure}{\numberline {17}{\ignorespaces \textit {Diagramme de classes -- Module 8 : Distribution, bénéficiaires et projets}}}{45}{figure.caption.29}%
+\contentsline {figure}{\numberline {18}{\ignorespaces \textit {Diagramme de classes -- Module 9 : Alertes et anomalies}}}{45}{figure.caption.30}%
+\contentsline {figure}{\numberline {19}{\ignorespaces \textit {Diagramme de classes -- Module 10 : Audit}}}{46}{figure.caption.31}%
+\contentsline {figure}{\numberline {20}{\ignorespaces \textit {Diagramme de classes -- Module 11 : Ventes, retours et rebuts (conceptuel)}}}{47}{figure.caption.32}%
+\contentsline {figure}{\numberline {21}{\ignorespaces \textit {Diagramme de classes -- Module 12 : Garanties et suivi d'usage (conceptuel)}}}{48}{figure.caption.33}%
+\contentsline {figure}{\numberline {22}{\ignorespaces \textit {Schéma du mécanisme de contrôle automatique et scoring de risque}}}{49}{figure.caption.34}%
+\contentsline {figure}{\numberline {23}{\ignorespaces \textit {Schéma du mécanisme de validation hybride}}}{49}{figure.caption.35}%
+\contentsline {figure}{\numberline {24}{\ignorespaces \textit {Schéma du mécanisme de gestion et de résolution des anomalies}}}{50}{figure.caption.36}%
+\contentsline {figure}{\numberline {25}{\ignorespaces \textit {Logo de TypeScript (source : \url {https://www.typescriptlang.org/})}}}{51}{figure.caption.38}%
+\contentsline {figure}{\numberline {26}{\ignorespaces \textit {Logo de JavaScript (source : \url {https://developer.mozilla.org/fr/docs/Web/JavaScript})}}}{51}{figure.caption.40}%
+\contentsline {figure}{\numberline {27}{\ignorespaces \textit {Logo de NestJS (source : \url {https://nestjs.com/})}}}{52}{figure.caption.42}%
+\contentsline {figure}{\numberline {28}{\ignorespaces \textit {Logo de React (source : \url {https://react.dev/})}}}{52}{figure.caption.44}%
+\contentsline {figure}{\numberline {29}{\ignorespaces \textit {Logo de Vite (source : \url {https://vite.dev/})}}}{53}{figure.caption.46}%
+\contentsline {figure}{\numberline {30}{\ignorespaces \textit {Logos de React Native et Expo (sources : \url {https://reactnative.dev/} et \url {https://expo.dev/})}}}{53}{figure.caption.48}%
+\contentsline {figure}{\numberline {31}{\ignorespaces \textit {Logo de Zustand (source : \url {https://zustand-demo.pmnd.rs/})}}}{54}{figure.caption.50}%
+\contentsline {figure}{\numberline {32}{\ignorespaces \textit {Logo de TypeORM (source : \url {https://typeorm.io/})}}}{54}{figure.caption.52}%
+\contentsline {figure}{\numberline {33}{\ignorespaces \textit {Logo de Socket.IO (source : \url {https://socket.io/})}}}{55}{figure.caption.54}%
+\contentsline {figure}{\numberline {34}{\ignorespaces \textit {Logos de PostgreSQL et PostGIS (sources : \url {https://www.postgresql.org/} et \url {https://postgis.net/})}}}{55}{figure.caption.56}%
+\contentsline {figure}{\numberline {35}{\ignorespaces \textit {Logo de Redis (source : \url {https://redis.io/})}}}{56}{figure.caption.58}%
+\contentsline {figure}{\numberline {36}{\ignorespaces \textit {Logo de Docker (source : \url {https://www.docker.com/})}}}{56}{figure.caption.60}%
+\contentsline {figure}{\numberline {37}{\ignorespaces \textit {Logo de pnpm (source : \url {https://pnpm.io/})}}}{57}{figure.caption.62}%
+\contentsline {figure}{\numberline {38}{\ignorespaces \textit {Logo de Jest (source : \url {https://jestjs.io/})}}}{57}{figure.caption.64}%
+\contentsline {figure}{\numberline {39}{\ignorespaces \textit {Logo de Dolibarr ERP/CRM (source : \url {https://www.dolibarr.org/})}}}{58}{figure.caption.66}%
+\contentsline {figure}{\numberline {40}{\ignorespaces \textit {Logo de MariaDB (source : \url {https://mariadb.org/})}}}{58}{figure.caption.68}%
+\contentsline {figure}{\numberline {41}{\ignorespaces \textit {Architecture technique globale de PHAOS TRACE et ses interfaces}}}{59}{figure.caption.69}%
