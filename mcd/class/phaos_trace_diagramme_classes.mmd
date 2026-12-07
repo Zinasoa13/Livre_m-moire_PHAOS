@@ -1,0 +1,123 @@
+---
+config:
+  layout: elk
+  theme: default
+  class:
+    hideEmptyMembersBox: true
+---
+classDiagram
+    direction TB
+
+    class Produit {
+        +String idProduit
+        +String nomFournisseur
+        +String modele
+        +String dimensions
+        +Float poids
+        +String variante
+        +creerFiche()
+    }
+
+    class QRCode {
+        +String idQR
+        +String numeroSerie
+        +String numeroLot
+        +String statut
+        +Date dateEtiquetage
+        +activer()
+        +changerStatut(nouveauStatut: String)
+        +verifierValidite()
+    }
+
+    class Depot {
+        +String idDepot
+        +String nomDepot
+        +String localisation
+        +listerStock()
+    }
+
+    class MouvementStock {
+        +String idMouvement
+        +String typeMouvement
+        +Int quantiteEnvoyee
+        +Int quantiteRecue
+        +Date dateMouvement
+        +String statutMouvement
+        +initialiserTransfert()
+        +detecterEcart()
+        +validerParSuperviseur()
+    }
+
+    class Commande {
+        +String idCommande
+        +Date dateCommande
+        +String statutCommande
+        +Float montantTotal
+        +reserverStock()
+        +verifierDisponibilite()
+    }
+
+    class VenteDistribution {
+        +String idVente
+        +String canalVente
+        +Date dateVente
+        +Float montantPaye
+        +enregistrerVente()
+        +genererEcheancier()
+    }
+
+    class Garantie {
+        +String idGarantie
+        +Date dateDebut
+        +Date dateFin
+        +String statutGarantie
+        +activerGarantie()
+        +verifierExpiration()
+    }
+
+    class ReclamationSAV {
+        +String idSAV
+        +String typeProbleme
+        +String description
+        +String statutSAV
+        +soumettreReclamation()
+        +traiterSAV()
+    }
+
+    class Utilisateur {
+        +String idUtilisateur
+        +String nom
+        +String email
+        +String role
+        +String statutCompte
+        +verifierDroitsAcces()
+        +gererProfil()
+    }
+
+    class PreuveTerrain {
+        +String idPreuve
+        +String typePreuve
+        +String urlFichier
+        +String coordonneesGPS
+        +Date dateCapture
+        +uploaderPreuve()
+    }
+
+    class Abonnement {
+        +String idAbonnement
+        +String typeAcces
+        +Date dateDebut
+        +Date dateFin
+        +Boolean estActif
+        +verifierAbonnement()
+    }
+
+    Produit "1" -- "1..*" QRCode : génère
+    Depot "1" -- "0..*" QRCode : contient
+    Utilisateur "1" -- "0..*" MouvementStock : effectue
+    QRCode "1" -- "0..*" MouvementStock : subit
+    Commande "1" -- "0..*" QRCode : réserve
+    QRCode "1" -- "1" Garantie : possède
+    Garantie "1" -- "0..*" ReclamationSAV : fait l'objet de
+    MouvementStock "1" -- "1..*" PreuveTerrain : justifié par
+    Utilisateur "1" -- "0..1" Abonnement : souscrit à

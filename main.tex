@@ -1,0 +1,99 @@
+
+\documentclass[12pt,a4paper]{article}
+
+% ==========================================
+% PACKAGES
+% ==========================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[a4paper, margin=2cm]{geometry}
+
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, shapes.geometric, positioning, fit, backgrounds, calc}
+\usepackage[most]{tcolorbox}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{cellspace}
+\usepackage{subcaption}
+\usepackage{placeins}
+
+% ==========================================
+% CONFIGURATION GÉNÉRALE
+% ==========================================
+
+\onehalfspacing
+\emergencystretch=2em
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdftitle={Mémoire de projet - PHAOS TRACE},
+    pdfauthor={Zinasoa Fiderana Andriamanoro}
+}
+
+% ==========================================
+% CONFIGURATION DES TITRES
+% ==========================================
+
+% Grandes sections : centrées
+\titleformat{\section}
+    {\normalfont\bfseries\centering\MakeUppercase}
+    {\thesection}
+    {1em}
+    {}
+
+% Sous-sections : alignées à gauche
+\titleformat{\subsection}
+    {\normalfont\bfseries}
+    {\thesubsection}
+    {1em}
+    {}
+
+% Sous-sous-sections : alignées à gauche
+\titleformat{\subsubsection}
+    {\normalfont\bfseries}
+    {\thesubsubsection}
+    {1em}
+    {}
+
+% ==========================================
+% DOCUMENT
+% ==========================================
+
+\begin{document}
+
+% Page de couverture
+\input{pages/couverture/Couverture}
+
+% Page de garde
+\newpage
+\thispagestyle{empty}
+\mbox{}
+\newpage
+
+% Remerciements
+\input{pages/remerciements/remerciements}
+
+% Sommaire
+\input{pages/sommaire/Sommaire}
+
+% Introduction générale
+\input{pages/introduction/Introduction}
+
+% Présentation de l'INSI
+\input{pages/presentation_insi/PresentationINSI}
+
+% Développement du projet
+\input{pages/developpement/developpement}
+
+\end{document}

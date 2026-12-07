@@ -1,0 +1,52 @@
+flowchart TD
+subgraph C["Commercial"]
+A(["Début Commande Directe"]):::s
+B["Importe ou saisit le bon de commande direct"]:::p
+D[/"Saisie : id_commande, id_client, nom, contact, email, adresse de livraison, Incoterms, articles, quantité, numéro de lot, montant total, taxes TVA, total TTC, frais annexes"/]:::d
+LV["Transport et livraison au client final : scan à l'arrivée"]:::p
+LP[/"Preuves : signature du BL + photos + GPS"/]:::o
+end
+subgraph S["Système PHAOS / Moteur CTRL"]
+E{"CTRL : Stock physique disponible ?"}:::x
+X["Commande bloquée ou en attente d'approvisionnement"]:::a
+X1[/"Statut Commande : En attente / Bloquée"/]:::t
+V["Validation de la commande"]:::p
+V1[/"Statut Commande : Commandée<br/>Statut QR : Commandé"/]:::t
+RS["Réservation du stock pour la commande"]:::p
+RS1[/"Statut QR : Réservé<br/>État Produit : Réservé (stock réservé, non disponible)"/]:::t
+G{"CTRL : Validation départ OK ?"}:::x
+J["Mise à jour"]:::p
+J1[/"Statut Commande : Expédiée<br/>Statut Expédition : Débutée / En transit<br/>Statut QR : En expédition / En transit<br/>État Produit : En transit indisponible<br/>Statut Garantie : Non activée (stock/transit)"/]:::t
+Q{"CTRL : Validation livraison OK ?"}:::x
+AJ["Ajustement / Correction sans modifier le stock : nouveau passage CTRL + validation humaine"]:::a
+U["Décrémentation définitive du stock"]:::p
+U1[/"Statut Commande : Livrée<br/>Statut Expédition : Terminée<br/>Statut QR : Livré / Client final<br/>Statut Garantie : Active (réception effective, preuve de livraison)<br/>État Produit : Sous-garantie"/]:::t
+DB[("Stock mis à jour")]:::b
+end
+subgraph R["Responsable production / stock"]
+H["Prépare l'expédition : bon de livraison, feuille d'expédition"]:::p
+H1[/"Statut Expédition : Non débutée"/]:::t
+I["Scan des unités à l'expédition"]:::p
+IP[/"Preuves : photos + GPS"/]:::o
+end
+Z(["Fin Commande, Expédition et Livraison"]):::f
+A-->B-->D-->E
+E-->|"NON"|X-->X1-->Z
+E-->|"OUI"|V-->V1-->RS-->RS1-->H-->H1-->I-->IP-->G
+G-->|"NON"|AJ
+G-->|"OUI"|J-->J1-->LV-->LP-->Q
+Q-->|"NON"|AJ
+AJ-->Z
+Q-->|"OUI"|U-->U1-->DB-->Z
+classDef s fill:#2ecc71,stroke:#1e8449,color:#17202a
+classDef f fill:#ec7063,stroke:#922b21,color:#17202a
+classDef p fill:#ffffff,stroke:#2c3e50,color:#17202a
+classDef x fill:#ffffff,stroke:#2980b9,stroke-width:3px,color:#17202a
+classDef d fill:#fef9e7,stroke:#b7950b,color:#17202a
+classDef o fill:#f0b27a,stroke:#af601a,color:#17202a
+classDef t fill:#ebf5fb,stroke:#2980b9,color:#17202a
+classDef a fill:#cb4335,stroke:#7b241c,color:#ffffff
+classDef b fill:#f5cba7,stroke:#af601a,color:#17202a
+style C fill:#fcf0f8,stroke:#d8b4e2,color:#17202a
+style S fill:#edf9f7,stroke:#a3e4d7,color:#17202a
+style R fill:#fff5eb,stroke:#f8c471,color:#17202a

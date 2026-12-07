@@ -1,0 +1,55 @@
+---
+title: "Workflow 2 - Transfert Inter-Dépôts & Gestion des Écarts (PHAOS TRACE)"
+---
+sequenceDiagram
+    autonumber
+    actor AgentOrigine as Agent Dépôt<br/>Origine
+    participant AppMobile as Application Mobile
+    participant MoteurCTRL as Moteur de Contrôle CTRL
+    participant BDD as Base de Données
+    actor AgentDest as Agent Dépôt<br/>Destinataire
+    actor Superviseur as Analyste Superviseur
+
+    AgentOrigine->>AppMobile: 1. scannerQR & saisirTransfert(qte, dest, photos, GPS)
+    activate AppMobile
+    AppMobile->>MoteurCTRL: 2. initierTransfert(id_qr, qte_envoyee, preuves)
+    activate MoteurCTRL
+    MoteurCTRL->>BDD: 3. verifierDisponibiliteEtStatutQR()
+    activate BDD
+    BDD-->>MoteurCTRL: 4. retournerStatutStock()
+    deactivate BDD
+
+    alt Contrôle Départ OK : Si Valide
+        MoteurCTRL->>BDD: 5. decrementerStockOrigine & passerEnTransit()
+        activate BDD
+        BDD-->>MoteurCTRL: 6. confirmationTransit()
+        deactivate BDD
+        MoteurCTRL-->>AppMobile: 7. validationTransfertEnTransit()
+    else Contrôle Départ KO : Si Invalide
+        MoteurCTRL-->>AppMobile: 5b. bloquerTransfert()
+    end
+    deactivate MoteurCTRL
+    deactivate AppMobile
+
+    AgentDest->>AppMobile: 8. receptionnerLot & scannerQR & saisirReception(qte_recue, preuves)
+    activate AppMobile
+    AppMobile->>MoteurCTRL: 9. soumettreReception(qte_recue, id_qr)
+    activate MoteurCTRL
+
+    alt Contrôle Réception Conforme : Si Conforme (qte_recue == qte_envoyee)
+        MoteurCTRL->>BDD: 10. incrementerStockDestination & statut = En stock
+        activate BDD
+        BDD-->>MoteurCTRL: 11. miseAJourStockFinal()
+        deactivate BDD
+        MoteurCTRL-->>AppMobile: 12. notifierTransfertTermine()
+    else Écart Détecté : Si Anomalie
+        MoteurCTRL->>BDD: 10b. bloquerTransaction & statut = Ajustement/Correction
+        activate BDD
+        deactivate BDD
+        MoteurCTRL-->>Superviseur: 11b. alerteAjustementStock(id_mouvement)
+        activate Superviseur
+        Superviseur->>MoteurCTRL: 12b. validerCorrectionManuelle(nouvelles_preuves)
+        deactivate Superviseur
+    end
+    deactivate MoteurCTRL
+    deactivate AppMobile

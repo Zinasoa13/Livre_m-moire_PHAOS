@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moteur de Contrôle CTRL & Traitement des Anomalies</title><style>body{margin:0;padding:16px;background:#fff;color:#17202a;font-family:"Segoe UI",Arial,sans-serif}h1{font-size:20px;margin:0 0 8px}.lg{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;margin-bottom:12px}.lg span{padding:3px 8px;border:1px solid #2c3e50;border-radius:4px}.w{overflow-x:auto}</style></head><body><h1>Moteur de Contrôle CTRL & Traitement des Anomalies</h1><div class="lg"><span style="background:#2ecc71;color:#17202a">Début</span><span style="background:#ec7063;color:#17202a">Fin</span><span style="background:#fff;color:#17202a">Processus</span><span style="background:#fff;color:#17202a">Décision CTRL</span><span style="background:#fef9e7;color:#17202a">Données</span><span style="background:#f0b27a;color:#17202a">Preuves terrain</span><span style="background:#ebf5fb;color:#17202a">Statut</span><span style="background:#cb4335;color:#fff">Alerte / Blocage</span><span style="background:#f5cba7;color:#17202a">Base de données</span></div><div class="w"><pre class="mermaid">
+flowchart TD
+subgraph U["Utilisateur terrain / bureau"]
+A(["Début Soumission Enregistrement"]):::s
+B["Saisie ou import de l'enregistrement"]:::p
+P[/"Preuves terrain : photos, GPS, pièces justificatives"/]:::o
+K[/"Correction et renvoi avec nouvelles preuves"/]:::d
+end
+subgraph S["Système PHAOS / Moteur CTRL"]
+T[/"Statut : Brouillon puis Soumis"/]:::t
+C["Contrôles automatiques : doublons, cohérence des dates, risque de stock négatif, pièces justificatives, référence, GPS, QR déjà utilisé"]:::p
+D{"CTRL : Score de risque ?"}:::x
+E["Applique l'effet : stock, statut QR"]:::p
+V[/"Transaction : Validée"/]:::t
+DB[("Stock Final = Stock Initial + Entrées Validées - Sorties Validées")]:::b
+M["Mise en attente"]:::p
+M1[/"Statut : En attente de correction"/]:::t
+X["Blocage : Statut Bloqué, contrôle requis"]:::a
+Q[/"Statut QR : Bloqué"/]:::t
+AJ[/"Statut Mouvement : Ajustement / Correction&lt;br/&gt;Stock inchangé tant que CTRL + validation humaine ne sont pas repassés"/]:::t
+CO[/"Statut : Corrigé"/]:::t
+N["Aucun effet sur le stock"]:::p
+R1[/"Statut : Rejeté + Motif"/]:::t
+end
+subgraph H["Superviseur / Responsable de stock"]
+Y["Analyse l'anomalie"]:::p
+W{"Décision Superviseur ?"}:::x
+end
+Z(["Fin Moteur CTRL"]):::f
+A--&gt;B--&gt;P--&gt;T--&gt;C--&gt;D
+D--&gt;|"Conforme"|E--&gt;V--&gt;DB--&gt;Z
+D--&gt;|"Mineure"|M--&gt;M1--&gt;Y
+D--&gt;|"Majeure"|X--&gt;Q--&gt;Y
+Y--&gt;W
+W--&gt;|"Demande de correction"|AJ--&gt;K--&gt;CO--&gt;C
+W--&gt;|"Rejet définitif"|N--&gt;R1--&gt;Z
+classDef s fill:#2ecc71,stroke:#1e8449,color:#17202a
+classDef f fill:#ec7063,stroke:#922b21,color:#17202a
+classDef p fill:#ffffff,stroke:#2c3e50,color:#17202a
+classDef x fill:#ffffff,stroke:#2980b9,stroke-width:3px,color:#17202a
+classDef d fill:#fef9e7,stroke:#b7950b,color:#17202a
+classDef o fill:#f0b27a,stroke:#af601a,color:#17202a
+classDef t fill:#ebf5fb,stroke:#2980b9,color:#17202a
+classDef a fill:#cb4335,stroke:#7b241c,color:#ffffff
+classDef b fill:#f5cba7,stroke:#af601a,color:#17202a
+style U fill:#fcf0f8,stroke:#d8b4e2,color:#17202a
+style S fill:#edf9f7,stroke:#a3e4d7,color:#17202a
+style H fill:#fff5eb,stroke:#f8c471,color:#17202a
+</pre></div><script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script><script>mermaid.initialize({startOnLoad:true,securityLevel:"loose",theme:"base",themeVariables:{fontSize:"14px",lineColor:"#2c3e50",edgeLabelBackground:"#ffffff"},flowchart:{htmlLabels:true,useMaxWidth:false,curve:"basis"}});</script></body></html>

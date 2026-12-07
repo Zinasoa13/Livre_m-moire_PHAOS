@@ -1,0 +1,33 @@
+---
+title: "Workflow 1 - Référencement & Initialisation des QR Codes (PHAOS TRACE)"
+---
+sequenceDiagram
+    autonumber
+    actor RespStock as Responsable Produit<br/>/ Stock
+    participant AppWeb as Application Web PHAOS
+    participant MoteurCTRL as Système PHAOS<br/>/ Moteur de Contrôle
+    participant BDD as Base de Données
+
+    RespStock->>AppWeb: 1. uploaderFichierExcel(mapping_donnees)
+    activate AppWeb
+    AppWeb->>MoteurCTRL: 2. soumettreImportFabrication(fichier)
+    activate MoteurCTRL
+    MoteurCTRL->MoteurCTRL: 3. verifierFormatEtDoublons()
+    MoteurCTRL->>BDD: 4. enregistrerDonneesBrutes()
+    activate BDD
+    BDD-->>MoteurCTRL: 5. confirmationEnregistrement()
+    deactivate BDD
+
+    alt Validation du Moteur CTRL : Cas Conforme / OUI
+        MoteurCTRL->>BDD: 6. genererEtAttribuerQR(serie, lot, ref)
+        activate BDD
+        BDD-->>MoteurCTRL: 7. statusQR = Créé / Attribué
+        deactivate BDD
+        MoteurCTRL-->>AppWeb: 8. notifierSuccesImport()
+        AppWeb-->>RespStock: 9. afficherRapportValidation()
+    else Cas Non Conforme / NON
+        MoteurCTRL-->>AppWeb: 6b. genererRapportErreursLigneParLigne()
+        AppWeb-->>RespStock: 7b. afficherErreursEtDemanderCorrection()
+    end
+    deactivate MoteurCTRL
+    deactivate AppWeb

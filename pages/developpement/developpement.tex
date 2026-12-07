@@ -1,0 +1,1565 @@
+% ==========================================
+% DÉVELOPPEMENT DU PROJET
+% ==========================================
+
+\newpage
+
+% ==========================================
+% PARTIE I : CONTEXTE GÉNÉRAL DU PROJET
+% ==========================================
+
+\section*{I. CONTEXTE GÉNÉRAL DU PROJET}
+\addcontentsline{toc}{section}{I. CONTEXTE GÉNÉRAL DU PROJET}
+
+\setcounter{subsection}{0}
+\renewcommand{\thesubsection}{I.\arabic{subsection}}
+
+% ==========================================
+% I.1 PRÉSENTATION DE L'ENTREPRISE D'ACCUEIL : PHAOS
+% ==========================================
+
+\subsection{Présentation de l'entreprise d'accueil : PHAOS}
+
+PHAOS est un cabinet de conseil et d'ingénierie basé à Madagascar. Il combine expertise technique, innovation et intégrité pour accompagner ses clients dans la réussite de leurs projets énergétiques et infrastructurels.
+
+Premier cabinet d'audit énergétique malagasy, PHAOS a été fondé par deux experts en énergie partageant une vision commune : faire de l'efficacité énergétique un levier de développement durable à Madagascar. Basé à Antananarivo, le cabinet intervient sur l'ensemble du territoire national pour accompagner les acteurs publics et privés dans la conception, l'analyse et la mise en œuvre de projets énergétiques. Sa spécialisation porte sur l'audit, le conseil, l'étude, l'accompagnement et la formation.
+
+\subsubsection*{1. Valeurs}
+
+Selon la rubrique « ADN de PHAOS » du site officiel (\url{https://cabinetphaos.com/}), les valeurs fondamentales du cabinet sont :
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Innovation vers l'excellence :} recherche constante de solutions techniques et numériques performantes ;
+    \item \textbf{Professionnalisme et intégrité :} rigueur méthodologique, transparence et respect des engagements ;
+    \item \textbf{Solidarité vers la durabilité :} accompagnement des territoires et des populations vers une transition énergétique durable.
+\end{itemize}
+
+\subsubsection*{2. Mission}
+
+PHAOS s'engage à maximiser le potentiel énergétique de ses clients en optimisant leur efficacité opérationnelle, en réduisant leurs coûts et en diminuant leur impact environnemental, tout en respectant les plus hauts standards de qualité et d'intégrité.
+
+\subsubsection*{3. Vision}
+
+Être le leader incontesté du conseil en énergie à Madagascar et en Afrique, en proposant des solutions novatrices et durables pour favoriser la transformation énergétique et technologique des entreprises.
+
+% ==========================================
+% I.2 PRÉSENTATION DE PHAOS TRACE ET IDENTIFICATION DU PROJET
+% ==========================================
+
+\subsection{Présentation de PHAOS TRACE et identification du projet}
+
+\textbf{PHAOS TRACE} est la plateforme numérique mère de traçabilité, de suivi et de performance des activités énergétiques conçue par PHAOS. Elle repose sur une vision intégrée articulée autour de cinq piliers : \textit{Traçabilité}, \textit{Qualité}, \textit{Performance}, \textit{Géolocalisation} et \textit{Décision}. Son rôle est de tracer les opérations, vérifier les preuves, mesurer les performances et piloter les résultats.
+
+\subsubsection*{1. Positionnement et répartition des responsabilités (« Qui fait quoi ? »)}
+
+Le modèle opérationnel de PHAOS TRACE repose sur une séparation claire des responsabilités entre la plateforme mère et les entreprises clientes :
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Ce que l'entreprise cliente gère :} chaque entreprise reste pleinement responsable de ses propres opérations métier (produits, stocks, ventes, clients/bénéficiaires, livraisons/distributions, garantie et service après-vente).
+    \item \textbf{Ce que PHAOS fournit :} PHAOS assure la conception de la plateforme, l'administration technique, le paramétrage et les évolutions, l'hébergement et la sécurité, la mise à disposition des tableaux de bord, la supervision autorisée ainsi que l'accompagnement. PHAOS ne gère pas les opérations à la place des entreprises.
+\end{itemize}
+
+Cette architecture multi-entreprises et multi-modules garantit une gestion décentralisée et un cloisonnement strict des données par organisation. Par exemple, le traitement physique du SAV est assuré par l'entreprise, tandis que PHAOS TRACE permet de l'enregistrer, de le suivre et de le visualiser.
+
+\subsubsection*{2. Architecture modulaire et focus sur le module COOKTRACE}
+
+La plateforme PHAOS TRACE se compose d'un socle commun et de modules sectoriels spécialisés :
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{TRACE CORE :} administration, gestion des abonnements, droits d'accès et journal d'audit ;
+    \item \textbf{COOKTRACE :} module dédié à la cuisson propre (\textit{Clean Cooking}), assurant la traçabilité des foyers améliorés et des \textit{Fatana}, le suivi des ventes et des usages ;
+    \item \textbf{ENERGIETRACE :} module dédié à l'électrification rurale, couvrant le suivi des sites, des compteurs et des abonnés.
+\end{itemize}
+
+En particulier, le module \textbf{COOKTRACE} permet de tracer les foyers améliorés selon trois modalités complémentaires aboutissant à une fiche validée avec des données complètes et traçables :
+\begin{enumerate}
+    \item \textbf{QR code :} identifiant unitaire, scan sur terrain, vente et preuve — utilisé pour la vente unitaire de foyers améliorés ou de \textit{Fatana}, l'authentification du produit (lutte contre la fraude), le suivi d'usage chez le bénéficiaire et le contrôle terrain (photos, GPS) ;
+    \item \textbf{Enregistrement manuel :} modèle, lot, quantité, vendeur et bénéficiaire — adapté aux \textit{Fatana} sans QR code, à la gestion de stock par lot, aux distributeurs simples ou aux contextes à faible connectivité ;
+    \item \textbf{Import Excel :} fichier historique, mapping, contrôle et reprise dans CookTrace depuis des registres existants.
+\end{enumerate}
+
+Dans le processus de vente d'un foyer amélioré (\textit{Production $\rightarrow$ Stock $\rightarrow$ Vente / distribution $\rightarrow$ Livraison $\rightarrow$ Vérification $\rightarrow$ Usage suivi}), le scan seul ne prouve pas la vente : il doit obligatoirement être complété par des données contextuelles et des preuves numériques.
+
+\subsubsection*{3. Chaîne de valeur de PHAOS TRACE}
+
+La chaîne de valeur de PHAOS TRACE structure le parcours de la donnée depuis l'initialisation des référentiels jusqu'à l'aide à la décision stratégique, en cinq étapes séquentielles illustrées ci-dessous.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=0.5cm and 0.45cm,
+        stepbox/.style={
+            rectangle, rounded corners=4pt, draw=orange!80!black, fill=orange!8,
+            text width=2.45cm, minimum height=2.2cm, align=center, font=\footnotesize
+        },
+        badge/.style={
+            circle, fill=orange!85!black, text=white, font=\bfseries\scriptsize, inner sep=2pt
+        },
+        arrow/.style={-{Stealth[length=2.5mm]}, thick, orange!80!black}
+    ]
+        \node[stepbox] (s1) {\textbf{1. Référencer}\\[3pt]\scriptsize Acteurs, produits, sites, équipements.};
+        \node[stepbox, right=of s1] (s2) {\textbf{2. Enregistrer}\\[3pt]\scriptsize Production, stock, ventes, raccordements.};
+        \node[stepbox, right=of s2] (s3) {\textbf{3. Vérifier}\\[3pt]\scriptsize Preuves, photos, GPS, documents, contrôles.};
+        \node[stepbox, right=of s3] (s4) {\textbf{4. Calculer}\\[3pt]\scriptsize Ratios, performances, indicateurs, alertes.};
+        \node[stepbox, right=of s4] (s5) {\textbf{5. Exploiter}\\[3pt]\scriptsize Tableaux de bord, cartes, décisions, reporting.};
+
+        \draw[arrow] (s1) -- (s2);
+        \draw[arrow] (s2) -- (s3);
+        \draw[arrow] (s3) -- (s4);
+        \draw[arrow] (s4) -- (s5);
+
+        \node[draw=gray!60, fill=gray!8, rounded corners=3pt, below=0.55cm of s1, xshift=1.45cm, text width=4.3cm, align=center, font=\scriptsize] (m1) {\textbf{TRACE CORE}\\Administration, abonnements, droits, audit};
+        \node[draw=gray!60, fill=gray!8, rounded corners=3pt, right=0.35cm of m1, text width=4.3cm, align=center, font=\scriptsize] (m2) {\textbf{COOKTRACE}\\Cuisson propre, foyers améliorés, ventes, usages};
+        \node[draw=gray!60, fill=gray!8, rounded corners=3pt, right=0.35cm of m2, text width=4.3cm, align=center, font=\scriptsize] (m3) {\textbf{ENERGIETRACE}\\Électrification rurale, sites, compteurs, abonnés};
+    \end{tikzpicture}
+    \caption{\textit{Chaîne de valeur de la plateforme PHAOS TRACE (source : PHAOS, 2026)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce schéma met en évidence la progression continue de la donnée au sein de PHAOS TRACE, depuis son initialisation jusqu'à son exploitation décisionnelle. Les cinq étapes forment une chaîne de valeur fermée : le \textit{référencement} pose le socle d'identité des acteurs et des équipements, l'\textit{enregistrement} capture chaque événement opérationnel, la \textit{vérification} garantit la fiabilité par des preuves numériques (photos, GPS), le \textit{calcul} transforme ces données brutes en indicateurs et alertes, et l'\textit{exploitation} restitue des tableaux de bord et cartographies exploitables. Le socle \textit{TRACE CORE} irrigue transversalement les deux modules métier (\textit{COOKTRACE} et \textit{ENERGIETRACE}), assurant une gouvernance homogène des droits et de l'audit.
+
+\subsubsection*{4. Vision métier}
+
+L'objectif premier des programmes accompagnés est de réduire la déforestation en favorisant l'adoption de solutions durables (telles que les équipements de cuisson propre) auprès d'un plus grand nombre de ménages et de régions. Toutefois, les entreprises et porteurs de projets manquent de visibilité sur l'écoulement réel de leurs produits sur le terrain :
+
+\begin{itemize}[label=\textbullet]
+    \item Elles ne savent pas exactement dans quelles régions leurs produits sont distribués ;
+    \item Elles ignorent quels distributeurs ou points de vente sont réellement actifs ;
+    \item Elles connaissent les quantités vendues par leurs propres services, mais pas nécessairement celles vendues jusqu'au client final ;
+    \item Elles ne savent pas pourquoi certains produits se vendent mieux dans certaines zones que dans d'autres ;
+    \item Elles ont du mal à suivre les garanties, les retours et les interventions après-vente ;
+    \item Elles ne disposent pas d'une vision consolidée des informations provenant de tous leurs partenaires.
+\end{itemize}
+
+% ==========================================
+% I.3 CONTEXTE ET PROBLÉMATIQUE MÉTIER
+% ==========================================
+
+\subsection{Contexte et problématique métier}
+
+Dans les programmes de cuisson propre et d'électrification rurale à Madagascar, la chaîne de distribution implique de multiples intermédiaires (fabricants, entrepôts, distributeurs, revendeurs, agents terrain) opérant souvent dans des zones rurales à connectivité limitée. L'absence d'identification unitaire et la persistance de supports papier fragmentés engendrent des angles morts critiques : impossibilité de vérifier la remise effective au bénéficiaire final, écarts de stock non détectés lors des transferts, difficulté de justification auprès des bailleurs de fonds et suivi lacunaire du service après-vente.
+
+La problématique métier consiste donc à doter PHAOS et ses entreprises clientes d'un dispositif numérique unifié permettant de suivre chaque équipement individuellement de sa fabrication jusqu'à son usage final, de fiabiliser les preuves de terrain (géolocalisation, photographies), de contrôler automatiquement les anomalies et d'interfacer ces flux avec l'ERP de gestion commerciale (Dolibarr).
+
+% ==========================================
+% I.4 OBJECTIFS ET RÉSULTATS ATTENDUS DU PROJET
+% ==========================================
+
+\subsection{Objectifs et résultats attendus du projet}
+
+\subsubsection*{1. Objectifs du projet}
+
+D'après la cartographie de la vision métier de PHAOS TRACE, le projet poursuit cinq objectifs principaux :
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Suivi et traçabilité des produits :} assurer l'identification unitaire, la localisation, le parcours et l'historique des statuts de chaque équipement (foyers améliorés, réchauds ADES, réchauds à éthanol, réchauds électriques, biocharbon et autres technologies de cuisson propre) ;
+    \item \textbf{Visibilité sur le terrain :} répondre avec précision aux questions opérationnelles clés (\textit{Où ? Qui ? À qui ? Statut ? État ? Combien ?}) ;
+    \item \textbf{Développement du marché :} identifier les zones porteuses et les réseaux de distribution actifs ;
+    \item \textbf{Vision environnementale :} mesurer l'adoption réelle des équipements pour appuyer la réduction de la déforestation et le suivi d'impact ;
+    \item \textbf{Aide à la décision :} fournir des tableaux de bord, analyses temporelles, cartographies et rapports consolidés.
+\end{itemize}
+
+\subsubsection*{2. Résultats attendus}
+
+À l'issue de la mise en œuvre de la plateforme PHAOS TRACE, les huit résultats suivants sont attendus :
+
+\begin{enumerate}
+    \item \textbf{Centralisation des données et des opérations :} regrouper sur une plateforme unique les informations relatives aux produits, stocks, commandes, transferts, distributions et bénéficiaires.
+    \item \textbf{Traçabilité des équipements :} suivre chaque équipement depuis son référencement jusqu'à sa distribution au bénéficiaire final via QR code ou numéro de série.
+    \item \textbf{Amélioration du suivi des stocks et des mouvements :} offrir une visibilité complète sur les entrées, sorties, transferts et réceptions entre entrepôts et points de distribution.
+    \item \textbf{Fiabilisation des opérations de terrain :} collecter des données vérifiables grâce à la géolocalisation GPS, aux photographies, aux signatures électroniques et aux pièces justificatives.
+    \item \textbf{Renforcement du contrôle et de la détection des anomalies :} identifier rapidement les incohérences, doublons, écarts de stock et anomalies de transfert ou de distribution.
+    \item \textbf{Amélioration de la continuité des activités :} permettre la collecte hors ligne avec synchronisation différée au retour de la connexion.
+    \item \textbf{Amélioration du pilotage et de la prise de décision :} fournir des tableaux de bord, indicateurs et rapports fondés sur des données fiables.
+    \item \textbf{Renforcement du suivi des bénéficiaires et de l'impact des programmes :} faciliter la consultation de l'historique des équipements et l'évaluation des programmes d'électrification rurale et de cuisson propre.
+\end{enumerate}
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.4}
+    \begin{tabular}{|p{0.28\textwidth}|p{0.62\textwidth}|}
+        \hline
+        \textbf{Domaine} & \textbf{Résultat attendu} \\
+        \hline
+        Gestion des données & Données centralisées et structurées \\
+        \hline
+        Traçabilité & Historique consultable des équipements \\
+        \hline
+        Gestion des stocks & Mouvements mieux contrôlés \\
+        \hline
+        Collecte terrain & Preuves numériques fiables \\
+        \hline
+        Contrôle & Anomalies et incohérences détectables \\
+        \hline
+        Mobilité & Collecte hors ligne et synchronisation \\
+        \hline
+        Reporting & Tableaux de bord et rapports exploitables \\
+        \hline
+        Impact & Meilleur suivi des bénéficiaires et des programmes \\
+        \hline
+    \end{tabular}
+    \caption{\textit{Synthèse des résultats attendus de la plateforme PHAOS TRACE}}
+\end{table}
+
+% ==========================================
+% I.5 PÉRIMÈTRE FONCTIONNEL ET LIMITES DU PROJET
+% ==========================================
+
+\subsection{Périmètre fonctionnel et limites du projet}
+
+\subsubsection*{1. Périmètre fonctionnel}
+
+PHAOS TRACE fonctionne comme une \textbf{plateforme mère multi-entreprises} reposant sur une gestion décentralisée et une supervision encadrée. Chaque entreprise cliente (Entreprise 1, Entreprise 2, Entreprise 3, etc.) gère son propre périmètre (produits, stocks, ventes, clients, garantie/SAV) avec un cloisonnement strict des données : chaque organisation ne voit que ses propres informations, tandis que PHAOS administre techniquement l'outil et accède à un reporting global consolidé sans ingérence dans les opérations internes des entreprises.
+
+Ce fonctionnement s'articule directement avec la chaîne de valeur grâce au \textbf{synoptique général de PHAOS TRACE} (« du référencement initial au reporting vérifié »), structuré en huit étapes et quatre jalons de contrôle (\textit{Gates}) :
+\begin{enumerate}
+    \item \textbf{Référencement} (organisations, produits, sites, utilisateurs) et \textbf{Activation} (modules, abonnements, droits d'accès) $\rightarrow$ \textit{Gate 1 : référentiels actifs} ;
+    \item \textbf{Saisie / import} (formulaires, QR, Excel, API) et \textbf{Enregistrement} (production, stock, ventes, raccordements) $\rightarrow$ \textit{Gate 2 : données reçues} ;
+    \item \textbf{Preuves} (photos, GPS, pièces jointes, documents) et \textbf{Contrôles} (doublons, cohérence, stock, autorisations) $\rightarrow$ \textit{Gate 3 : preuves vérifiées} ;
+    \item \textbf{Calculs} (ratios, performances, indicateurs) et \textbf{Exploitation} (tableaux de bord, cartes, reporting) $\rightarrow$ \textit{Gate 4 : résultats consolidés}.
+\end{enumerate}
+
+Ainsi se matérialise la chaîne TRACE : \textit{Référentiel $\rightarrow$ Événement $\rightarrow$ Preuve $\rightarrow$ Contrôle $\rightarrow$ Indicateur $\rightarrow$ Décision}. Le périmètre fonctionnel couvre neuf modules principaux :
+
+\begin{enumerate}
+    \item \textbf{Gestion des utilisateurs et des accès :} comptes, authentification sécurisée, rôles, permissions et contrôle d'accès par abonnement ;
+    \item \textbf{Gestion du catalogue et des équipements :} référencement, caractéristiques techniques, identifiants uniques, QR codes et historique de traçabilité ;
+    \item \textbf{Gestion des stocks et des entrepôts :} stocks disponibles, entrées/sorties, entrepôts, mouvements et détection d'écarts ;
+    \item \textbf{Gestion des commandes et des expéditions :} suivi des commandes, préparation, expéditions, synchronisation avec Dolibarr et justificatifs ;
+    \item \textbf{Gestion des transferts :} initiation inter-dépôts, suivi de transit, réception en brouillon, preuves, gestion des écarts et validation ;
+    \item \textbf{Gestion des distributions et des bénéficiaires :} enregistrement des distributions (gratuites/subventionnées), identification des ménages, association des équipements et preuves ;
+    \item \textbf{Collecte des données et preuves sur le terrain :} coordonnées GPS automatiques, photographies, signatures, pièces justificatives, mode hors ligne et synchronisation ;
+    \item \textbf{Contrôle et gestion des anomalies :} détection des doublons QR, écarts de quantité, incohérences géographiques, alertes et historique des contrôles ;
+    \item \textbf{Tableaux de bord, indicateurs et reporting :} indicateurs opérationnels, suivi des flux, cartographie géographique, statistiques bénéficiaires et rapports d'aide à la décision.
+\end{enumerate}
+
+\subsubsection*{2. Limites du périmètre}
+
+Dans le cadre de cette première phase, le périmètre se concentre prioritairement sur les flux du module \textbf{COOKTRACE} et sur l'interconnexion avec Dolibarr pour les opérations commerciales. Les fonctions purement comptables, la paie, ainsi que la gestion financière interne des entreprises partenaires restent hors périmètre et demeurent sous la responsabilité de leurs outils dédiés.
+
+% ==========================================
+% I.6 MÉTHODOLOGIE DE CONDUITE DU PROJET
+% ==========================================
+
+\subsection{Méthodologie de conduite du projet}
+
+La conduite du projet s'est appuyée sur une démarche itérative et incrémentale organisée sur une feuille de route de trois mois (12 semaines), découpée en six phases de deux semaines permettant de valider progressivement l'architecture, le produit minimum viable (MVP) puis son déploiement pilote.
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.4}
+    \begin{tabular}{|p{0.12\textwidth}|p{0.52\textwidth}|p{0.26\textwidth}|}
+        \hline
+        \textbf{Période} & \textbf{Travaux réalisés} & \textbf{Jalon} \\
+        \hline
+        S1--S2 & Processus vente/stock/traçabilité, test Dolibarr, benchmark modules/API, besoins QR/SAV. & Matrice Dolibarr + note de cadrage. \\
+        \hline
+        S3--S4 & Choix scénario, architecture, modèle de données TRACE, maquettes, backlog. & Architecture validée. \\
+        \hline
+        S5--S6 & Catalogue/stock/vente de base + identifiant/QR ou première intégration API. & Flux initial fonctionnel. \\
+        \hline
+        S7--S8 & Traçabilité distribution/localisation + premier test utilisateur. & MVP TRACE testé. \\
+        \hline
+        S9--S10 & SAV/garantie, dashboards, intégration FIELD/API, sécurité et corrections. & MVP stabilisé. \\
+        \hline
+        S11--S12 & Pilote, documentation, formation, sauvegarde et roadmap suivante. & Version consolidée + transfert. \\
+        \hline
+    \end{tabular}
+    \caption{\textit{Feuille de route du projet sur 3 mois (source : Annexe D PHAOS TRACE)}}
+\end{table}
+
+% ==========================================
+% PARTIE II : ANALYSE ET CONCEPTION
+% ==========================================
+
+\newpage
+
+\section*{II. ANALYSE ET CONCEPTION}
+\addcontentsline{toc}{section}{II. ANALYSE ET CONCEPTION}
+
+\setcounter{subsection}{0}
+\renewcommand{\thesubsection}{II.\arabic{subsection}}
+
+% ==========================================
+% II.1 ANALYSE DU SYSTÈME ACTUEL ET DES PRATIQUES DE SUIVI
+% ==========================================
+
+\subsection{Analyse du système actuel et des pratiques de suivi des équipements}
+
+L'étude du système existant visait à comprendre le suivi manuel des produits avant l'introduction de PHAOS TRACE, à identifier les acteurs concernés (fabricants/artisans, opérateurs de production, gestionnaires de stocks, équipes logistiques, direction) et à relever les goulots d'étranglement opérationnels.
+
+\subsubsection*{1. Démarche et description du fonctionnement actuel}
+
+Le recueil d'informations a combiné des entretiens avec les responsables d'atelier et gestionnaires, l'analyse des registres papier, bons de livraison manuscrits et carnets de stock, ainsi que l'observation sur le terrain de l'absence de repérage unitaire (aucun code-barres ni QR code). Le workflow manuel s'exécutait en quatre étapes : fabrication en atelier, inscription manuelle de la quantité dans un registre, rédaction manuelle d'un bon de livraison lors de l'expédition, puis recherche laborieuse dans les archives papier en cas de réclamation ou de besoin SAV.
+
+\subsubsection*{2. Critique de l'existant}
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.4}
+    \begin{tabular}{|p{0.35\textwidth}|p{0.55\textwidth}|}
+        \hline
+        \textbf{Forces constatées} & \textbf{Faiblesses et goulots d'étranglement} \\
+        \hline
+        \textbf{Simplicité d'accès immédiat :} aucun équipement technologique requis pour écrire sur un carnet. \newline \textbf{Coût initial nul :} pas d'investissement matériel ou logiciel au départ. & \textbf{Risque critique de perte ou de destruction :} un sinistre ou un carnet égaré efface l'historique. \newline \textbf{Données incomplètes :} absence de date exacte, composants ou opérateur. \newline \textbf{Traçabilité unitaire impossible :} aucun numéro de série ni QR code. \newline \textbf{Consultation à distance impossible :} données bloquées physiquement à l'atelier. \newline \textbf{Temps perdu considérable :} recherche manuelle lente lors des litiges ou audits. \\
+        \hline
+    \end{tabular}
+    \caption{\textit{Critique du système actuel de suivi sur support papier}}
+\end{table}
+
+\subsubsection*{3. Synthèse et passage au besoin}
+
+Le maintien de la méthode analogique expose les entreprises à des pertes financières, à des angles morts décisionnels et à un manque de confiance des partenaires. Le système PHAOS TRACE doit éliminer la dépendance au papier en digitalisant le cycle de vie complet des équipements, en garantissant l'unicité de chaque unité par QR code et en offrant aux dirigeants des tableaux de bord fiables.
+
+% ==========================================
+% II.2 ÉTUDE DE L'EXISTANT ET DES SOLUTIONS DE TRAÇABILITÉ
+% ==========================================
+
+\subsection{Étude de l'existant et des solutions de traçabilité}
+
+\subsubsection*{1. Frontière fonctionnelle et cycle de vie de référence}
+
+L'étude comparative porte sur trois solutions ERP majeures : \textbf{Odoo}, \textbf{SAP Business One} et \textbf{Dolibarr ERP/CRM}. Bien que ces outils gèrent les produits, les stocks et les numéros de série, aucun ne couvre nativement l'ensemble des exigences métier de PHAOS TRACE (collecte terrain hors ligne, preuves géolocalisées, validation hybride et indicateurs environnementaux). PHAOS TRACE adopte donc une \textbf{architecture hybride} : elle assure la traçabilité terrain et le suivi d'impact, tandis que Dolibarr reste le système de référence pour les opérations commerciales et logistiques déléguées.
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.35}
+    \begin{tabular}{|p{0.22\textwidth}|p{0.36\textwidth}|p{0.32\textwidth}|}
+        \hline
+        \textbf{Étape} & \textbf{Fonction de PHAOS TRACE} & \textbf{Rôle de Dolibarr} \\
+        \hline
+        1. Référencement et initialisation & Import des fichiers, contrôle doublons, attribution identifiants unitaires et QR codes & Référentiel commercial des produits et opérations d'achat \\
+        \hline
+        2. Transferts inter-dépôts & Collecte des événements, preuves, écarts, contrôles et états de transit & Validation des mouvements et tenue des stocks officiels \\
+        \hline
+        3. Commande et distribution & Scan, canal de distribution, bénéficiaire, GPS et preuves & Gestion des commandes, documents commerciaux et expéditions \\
+        \hline
+        4. Suivi d'impact & Agrégation des événements vérifiés, indicateurs, cartographie et reporting & Fourniture des données commerciales et logistiques utiles \\
+        \hline
+        5. SAV et retours & Déclaration de panne, contrôle garantie, décision métier, historique & Opérations de stock et documents commerciaux associés \\
+        \hline
+    \end{tabular}
+    \caption{\textit{Répartition des responsabilités sur le cycle de vie fonctionnel de référence}}
+\end{table}
+
+\subsubsection*{2. Étude comparative : Pratiques manuelles / Registres vs PHAOS TRACE + Dolibarr}
+
+Dans le suivi des équipements techniques et la gestion des stocks sur le terrain, les organisations s'appuient souvent sur des \textbf{méthodes manuelles} (registres papier, cahiers de suivi, fiches manuelles, classeurs) ou des \textbf{outils basiques} avant d'adopter une architecture numérique reliée à un ERP. Le tableau ci-dessous présente une étude comparative détaillée entre ces pratiques traditionnelles et la solution combinée \textbf{PHAOS TRACE + Dolibarr}.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{longtable}{|p{0.14\textwidth}|p{0.18\textwidth}|p{0.18\textwidth}|p{0.19\textwidth}|p{0.21\textwidth}|}
+    \hline
+    \textbf{Critère} & \textbf{Registres papier / Cahiers} & \textbf{Tableurs manuels (Excel)} & \textbf{ERP seul (Dolibarr)} & \textbf{PHAOS TRACE + Dolibarr} \\
+    \hline
+    \endfirsthead
+    \hline
+    \textbf{Critère} & \textbf{Registres papier / Cahiers} & \textbf{Tableurs manuels (Excel)} & \textbf{ERP seul (Dolibarr)} & \textbf{PHAOS TRACE + Dolibarr} \\
+    \hline
+    \endhead
+    \textbf{Identification et unicité des produits} & Inscription manuelle souvent incomplète ou répétitive ; risque élevé de confusion entre équipements identiques. & Numéros de série ou codes saisis manuellement sans contrôle d'unicité natif fiable en temps réel. & Gestion par référence ou lot/série standard, mais sans cycle de vie QR code terrain ni planches PDF dédiées. & Génération automatique des n° de série et de lot, QR codes dédiés (\texttt{non-attribué}, \texttt{activé}, \texttt{bloqué}, \texttt{vendu}, \texttt{distribué}, \texttt{rebuté}) gérés dans \textbf{PHAOS TRACE}, tandis que \textbf{Dolibarr} gère la fiche produit sans QR code. \\
+    \hline
+    \textbf{Saisie sur le terrain et preuves} & Écriture manuelle sur carnet ; photos et justificatifs séparés ou absents. & Saisie différée au bureau ; pièces jointes éparpillées dans des dossiers. & Saisie surtout orientée back-office / gestion commerciale ; peu adaptée aux preuves photo + GPS mobile. & Application mobile dédiée (inventaire, expédition, livraison, transfert, vente, distribution, retour, rebut, suivi d'usage) avec photos/preuves, horodatage et géolocalisation GPS automatique. \\
+    \hline
+    \textbf{Fiabilité et calcul des stocks} & Calculs mentaux ou manuels ; ratures fréquentes, oublis d'entrées/sorties, erreurs de report. & Formules cassées ou écrasées par plusieurs utilisateurs ; pas de verrouillage transactionnel. & Gestion des stocks liée aux commandes, livraisons et factures \textbf{Dolibarr}, mais sans suivi fin des mouvements terrain ni brouillons d'arbitrage dédiés. & Double pilotage : \textbf{Dolibarr} gère les stocks liés aux commandes/livraisons/factures, et \textbf{PHAOS TRACE} gère les stocks terrain, unités en transit, brouillons de déduction, entrées/sorties (retour/rebut) et ajustements après validation. \\
+    \hline
+    \textbf{Détection et gestion des anomalies} & Écarts remarqués tardivement ou pas du tout ; aucun statut formalisé ni historique de résolution. & Tri ou coloration manuelle ; aucune alerte automatique ni blocage systématique. & Contrôles ERP classiques, sans scoring de risque terrain ni workflow d'arbitrage unifié sur les écarts de réception/transfert. & Contrôle automatique avec scoring de risque (conforme / mineur / majeur), blocage immédiat (\texttt{bloqué}), alertes critiques, régénération de QR en doublon et historique horodaté après traitement. \\
+    \hline
+    \textbf{Suivi des acteurs et abonnements} & Liste nominative sur papier ; aucune distinction claire ou contrôle d'accès. & Onglets séparés peu sécurisés ; aucun blocage automatique d'accès. & Gestion des Tiers/Clients et utilisateurs ERP, mais sans gestion d'abonnement client (1 mois) ni statut d'agent terrain indépendant sans organisation. & Gestion des Tiers dans \textbf{Dolibarr}, abonnement client (1 mois) avec calcul du \% restant et blocage/réactivation dans \textbf{PHAOS TRACE}, et gestion spécifique des agents terrain indépendants (sans organisation). \\
+    \hline
+    \textbf{Garantie et suivi d'usage (SAV)} & Fiches papier difficiles à relier au produit exact ou au ménage bénéficiaire. & Suivi fragmenté et difficile à croiser avec l'historique des mouvements. & Pas de suivi d'usage ménager structuré (sensibilisation, utilisation vs incident, satisfaction 1--5 étoiles) couplé à une garantie d'1 mois. & Activation automatique de la garantie (1 mois) dès réception bénéficiaire, suivi du \% restant, formulaire de suivi d'usage (ménage, sensibilisation, utilisation/incident, note 1--5) et orientation vers \textbf{Retour} ou \textbf{Rebut}. \\
+    \hline
+    \textbf{Auditabilité et consultation} & Consultation lente, archivage physique lourd, risque de perte ou de détérioration. & Versions multiples (\texttt{v1}, \texttt{v2}, \texttt{final}) créant des incohérences. & Historique administratif et commercial fiable dans \textbf{Dolibarr}. & Traçabilité complète (qui, quand, où via GPS, quelles preuves, quel statut) et consultation rapide par scan QR ou n° de série selon les droits du rôle. \\
+    \hline
+    \caption{\textit{Étude comparative : pratiques manuelles / registres vs PHAOS TRACE + Dolibarr}}
+\end{longtable}
+}
+
+\subsubsection*{3. Forces et limites des registres et méthodes manuelles}
+
+\textbf{Ce que permettent les registres manuels :}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Simplicité immédiate :} aucun matériel informatique ni connexion réseau n'est requis pour noter une information sur le terrain.
+    \item \textbf{Accessibilité :} tout opérateur sait écrire sur un registre ou remplir une fiche papier sans formation technique préalable.
+\end{itemize}
+
+\textbf{Pourquoi ils montrent vite leurs limites à grande échelle :}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Erreurs humaines cumulatives :} fautes d'orthographe sur les références ou identifiants de ménages, oublis de report entre le terrain et le bureau, et erreurs de calcul de stock.
+    \item \textbf{Absence de preuve fiable et vérifiable :} un registre ne garantit ni la localisation GPS réelle de l'opération ni l'authenticité chronologique des événements.
+    \item \textbf{Difficulté de contrôle et de décision :} sans consolidation rapide ni alerte structurée, les écarts de stock, les doublons ou les problèmes récurrents sur le terrain (incidents d'usage, défauts, retours, rebuts) sont détectés trop tard.
+\end{itemize}
+
+\subsubsection*{4. Valeur ajoutée de l'approche PHAOS TRACE + Dolibarr}
+
+L'association de \textbf{PHAOS TRACE} et de \textbf{Dolibarr} surpasse les registres et outils isolés en répartissant clairement les responsabilités :
+
+\begin{enumerate}
+    \item \textbf{Dolibarr} reste la référence administrative et commerciale : gestion des Tiers (\texttt{Responsable entreprise}, \texttt{Bailleur}, \texttt{Ministère}), fiches descriptives produits (sans QR code), bons de commande, bons de livraison, factures et mouvements de stock associés.
+    \item \textbf{PHAOS TRACE} apporte la rigueur terrain et la traçabilité : gestion des QR codes, des numéros de série et de lots, des agents terrain indépendants (sans organisation), des abonnements et garanties (1 mois), des preuves photo/GPS, des brouillons de stock, du contrôle automatique avec scoring de risque et du suivi d'usage SAV.
+\end{enumerate}
+
+Ainsi, les équipes gagnent en fiabilité, en rapidité de vérification et en capacité d'audit tout en conservant une séparation claire entre la gestion ERP et le suivi opérationnel sur le terrain.
+
+% ==========================================
+% II.3 EXPRESSION DES BESOINS FONCTIONNELS ET NON FONCTIONNELS
+% ==========================================
+
+\subsection{Expression des besoins fonctionnels et non fonctionnels}
+
+\subsubsection*{1. Besoins fonctionnels}
+
+Les besoins fonctionnels identifiés pour le PHAOS TRACE et son interconnexion avec Dolibarr API se déclinent en huit axes :
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{BF-01 -- Gestion des comptes, rôles et abonnements :} création de comptes par le Superadmin avec synchronisation vers les Tiers/Clients Dolibarr pour les organisations, génération sécurisée de mots de passe (`JWT + bcrypt`), routage selon le rôle et gestion d'abonnements mensuels (1 mois) avec blocage automatique à expiration.
+    \item \textbf{BF-02 -- Importation des produits, lots et QR codes :} import Excel historisé, génération automatique du numéro de série (\texttt{id\_entreprise + id\_produit}) et du numéro de lot, génération des QR codes (statut initial \texttt{non-attribué}), export PDF et synchronisation de la fiche produit \textit{sans QR code} vers Dolibarr, puis activation en masse avec détection anti-doublon.
+    \item \textbf{BF-03 -- Inventaire de réception et scoring de risque :} saisie mobile d'inventaire avec photos et GPS, contrôle automatique selon 8 règles et classification en \textit{Conforme} (vert), \textit{Anomalie mineure} (orange) ou \textit{Anomalie majeure} (rouge), avec traitement auditée par le Superadmin.
+    \item \textbf{BF-04 -- Consultation et suivi des fiches produits :} recherche par numéro de série ou scan QR, récupération synchrone de la fiche descriptive depuis Dolibarr et restitution de l'historique, des bénéficiaires et de la cartographie des points de vente.
+    \item \textbf{BF-05 -- Commande, expédition et livraison :} saisie de commande validée dans Dolibarr (réservation produit/QR), suivi mobile de l'expédition et de la livraison avec GPS/photos, mise en \textbf{brouillon} de la quantité à déduire et arbitrage du Superadmin.
+    \item \textbf{BF-06 -- Vente et distribution terrain :} enregistrement mobile des ventes revendeurs (avec facturation et décrémentation stock Dolibarr) et des distributions gratuites ou subventionnées auprès des ménages bénéficiaires.
+    \item \textbf{BF-07 -- Transfert de stock inter-entrepôts :} déclaration mobile de départ (\texttt{en cours de transfert}) et de réception avec mise en brouillon, suivie d'une validation ou création d'anomalie par le Superadmin.
+    \item \textbf{BF-08 -- Service Après-Vente (Retour, Rebut, Garantie et Suivi d'usage) :} gestion des retours (réintégration en stock) et rebuts (blocage définitif du QR), activation automatique d'une garantie d'un mois à la remise au bénéficiaire, et visites de suivi d'usage (sensibilisation, qualification utilisation/incident, note de 1 à 5 étoiles).
+\end{itemize}
+
+\subsubsection*{2. Besoins non fonctionnels}
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{BNF-01 -- Architecture et découplage :} stockage exclusif des QR codes et preuves terrain dans la base PHAOS (jamais dans Dolibarr) et échanges normalisés par API REST sécurisées et idempotentes.
+    \item \textbf{BNF-02 -- Sécurité et traçabilité (Audit) :} hachage \texttt{bcrypt}, authentification \texttt{JWT}, contrôle d'accès RBAC couplé à l'état d'abonnement, et journalisation horodatée et géolocalisée des actions critiques.
+    \item \textbf{BNF-03 -- Ergonomie et mobilité :} interfaces Web analytiques pour le pilotage, application mobile optimisée pour le terrain avec code couleur explicite (Vert / Orange / Rouge).
+    \item \textbf{BNF-04 -- Fiabilité et performance :} mécanisme de brouillon transactionnel empêchant toute décrémentation prématurée, temps de réponse inférieur à 2 secondes pour le scan QR, et tolérance aux pannes réseau.
+\end{itemize}
+
+% ==========================================
+% II.4 IDENTIFICATION DES ACTEURS, DES RÔLES ET DES DROITS D'ACCÈS
+% ==========================================
+
+\subsection{Identification des acteurs, des rôles et des droits d'accès}
+
+D'après la cartographie consolidée de PHAOS TRACE et les spécifications des besoins, les acteurs du système se répartissent entre utilisateurs internes, clients abonnés, partenaires institutionnels et intervenants terrain :
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.35}
+    \begin{tabular}{|p{0.25\textwidth}|p{0.20\textwidth}|p{0.45\textwidth}|}
+        \hline
+        \textbf{Acteur / Rôle} & \textbf{Support / Rattachement} & \textbf{Responsabilités et droits d'accès} \\
+        \hline
+        \textbf{Superadmin (Administrateur PHAOS)} & Web (PHAOS) & Accès global : création de comptes, gestion des abonnements, import Excel, activation/régénération QR, validation des commandes, arbitrage des anomalies et dossiers SAV. \\
+        \hline
+        \textbf{Responsable Entreprise} & Web \& Mobile (Tiers Dolibarr) & Accès cloisonné à son organisation (sous réserve d'abonnement actif) : consultation des fiches produits, historique complet, bénéficiaires et cartographie des points de vente. \\
+        \hline
+        \textbf{Bailleur / Ministère} & Web (Tiers Dolibarr) & Accès aux tableaux de bord de suivi des programmes, cartographie régionale/nationale, reporting institutionnel et indicateurs d'impact (sous réserve d'abonnement actif). \\
+        \hline
+        \textbf{Responsable Produit / Stock} & Mobile (PHAOS) & Réalisation des inventaires physiques de réception en entrepôt avec preuves photo et géolocalisation GPS, validation des mouvements locaux. \\
+        \hline
+        \textbf{Agent Terrain (Indépendant)} & Mobile (PHAOS, hors organisation) & Opérations terrain selon son canal d'habilitation (\texttt{PHAOS}, \texttt{Distributeur}, \texttt{Revendeur}, \texttt{Entreprise}) : expéditions, livraisons, ventes, distributions, transferts, retours, rebuts et suivi d'usage SAV. \\
+        \hline
+        \textbf{Acheteur / Bénéficiaire final} & Consultation passive & Réception du produit et scan éventuel du QR code pour vérification ; aucun accès de saisie dans le système. \\
+        \hline
+    \end{tabular}
+    \caption{\textit{Matrice des acteurs, supports et droits d'accès dans PHAOS TRACE}}
+\end{table}
+
+% ==========================================
+% II.5 ANALYSE DES PROCESSUS MÉTIER ET DES FLUX DE DONNÉES
+% ==========================================
+
+\subsection{Analyse des processus métier et des flux de données}
+
+\subsubsection*{1. Processus métier principaux}
+
+Le fonctionnement opérationnel s'articule autour de quatre processus métier continus :
+\begin{enumerate}
+    \item \textbf{Référencement, approvisionnement et gestion de stock :} enregistrement des caractéristiques techniques dans le catalogue, suivi des réceptions/sorties et contrôles périodiques confrontant stock théorique et stock réel.
+    \item \textbf{Commande, vente ou affectation et identification unitaire :} réservation des équipements conformes à la validation d'une commande ou vente, et association d'un numéro de série/lot et d'un QR code unique.
+    \item \textbf{Distribution, livraison et localisation terrain :} exécution des transferts, livraisons ou installations avec capture des coordonnées GPS et pièces justificatives, et mise en cache locale en zone blanche.
+    \item \textbf{Traçabilité, suivi d'usage et opérations ultérieures :} reconstitution de l'historique complet par scan QR, alimentation des indicateurs d'adoption et gestion des demandes de garantie ou de maintenance.
+\end{enumerate}
+
+\subsubsection*{2. Flux de données globaux}
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.35}
+    \begin{tabular}{|p{0.18\textwidth}|p{0.18\textwidth}|p{0.18\textwidth}|p{0.36\textwidth}|}
+        \hline
+        \textbf{Flux} & \textbf{Source} & \textbf{Destination} & \textbf{Nature des données et déclencheur} \\
+        \hline
+        Catalogue \& stock & Gestionnaire stock / ERP & Base métier \& traçabilité & Références produits, conformité, entrepôts, quantités, ajustements (à chaque mouvement ou inventaire). \\
+        \hline
+        Commande \& affectation & Commercial / PDV / Gestionnaire & Module ventes / stock & Identité client/bénéficiaire, quantités, statuts de commande/paiement, affectation QR (à la validation). \\
+        \hline
+        Distribution \& géolocalisation & Application terrain & Base de traçabilité (cache local) & Identifiant QR, type/statut de mouvement, date, responsable, preuve, coordonnées GPS (à chaque livraison/transfert). \\
+        \hline
+        Consultation \& restitution & Base de traçabilité & Interfaces contrôle \& dashboards & Fiche équipement, historique, bénéficiaire, localisation, indicateurs (à la demande ou périodique). \\
+        \hline
+    \end{tabular}
+    \caption{\textit{Synthèse des flux de données globaux de PHAOS TRACE}}
+\end{table}
+
+La fiabilité de ces flux repose sur trois garde-fous : l'\textbf{unicité de l'identifiant}, la \textbf{cohérence stock/mouvement} et la \textbf{résilience terrain} (synchronisation différée).
+
+% ==========================================
+% II.6 CONCEPTION DE L'ARCHITECTURE GÉNÉRALE DU SYSTÈME
+% ==========================================
+
+\subsection{Conception de l'architecture générale du système}
+
+L'architecture générale repose sur une approche \textbf{modulaire, découplée et résiliente} guidée par quatre principes : séparation stricte des responsabilités, approche \textit{Offline-First} sur le terrain, traçabilité immuable orientée événements et sécurité granulaire par profil. Elle se structure en quatre couches superposées représentées ci-dessous.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=0.45cm,
+        layer/.style={
+            rectangle, rounded corners=4pt, draw=blue!55!black, fill=blue!4,
+            text width=14.2cm, align=center, inner sep=6pt, font=\footnotesize
+        },
+        subbox/.style={
+            rectangle, rounded corners=3pt, draw=gray!70, fill=white,
+            align=center, inner sep=4pt, font=\scriptsize
+        },
+        arrow/.style={-{Stealth[length=2.5mm]}, thick, blue!55!black}
+    ]
+        % Couche 1
+        \node[layer] (L1) {
+            \textbf{1. COUCHE PRÉSENTATION (CLIENTS)}\\[4pt]
+            \begin{tikzpicture}
+                \node[subbox, text width=6.2cm] (w) {Portail Web d'Administration \& Pilotage\\(Back-office Superadmin, Entreprise, Bailleur)};
+                \node[subbox, text width=6.2cm, right=0.5cm of w] (m) {Application Mobile Terrain\\(Mode Connecté \& Hors Ligne -- Scan QR, GPS, Photos)};
+            \end{tikzpicture}
+        };
+
+        % Couche 2
+        \node[layer, below=0.55cm of L1] (L2) {
+            \textbf{2. COUCHE PASSERELLE \& SÉCURITÉ}\\
+            \scriptsize Passerelle API : Reverse Proxy, Rate Limiting, Authentification JWT \& Contrôle RBAC
+        };
+
+        % Couche 3
+        \node[layer, below=0.55cm of L2] (L3) {
+            \textbf{3. COUCHE LOGIQUE MÉTIER (API REST)}\\[4pt]
+            \begin{tikzpicture}
+                \node[subbox, text width=4.1cm] (m1) {Gestion Accès \& Rôles (IAM)};
+                \node[subbox, text width=4.1cm, right=0.3cm of m1] (m2) {Référentiels \& Tiers / Projets};
+                \node[subbox, text width=4.3cm, right=0.3cm of m2] (m3) {Identification Unitaire \& QR};
+                \node[subbox, text width=4.1cm, below=0.25cm of m1] (m4) {Gestion Stock \& Commandes};
+                \node[subbox, text width=4.1cm, right=0.3cm of m4] (m5) {Distributions \& Synchronisation};
+                \node[subbox, text width=4.3cm, right=0.3cm of m5] (m6) {Traçabilité \& Historique};
+            \end{tikzpicture}
+        };
+
+        % Couche 4
+        \node[layer, below=0.55cm of L3] (L4) {
+            \textbf{4. COUCHE PERSISTANCE \& INTÉGRATIONS EXTERNES}\\[4pt]
+            \begin{tikzpicture}
+                \node[subbox, text width=4.2cm] (p1) {Base de Données\\Relationnelle \& Géo (PostgreSQL)};
+                \node[subbox, text width=4.2cm, right=0.3cm of p1] (p2) {Stockage Fichiers / Preuves\\(Photos / Documents)};
+                \node[subbox, text width=4.2cm, right=0.3cm of p2] (p3) {ERP Back-Office\\(Dolibarr API REST)};
+            \end{tikzpicture}
+        };
+
+        \draw[arrow] (L1) -- node[right, font=\scriptsize]{HTTPS / REST API (JSON) + JWT} (L2);
+        \draw[arrow] (L2) -- (L3);
+        \draw[arrow] (L3) -- (L4);
+    \end{tikzpicture}
+    \caption{\textit{Architecture générale en quatre couches du système PHAOS TRACE}}
+\end{figure}
+
+\textbf{Interprétation générale :} L'architecture en quatre couches illustre le découplage strict entre les interfaces utilisateurs, la sécurité des accès, la logique métier et la persistance des données. Les clients Web et Mobile communiquent exclusivement via HTTPS avec la passerelle API, qui authentifie chaque requête par jeton JWT et contrôle les droits RBAC avant d'atteindre les six modules métier. Enfin, la couche inférieure sépare clairement les responsabilités : PostgreSQL et le stockage de fichiers hébergent les données de traçabilité et les preuves terrain, tandis que Dolibarr API assure la continuité commerciale et comptable. Sur le plan du déploiement, la conteneurisation des composants garantit la portabilité entre environnements, et l'usage d'UUID côté client assure l'idempotence lors des synchronisations hors ligne.
+
+% ==========================================
+% II.7 MODÉLISATION DES CAS D'UTILISATION
+% ==========================================
+
+\subsection{Modélisation des cas d'utilisation}
+
+Les diagrammes de cas d'utilisation suivants formalisent les interactions entre les acteurs et le PHAOS TRACE (ainsi que Dolibarr API) pour les six modules fonctionnels clés.
+
+\subsubsection*{1. Module 03 : Importation et structuration des produits et lots (Excel)}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        actor/.style={circle, draw=blue!60!black, fill=blue!8, text width=1.6cm, align=center, font=\scriptsize, inner sep=2pt},
+        uc/.style={ellipse, draw=orange!80!black, fill=orange!6, text width=3.2cm, align=center, font=\scriptsize, inner sep=2pt},
+        arr/.style={-{Stealth[length=2mm]}, thick, gray!70!black},
+        inc/.style={-{Stealth[length=2mm]}, dashed, gray!70!black}
+    ]
+        \node[actor] (sa) {Superadmin\\(Web)};
+        \node[actor, right=11.5cm of sa] (ph) {PHAOS\\TRACE};
+
+        \node[uc, right=1.3cm of sa, yshift=1.4cm] (uc1) {Importer fichier Excel produits};
+        \node[uc, right=1.0cm of uc1] (uc2) {Enregistrer historique uploads};
+        \node[uc, below=0.55cm of uc2] (uc3) {Mapper données, n° série \& lot};
+        \node[uc, below=0.55cm of uc3] (uc4) {Exécuter contrôle automatique};
+        \node[uc, left=1.0cm of uc4] (uc5) {Relire et modifier une ligne};
+        \node[uc, below=0.55cm of uc4] (uc6) {Sauvegarder localement tableau};
+
+        \draw[arr] (sa) -- (uc1);
+        \draw[inc] (uc1) -- node[above, font=\tiny]{\guillemotleft include\guillemotright} (uc2);
+        \draw[arr] (uc2) -- (ph);
+        \draw[inc] (uc2) -- node[right, font=\tiny]{\guillemotleft include\guillemotright} (uc3);
+        \draw[arr] (uc3) -- (ph);
+        \draw[inc] (uc3) -- node[right, font=\tiny]{\guillemotleft include\guillemotright} (uc4);
+        \draw[arr] (uc4) -- (ph);
+        \draw[arr] (uc4) -- (uc5);
+        \draw[arr] (uc5) -- (sa);
+        \draw[arr] (uc5) -- (uc6);
+        \draw[arr] (uc6) -- (ph);
+    \end{tikzpicture}
+    \caption{\textit{Cas d'utilisation -- Module 03 : Importation et structuration Excel}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme montre que l'importation d'un fichier Excel par le Superadmin ne se limite pas à un simple chargement en base : chaque téléversement déclenche automatiquement l'historisation de l'upload, le mapping des colonnes avec génération des numéros de série et de lot, puis un contrôle automatique de conformité. La boucle de relecture et de modification ligne par ligne permet au Superadmin de corriger d'éventuelles anomalies avant la sauvegarde locale définitive dans PHAOS TRACE.
+
+\subsubsection*{2. Module 04 : Génération et synchronisation des QR codes}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        actor/.style={circle, draw=blue!60!black, fill=blue!8, text width=1.6cm, align=center, font=\scriptsize, inner sep=2pt},
+        uc/.style={ellipse, draw=orange!80!black, fill=orange!6, text width=3.4cm, align=center, font=\scriptsize, inner sep=2pt},
+        arr/.style={-{Stealth[length=2mm]}, thick, gray!70!black},
+        inc/.style={-{Stealth[length=2mm]}, dashed, gray!70!black}
+    ]
+        \node[actor] (sa) {Superadmin\\(Web)};
+        \node[actor, below=1.4cm of sa] (ph) {PHAOS\\TRACE};
+        \node[actor, right=11.0cm of ph] (dl) {Dolibarr\\API};
+
+        \node[uc, right=1.8cm of ph, yshift=0.8cm] (uc1) {Générer QR codes (image + code)};
+        \node[uc, right=1.2cm of uc1] (uc2) {Enregistrer QR en base (non-attribué)};
+        \node[uc, below=0.6cm of uc2] (uc3) {Envoyer fiche produit sans QR};
+        \node[uc, above=0.6cm of uc1] (uc4) {Exporter planche PDF QR codes};
+
+        \draw[arr] (ph) -- (uc1);
+        \draw[inc] (uc1) -- node[above, font=\tiny]{\guillemotleft include\guillemotright} (uc2);
+        \draw[arr] (uc2) -- (ph);
+        \draw[inc] (uc2) -- node[right, font=\tiny]{\guillemotleft include\guillemotright} (uc3);
+        \draw[arr] (uc3) -- (dl);
+        \draw[arr] (sa) -- (uc4);
+        \draw[arr] (uc4) -- (ph);
+    \end{tikzpicture}
+    \caption{\textit{Cas d'utilisation -- Module 04 : Génération et synchronisation des QR codes}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce cas d'utilisation met en évidence la séparation stricte entre PHAOS TRACE et Dolibarr lors de l'initialisation des équipements. PHAOS TRACE génère les images et codes QR via l'API dédiée et les stocke localement avec le statut initial \texttt{non-attribué}, tandis que seule la fiche descriptive du produit (sans aucune donnée QR) est transmise à Dolibarr API. En parallèle, le Superadmin peut exporter et imprimer les planches d'étiquettes au format PDF.
+
+\subsubsection*{3. Module 07 : Consultation et suivi des fiches produits}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        actor/.style={circle, draw=blue!60!black, fill=blue!8, text width=1.8cm, align=center, font=\scriptsize, inner sep=2pt},
+        uc/.style={ellipse, draw=orange!80!black, fill=orange!6, text width=3.6cm, align=center, font=\scriptsize, inner sep=2pt},
+        arr/.style={-{Stealth[length=2mm]}, thick, gray!70!black},
+        inc/.style={-{Stealth[length=2mm]}, dashed, gray!70!black}
+    ]
+        \node[actor] (sa) {Superadmin\\(Web)};
+        \node[actor, below=1.2cm of sa] (en) {Responsable\\Entreprise};
+        \node[actor, right=10.5cm of sa] (ph) {PHAOS\\TRACE};
+        \node[actor, below=1.2cm of ph] (dl) {Dolibarr\\API};
+
+        \node[uc, right=1.4cm of sa] (uc1) {Rechercher produit (série / scan QR)};
+        \node[uc, right=1.2cm of uc1, yshift=-0.7cm] (uc2) {Vérifier et récupérer fiche Dolibarr};
+        \node[uc, right=1.4cm of en] (uc3) {Consulter fiche, mouvements, carte PDV};
+
+        \draw[arr] (sa) -- (uc1);
+        \draw[inc] (uc1) -- node[above, font=\tiny]{\guillemotleft include\guillemotright} (uc2);
+        \draw[arr] (uc2) -- (ph);
+        \draw[arr] (uc2) -- (dl);
+        \draw[arr] (en) -- (uc3);
+        \draw[inc] (uc3) -- node[below, font=\tiny]{\guillemotleft include\guillemotright} (uc2);
+        \draw[arr] (uc3) -- (ph);
+    \end{tikzpicture}
+    \caption{\textit{Cas d'utilisation -- Module 07 : Consultation et suivi des fiches produits}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme illustre la complémentarité des deux systèmes lors de la consultation d'un équipement : que la recherche soit initiée par le Superadmin ou par le Responsable Entreprise (via scan QR ou numéro de série), PHAOS TRACE vérifie l'existence du produit, interroge Dolibarr API pour récupérer les données descriptives à jour et les fusionne avec l'historique des mouvements, les bénéficiaires et la cartographie des points de vente.
+
+\subsubsection*{4. Module 08 : Commande et expédition / livraison (avec Dolibarr)}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        actor/.style={circle, draw=blue!60!black, fill=blue!8, text width=1.6cm, align=center, font=\scriptsize, inner sep=2pt},
+        uc/.style={ellipse, draw=orange!80!black, fill=orange!6, text width=3.3cm, align=center, font=\scriptsize, inner sep=2pt},
+        arr/.style={-{Stealth[length=2mm]}, thick, gray!70!black},
+        inc/.style={-{Stealth[length=2mm]}, dashed, gray!70!black}
+    ]
+        \node[actor] (sa) {Superadmin\\(Web)};
+        \node[actor, below=2.3cm of sa] (ag) {Agent Terrain\\PHAOS};
+        \node[actor, right=11.0cm of sa] (dl) {Dolibarr\\API};
+        \node[actor, below=2.3cm of dl] (ph) {PHAOS\\TRACE};
+
+        \node[uc, right=1.2cm of sa, yshift=0.6cm] (uc1) {Saisir commande et bon de commande};
+        \node[uc, right=1.2cm of uc1] (uc2) {Réserver produit et QR code};
+        \node[uc, below=0.5cm of uc1] (uc3) {Déclarer début expédition + GPS/photos};
+        \node[uc, right=1.2cm of uc3] (uc4) {Passer en cours d'expédition + transit};
+        \node[uc, below=0.5cm of uc3] (uc5) {Déclarer livraison + BL + brouillon};
+        \node[uc, right=1.2cm of uc5] (uc6) {Vérifier cohérence BL vs brouillon};
+        \node[uc, below=0.55cm of uc6, xshift=-2.0cm] (uc7) {Valider livraison et déduire stock};
+        \node[uc, right=0.7cm of uc7] (uc8) {Créer anomalie écart / bloquer / traiter};
+
+        \draw[arr] (sa) -- (uc1);
+        \draw[arr] (uc1) -- (dl);
+        \draw[inc] (uc1) -- node[above, font=\tiny]{\guillemotleft include\guillemotright} (uc2);
+        \draw[arr] (uc2) -- (dl);
+        \draw[arr] (ag) -- (uc3);
+        \draw[inc] (uc3) -- node[above, font=\tiny]{\guillemotleft include\guillemotright} (uc4);
+        \draw[arr] (uc4) -- (ph);
+        \draw[arr] (uc4) -- (dl);
+        \draw[arr] (ag) -- (uc5);
+        \draw[arr] (uc5) -- (ph);
+        \draw[arr] (uc5) -- (dl);
+        \draw[arr] (uc5) -- (uc6);
+        \draw[arr] (uc6) -- (sa);
+        \draw[inc] (uc6) -- node[left, font=\tiny]{\guillemotleft extend\guillemotright} (uc7);
+        \draw[arr] (uc7) -- (dl);
+        \draw[inc] (uc6) -- node[right, font=\tiny]{\guillemotleft extend\guillemotright} (uc8);
+        \draw[arr] (uc8) -- (ph);
+    \end{tikzpicture}
+    \caption{\textit{Cas d'utilisation -- Module 08 : Commande et expédition / livraison}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce cas d'utilisation décrit la coordination étroite entre le Superadmin (Web), l'Agent Terrain PHAOS (Mobile), PHAOS TRACE et Dolibarr API tout au long du flux d'expédition. La commande validée réserve le produit et son QR code dans Dolibarr, puis l'Agent Terrain déclare successivement le départ et la livraison avec preuves photo et GPS. Afin d'éviter toute erreur de stock, la quantité livrée est d'abord placée en brouillon : le Superadmin valide la livraison si le bon de livraison concorde, ou déclenche une anomalie bloquante dans le cas contraire.
+
+\subsubsection*{5. Module 09 : Vente terrain (Revendeur) et synchronisation facturation}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        actor/.style={circle, draw=blue!60!black, fill=blue!8, text width=1.8cm, align=center, font=\scriptsize, inner sep=2pt},
+        uc/.style={ellipse, draw=orange!80!black, fill=orange!6, text width=3.3cm, align=center, font=\scriptsize, inner sep=2pt},
+        arr/.style={-{Stealth[length=2mm]}, thick, gray!70!black},
+        inc/.style={-{Stealth[length=2mm]}, dashed, gray!70!black}
+    ]
+        \node[actor] (ag) {Agent\\Revendeur};
+        \node[actor, right=10.5cm of ag, yshift=0.7cm] (ph) {PHAOS\\TRACE};
+        \node[actor, below=0.8cm of ph] (dl) {Dolibarr\\API};
+
+        \node[uc, right=1.1cm of ag] (uc1) {Saisir vente + prix + preuves};
+        \node[uc, right=1.0cm of uc1] (uc2) {Capturer GPS, horodater, marquer payé};
+        \node[uc, below=0.6cm of uc1] (uc3) {Déduire stock, passer QR en vendu};
+        \node[uc, below=0.6cm of uc2] (uc4) {Créer facture et sync fiche Dolibarr};
+
+        \draw[arr] (ag) -- (uc1);
+        \draw[inc] (uc1) -- node[above, font=\tiny]{\guillemotleft include\guillemotright} (uc2);
+        \draw[arr] (uc2) -- (ph);
+        \draw[inc] (uc2) -- node[left, font=\tiny]{\guillemotleft include\guillemotright} (uc3);
+        \draw[arr] (uc3) -- (ph);
+        \draw[arr] (uc3) -- (dl);
+        \draw[inc] (uc3) -- node[below, font=\tiny]{\guillemotleft include\guillemotright} (uc4);
+        \draw[arr] (uc4) -- (dl);
+    \end{tikzpicture}
+    \caption{\textit{Cas d'utilisation -- Module 09 : Vente terrain et facturation Dolibarr}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme montre l'automatisation complète du circuit de vente terrain par l'Agent Revendeur. La soumission du formulaire de vente avec preuves photographiques déclenche en chaîne la capture GPS automatique, l'horodatage, le passage du paiement au statut \texttt{payé}, la décrémentation du stock, le basculement du QR code à \texttt{vendu}, ainsi que la création de la facture et la synchronisation de la fiche produit dans Dolibarr API.
+
+\subsubsection*{6. Module 10 : Distribution terrain (gratuite et subventionnée)}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        actor/.style={circle, draw=blue!60!black, fill=blue!8, text width=1.8cm, align=center, font=\scriptsize, inner sep=2pt},
+        uc/.style={ellipse, draw=orange!80!black, fill=orange!6, text width=3.3cm, align=center, font=\scriptsize, inner sep=2pt},
+        arr/.style={-{Stealth[length=2mm]}, thick, gray!70!black},
+        inc/.style={-{Stealth[length=2mm]}, dashed, gray!70!black}
+    ]
+        \node[actor] (ag) {Agent\\Distributeur};
+        \node[actor, right=10.5cm of ag] (ph) {PHAOS\\TRACE};
+
+        \node[uc, right=1.2cm of ag, yshift=0.7cm] (uc1) {Enregistrer distribution gratuite};
+        \node[uc, right=1.2cm of ag, yshift=-0.7cm] (uc2) {Enregistrer distribution subventionnée};
+        \node[uc, right=1.2cm of uc1, yshift=-0.7cm] (uc3) {Capturer GPS auto, photos et horodater};
+        \node[uc, below=0.6cm of uc3] (uc4) {Décrémenter stock et passer QR distribué};
+
+        \draw[arr] (ag) -- (uc1);
+        \draw[arr] (ag) -- (uc2);
+        \draw[inc] (uc1) -- node[above, font=\tiny]{\guillemotleft include\guillemotright} (uc3);
+        \draw[inc] (uc2) -- node[below, font=\tiny]{\guillemotleft include\guillemotright} (uc3);
+        \draw[arr] (uc3) -- (ph);
+        \draw[inc] (uc3) -- node[right, font=\tiny]{\guillemotleft include\guillemotright} (uc4);
+        \draw[arr] (uc4) -- (ph);
+    \end{tikzpicture}
+    \caption{\textit{Cas d'utilisation -- Module 10 : Distribution terrain gratuite et subventionnée}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce cas d'utilisation met en évidence la gestion unifiée des deux canaux de distribution terrain (\textit{gratuite} et \textit{subventionnée}) par l'Agent Distributeur. Quelle que soit la modalité choisie, le système impose la capture automatique des coordonnées GPS, des photographies et de l'horodatage avant de décrémenter le stock et de faire passer le produit et son QR code au statut \texttt{distribué}.
+
+% ==========================================
+% II.8 MODÉLISATION DES DONNÉES ET DIAGRAMME DE CLASSES
+% ==========================================
+
+\subsection{Modélisation des données et diagramme de classes}
+
+Le diagramme de classes global de PHAOS TRACE est découpé en \textbf{12 modules cohérents} complétés par une vue d'ensemble. Dans chaque diagramme modulaire, les classes annotées \texttt{<<externe>>} (sans attributs) appartiennent à un autre module et ne sont affichées que pour matérialiser les liens inter-modules.
+
+\subsubsection*{0. Vue d'ensemble des modules}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/vue-d-ensemble-des-modules.png}
+    \caption{\textit{Vue d'ensemble des 12 modules du modèle de données PHAOS TRACE}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme d'architecture modulaire illustre les dépendances entre les 12 domaines du système. Le module \textit{Produits, lots et QR} constitue le cœur métier auquel se rattachent la logistique (\textit{Entrepôts}, \textit{Commandes}, \textit{Transferts}), la terrain (\textit{Distribution}, \textit{Ventes/Retours/Rebuts}) et le suivi aval (\textit{Garanties}). Les modules transverses (\textit{Identité et accès}, \textit{Organisations}, \textit{Abonnements}, \textit{Audit}) encadrent la sécurité, tandis que le module \textit{Alertes} référence les autres modules par identifiants UUID sans couplage ORM direct.
+
+\subsubsection*{1. Identité et accès}
+
+Utilisateurs, rôles, permissions (RBAC) et sessions.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-identite-et-acces.png}
+    \caption{\textit{Diagramme de classes -- Module 1 : Identité et accès}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce module structure le contrôle d'accès basé sur les rôles (RBAC) autour des entités \texttt{Utilisateur}, \texttt{Role}, \texttt{Permission}, \texttt{RolePermission} et \texttt{UserSession}. Chaque utilisateur possède un rôle métier (\texttt{RoleName}), un type d'agent le cas échéant (\texttt{AgentType}) et peut être rattaché à une \texttt{Organisation} externe, tout en conservant ses sessions actives par jeton de rafraîchissement.
+
+\subsubsection*{2. Organisations}
+
+Organisations (PHAOS, entreprises, ministères, bailleurs, revendeurs, distributeurs) et leurs profils spécialisés.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-organisations.png}
+    \caption{\textit{Diagramme de classes -- Module 2 : Organisations}}
+\end{figure}
+
+\textbf{Interprétation générale :} L'entité centrale \texttt{Organisation} unifie les différentes structures partenaires (\texttt{OrganizationType}) et leur statut de validation (\texttt{StatutValidationCompte}), tout en déléguant les attributs spécifiques à des profils dédiés (\texttt{CompanyProfile}, \texttt{DonorProfile}, \texttt{MinistryProfile}) et en gérant les autorisations d'accès aux entrepôts.
+
+\subsubsection*{3. Abonnements}
+
+Abonnement individuel d'un utilisateur (cycle de 30 jours) et abonnement d'une organisation à un plan de souscription avec ses fonctionnalités.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-abonnements.png}
+    \caption{\textit{Diagramme de classes -- Module 3 : Abonnements}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme modélise la double logique d'abonnement : d'une part le cycle individuel de 30 jours porté par \texttt{Abonnement} (avec calcul dynamique du pourcentage restant, activation et expiration), et d'autre part la souscription organisationnelle (\texttt{Subscription}) à des plans et fonctionnalités paramétrables.
+
+\subsubsection*{4. Produits, lots et codes QR}
+
+Import de fichiers, lots métier, produits (numéro de série, conformité, stock) et code QR associé.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-produits-lots-et-codes-qr.png}
+    \caption{\textit{Diagramme de classes -- Module 4 : Produits, lots et codes QR}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce module relie la traçabilité d'importation (\texttt{LotImport}, \texttt{LotProduit}) à l'entité unitaire \texttt{Produit} et à son identifiant cryptographique \texttt{CodeQR}. Il encapsule les statuts de conformité, les états de stock et le cycle de vie complet du QR code sans exposer ces données sensibles à l'ERP externe.
+
+\subsubsection*{5. Entrepôts et contrôle d'inventaire}
+
+Entrepôts géolocalisés (synchronisés avec Dolibarr), contrôles d'inventaire et pièces justificatives.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-entrepots-et-controle-d-inventaire.png}
+    \caption{\textit{Diagramme de classes -- Module 5 : Entrepôts et contrôle d'inventaire}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme associe chaque \texttt{Entrepot} géolocalisé à ses opérations de \texttt{ControleInventaire} et aux \texttt{PiecePreuve} (photographies, justificatifs) collectées sur le terrain, permettant le calcul du score de risque spatial et documentaire lors des réceptions.
+
+\subsubsection*{6. Commandes et expéditions}
+
+Commandes clients (synchronisées avec Dolibarr), réservation de produits et de codes QR, et expéditions.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-commandes-et-expeditions.png}
+    \caption{\textit{Diagramme de classes -- Module 6 : Commandes et expéditions}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce modèle formalise le lien entre les commandes synchronisées depuis Dolibarr, la réservation unitaire des équipements et le suivi des expéditions jusqu'à la livraison avec mise en brouillon de la déduction de stock.
+
+\subsubsection*{7. Transferts entre entrepôts}
+
+Transferts inter-entrepôts avec réception en brouillon, gestion des écarts de quantité et anomalies.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-transferts-entre-entrepots.png}
+    \caption{\textit{Diagramme de classes -- Module 7 : Transferts entre entrepôts}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme décrit la structure d'un \texttt{Transfert} reliant un entrepôt source à un entrepôt destination, en conservant les quantités expédiées, les quantités reçues en brouillon et les coordonnées GPS de départ et d'arrivée pour l'arbitrage des écarts.
+
+\subsubsection*{8. Distribution, bénéficiaires et projets}
+
+Distribution des produits aux ménages (gratuite ou subventionnée), bénéficiaires et projets rattachés aux ministères et bailleurs.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-distribution-beneficiaires-et-projets.png}
+    \caption{\textit{Diagramme de classes -- Module 8 : Distribution, bénéficiaires et projets}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce module articule les opérations de distribution terrain (gratuites ou subventionnées) avec les ménages bénéficiaires, les projets financés par les bailleurs ou ministères et les preuves géolocalisées associées.
+
+\subsubsection*{9. Alertes et anomalies}
+
+Alertes de gravité et de couleur variables. Les références vers les autres modules sont stockées comme simples UUID (aucune relation ORM directe), d'où l'absence de relations entre classes dans ce diagramme.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-alertes-et-anomalies.png}
+    \caption{\textit{Diagramme de classes -- Module 9 : Alertes et anomalies}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme met en évidence l'indépendance technique du registre des alertes (\texttt{AlerteAnomalie}) : le référencement par UUID découplé permet de signaler et historiser toute anomalie (doublon QR, écart de stock, incohérence GPS) sans créer de dépendance circulaire ORM.
+
+\subsubsection*{10. Audit}
+
+Journal d'audit des actions des utilisateurs.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-audit.png}
+    \caption{\textit{Diagramme de classes -- Module 10 : Audit}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce module garantit la traçabilité et la non-répudiation des actions critiques réalisées dans le système en consignant l'auteur, l'horodatage, la nature de l'opération et les métadonnées associées.
+
+\subsubsection*{11. Ventes, retours et rebuts (conceptuel)}
+
+Classes marquées \texttt{<<conceptuel>>} : elles complètent le modèle persistant pour couvrir les flux commerciaux et SAV de sortie ou réintégration.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png}
+    \caption{\textit{Diagramme de classes -- Module 11 : Ventes, retours et rebuts (conceptuel)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme conceptuel modélise les transactions de vente terrain par les revendeurs ainsi que les flux de retour en stock et de mise au rebut définitive, en assurant la cohérence avec les produits et leurs pièces justificatives.
+
+\subsubsection*{12. Garanties et suivi d'usage (conceptuel)}
+
+Garantie d'un produit pour un ménage bénéficiaire et suivi de l'usage après distribution.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.png}
+    \caption{\textit{Diagramme de classes -- Module 12 : Garanties et suivi d'usage (conceptuel)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce dernier module conceptuel relie la couverture de garantie d'un mois activée à la remise au bénéficiaire aux fiches de suivi d'usage SAV (sensibilisation, utilisation, incidents et satisfaction), clôturant ainsi le cycle de vie complet de l'équipement.
+
+% ==========================================
+% II.9 CONCEPTION DES MÉCANISMES DE CONTRÔLE, VALIDATION ET ANOMALIES
+% ==========================================
+
+\subsection{Conception des mécanismes de contrôle, de validation et de gestion des anomalies}
+
+La fiabilité de la traçabilité repose sur une gouvernance des données en trois niveaux complémentaires : contrôle automatique avec scoring de risque, validation hybride (automatique et humaine) et gestion confinée des anomalies.
+
+\subsubsection*{1. Mécanisme de contrôle automatique et scoring de risque}
+
+À chaque point d'entrée critique (import Excel, activation QR, inventaire mobile, écart de stock), le moteur de contrôle exécute huit vérifications déterministes portant sur l'intégrité des identifiants (doublons QR/série, références inconnues), la cohérence des stocks (valeurs négatives, écarts), l'unicité du cycle de vie, ainsi que la complétude contextuelle (dates, photos, GPS). Le score de risque classe l'opération en \textbf{Validé (Vert)}, \textbf{En attente (Orange)} ou \textbf{Bloqué (Rouge)}.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=0.4cm,
+        box/.style={rectangle, rounded corners=3pt, draw=blue!60!black, fill=blue!5, text width=7.5cm, align=center, font=\scriptsize, inner sep=4pt},
+        dec/.style={diamond, aspect=2.6, draw=orange!80!black, fill=orange!8, align=center, font=\scriptsize, inner sep=1pt},
+        res/.style={rectangle, rounded corners=3pt, text width=3.9cm, align=center, font=\scriptsize, inner sep=4pt},
+        arr/.style={-{Stealth[length=2mm]}, thick}
+    ]
+        \node[box, fill=gray!10, draw=gray!70] (start) {Déclencheur : Import Excel / Activation QR / Inventaire / Écart Stock};
+        \node[box, below=of start] (c1) {1. Vérifier doublons (QR code / N° série) \& références inconnues};
+        \node[box, below=0.25cm of c1] (c2) {2. Contrôler stocks négatifs, écarts de quantité \& cohérence des dates};
+        \node[box, below=0.25cm of c2] (c3) {3. Contrôler pièces jointes (photos) \& géolocalisation GPS};
+        \node[box, below=0.25cm of c3] (score) {Calculer le scoring de risque global};
+        \node[dec, below=0.35cm of score] (gw) {Résultat ?};
+
+        \node[res, below=0.6cm of gw, xshift=-4.5cm, draw=green!60!black, fill=green!10] (rv) {\textbf{Validé (Vert)}\\Poursuite du flux nominal};
+        \node[res, below=0.6cm of gw, draw=orange!80!black, fill=orange!15] (ro) {\textbf{En attente (Orange)}\\Enregistrement pour revue};
+        \node[res, below=0.6cm of gw, xshift=4.5cm, draw=red!70!black, fill=red!12] (rr) {\textbf{Bloqué (Rouge)}\\Module Anomalies \& Alertes};
+
+        \draw[arr] (start) -- (c1);
+        \draw[arr] (c1) -- (c2);
+        \draw[arr] (c2) -- (c3);
+        \draw[arr] (c3) -- (score);
+        \draw[arr] (score) -- (gw);
+        \draw[arr] (gw) -| node[above, font=\tiny]{Conforme} (rv);
+        \draw[arr] (gw) -- node[right, font=\tiny]{Mineure} (ro);
+        \draw[arr] (gw) -| node[above, font=\tiny]{Majeure} (rr);
+    \end{tikzpicture}
+    \caption{\textit{Schéma du mécanisme de contrôle automatique et scoring de risque}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme illustre le filtrage systématique opéré par le moteur de contrôle automatique à chaque entrée critique. En enchaînant les vérifications d'unicité, de cohérence de stock et de complétude des preuves (photos, GPS), le système calcule un score de risque objectif qui oriente immédiatement le dossier soit vers le flux nominal (\textit{Vert}), soit vers une revue administrative (\textit{Orange}), soit vers un blocage préventif (\textit{Rouge}).
+
+\subsubsection*{2. Mécanisme de validation hybride (automatique et humaine)}
+
+Pour concilier réactivité terrain et rigueur comptable, les mouvements mobiles sont validés automatiquement sur le plan technique (photos, GPS, horodatage) avec mise en \textbf{brouillon} des quantités à déduire, puis soumis à l'arbitrage humain du Superadmin sur le Web.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=0.4cm,
+        box/.style={rectangle, rounded corners=3pt, draw=blue!60!black, fill=blue!5, text width=3.4cm, align=center, font=\scriptsize, inner sep=4pt},
+        dec/.style={diamond, aspect=2.2, draw=orange!80!black, fill=orange!8, align=center, font=\scriptsize, inner sep=1pt},
+        arr/.style={-{Stealth[length=2mm]}, thick}
+    ]
+        \node[box] (a1) {Saisie Terrain / Système\\(Photos + GPS + Champs)};
+        \node[box, right=0.5cm of a1] (a2) {Vérification technique \& mise en brouillon stock};
+        \node[box, right=0.5cm of a2] (h1) {Arbitrage Superadmin :\\Stock reçu / BL vs Brouillon};
+        \node[dec, below=0.55cm of h1] (gw) {Cohérent ?};
+        \node[box, below=0.55cm of gw, xshift=-2.3cm, draw=green!60!black, fill=green!10] (ok) {Clic sur \guillemotleft Valider \guillemotright\\Mise à jour définitive stocks};
+        \node[box, below=0.55cm of gw, xshift=2.3cm, draw=red!70!black, fill=red!10] (ko) {Création d'une anomalie\\(Écart de stock)};
+
+        \draw[arr] (a1) -- (a2);
+        \draw[arr] (a2) -- (h1);
+        \draw[arr] (h1) -- (gw);
+        \draw[arr] (gw) -| node[above, font=\tiny]{Oui} (ok);
+        \draw[arr] (gw) -| node[above, font=\tiny]{Non} (ko);
+    \end{tikzpicture}
+    \caption{\textit{Schéma du mécanisme de validation hybride}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce schéma met en évidence l'équilibre entre automatisation terrain et contrôle humain : la validation automatique sécurise et horodate la saisie mobile sans modifier prématurément les stocks (mise en \textit{brouillon}), tandis que l'arbitrage du Superadmin garantit qu'aucun mouvement définitif n'est comptabilisé avant vérification de la concordance entre les pièces justificatives et les quantités reçues.
+
+\subsubsection*{3. Mécanisme de gestion, d'escalade et de résolution des anomalies}
+
+Lorsqu'une anomalie majeure survient, l'entité concernée est immédiatement basculée à l'état \texttt{Bloqué} avec création d'une alerte rouge de gravité \texttt{Grave}. La résolution s'effectue soit par régénération unitaire du QR code ciblé (cas d'un doublon), soit par instruction et clic sur \texttt{Traiter} par le Superadmin (cas d'un écart de stock), basculant l'anomalie à \texttt{Réglé} avec conservation d'un historique horodaté.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=0.45cm,
+        box/.style={rectangle, rounded corners=3pt, draw=blue!60!black, fill=blue!5, text width=5.6cm, align=center, font=\scriptsize, inner sep=4pt},
+        dec/.style={diamond, aspect=2.5, draw=orange!80!black, fill=orange!8, align=center, font=\scriptsize, inner sep=1pt},
+        arr/.style={-{Stealth[length=2mm]}, thick}
+    ]
+        \node[box, draw=red!70!black, fill=red!10] (trig) {Anomalie détectée (Doublon QR / Scoring Rouge / Écart Stock)};
+        \node[box, below=0.3cm of trig, draw=red!70!black, fill=red!6] (lock) {Blocage immédiat (\texttt{Bloqué}) + Alerte \texttt{Grave} (Rouge)};
+        \node[dec, below=0.35cm of lock] (gw) {Nature de l'anomalie ?};
+
+        \node[box, below=0.6cm of gw, xshift=-3.6cm, text width=4.6cm] (qr) {Superadmin : Régénérer QR code (produit ciblé) \& relancer activation};
+        \node[box, below=0.6cm of gw, xshift=3.6cm, text width=4.6cm] (st) {Superadmin : Clic sur \texttt{Traiter} $\rightarrow$ Déblocage, régularisation stock \& statut \texttt{Réglé}};
+        \node[box, below=1.8cm of gw, draw=green!60!black, fill=green!10] (endok) {Entité active et opérationnelle (En stock / Disponible)};
+
+        \draw[arr] (trig) -- (lock);
+        \draw[arr] (lock) -- (gw);
+        \draw[arr] (gw) -| node[above, font=\tiny]{Doublon QR} (qr);
+        \draw[arr] (gw) -| node[above, font=\tiny]{Écart de stock} (st);
+        \draw[arr] (qr) |- (endok);
+        \draw[arr] (st) |- (endok);
+    \end{tikzpicture}
+    \caption{\textit{Schéma du mécanisme de gestion et de résolution des anomalies}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme décrit le protocole de confinement appliqué dès l'apparition d'une anomalie majeure. Le blocage immédiat (\texttt{Bloqué}) et la remontée en alerte \texttt{Grave} protègent l'intégrité des stocks et de la traçabilité, tandis que les deux branches de résolution (régénération unitaire de QR code ou traitement/régularisation par le Superadmin) assurent un retour maîtrisé à l'état opérationnel avec conservation d'un historique auditable.
+
+% ==========================================
+% PARTIE III : RÉALISATION
+% ==========================================
+
+\newpage
+
+\section*{III. RÉALISATION}
+\addcontentsline{toc}{section}{III. RÉALISATION}
+
+\setcounter{subsection}{0}
+\renewcommand{\thesubsection}{III.\arabic{subsection}}
+
+% ==========================================
+% III.1 CHOIX ET PRÉSENTATION DES OUTILS ET TECHNOLOGIES
+% ==========================================
+
+\subsection{Choix et présentation des outils et technologies}
+
+La réalisation du PHAOS TRACE et de son interconnexion avec Dolibarr repose sur une pile technologique adaptée aux contraintes du terrain (mobilité, scan QR, GPS, photos) et au pilotage centralisé (tableaux de bord, arbitrage d'anomalies, synchronisation ERP).
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.35}
+    \begin{tabular}{|p{0.22\textwidth}|p{0.22\textwidth}|p{0.46\textwidth}|}
+        \hline
+        \textbf{Catégorie} & \textbf{Outil / Technologie} & \textbf{Rôle et justification} \\
+        \hline
+        ERP / Gestion & Dolibarr (API REST) & Tiers/Clients, fiches produits (sans QR), commandes, BL, factures et stocks ; solution open source modulaire. \\
+        \hline
+        Backend \& API & Node.js (Express / NestJS) & Orchestration métier, import Excel, génération série/lot, scoring de risque, passerelle Dolibarr ; performances E/S asynchrones. \\
+        \hline
+        Base de données & PostgreSQL & Utilisateurs, abonnements, lots/séries, QR codes, stocks locaux, preuves/GPS, garanties et alertes ; intégrité ACID. \\
+        \hline
+        Sécurité \& Auth & JWT + bcrypt & Hachage salé des mots de passe, authentification stateless Web/Mobile et contrôle RBAC / abonnement. \\
+        \hline
+        Application Web & React (ou Next.js) & Interfaces Superadmin et clients Web (dashboards, validation, export PDF, cartographie). \\
+        \hline
+        Application Mobile & React Native (ou Flutter) & Interfaces Responsable Stock et Agent Terrain : déploiement cross-platform Android/iOS, caméra, scan QR et GPS. \\
+        \hline
+        QR Code \& PDF & API QR + Export PDF & Génération d'images QR à partir du numéro de série et impression de planches A4. \\
+        \hline
+        Géolocalisation & API GPS mobile & Relevé automatique des coordonnées géographiques lors des opérations terrain et cartographie PDV. \\
+        \hline
+        Tableurs & SheetJS / ExcelJS & Lecture et mapping des fichiers Excel importés par le Superadmin. \\
+        \hline
+    \end{tabular}
+    \caption{\textit{Synthèse des choix technologiques retenus pour PHAOS TRACE}}
+\end{table}
+
+La séparation stricte entre Dolibarr (Tiers et fiches produits descriptives) et PHAOS (QR codes, agents terrain indépendants, preuves GPS/photo et moteur d'anomalies) évite toute surcharge de l'ERP et garantit l'étanchéité de la traçabilité unitaire.
+
+% ==========================================
+% III.2 STRUCTURE GÉNÉRALE DE L'APPLICATION ET ARCHITECTURE TECHNIQUE
+% ==========================================
+
+\subsection{Structure générale de l'application et architecture technique}
+
+L'architecture technique s'organise autour d'un backend central fédérant les interfaces Web et Mobile, la base de données PostgreSQL, Dolibarr API et les services externes (QR code et GPS).
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=0.45cm,
+        grp/.style={rectangle, rounded corners=4pt, draw=blue!55!black, fill=blue!4, text width=14.2cm, align=center, inner sep=5pt, font=\scriptsize},
+        nd/.style={rectangle, rounded corners=3pt, draw=gray!70, fill=white, align=center, inner sep=3pt, font=\scriptsize},
+        arr/.style={<->, >=Stealth, thick, blue!55!black},
+        darr/.style={-{Stealth[length=2mm]}, dashed, orange!80!black}
+    ]
+        \node[grp] (web) {\textbf{Interfaces Web :} Dashboard Superadmin \quad|\quad Dashboards Clients (Entreprise / Bailleur / Ministère)};
+        \node[grp, below=0.3cm of web] (mob) {\textbf{Applications Mobiles :} App Responsable Stock \quad|\quad App Agent Terrain (Indépendant) \quad|\quad App Resp. Entreprise};
+
+        \node[grp, below=0.6cm of mob] (be) {
+            \textbf{Backend PHAOS TRACE (API REST \& Métier)}\\[3pt]
+            Auth, RBAC \& Abonnements (JWT + bcrypt) \quad|\quad Produits, Lots, Séries \& QR Codes\\
+            Inventaire, Contrôle Auto \& Scoring Risque \quad|\quad Mouvements (Vente, Distri, Transfert, SAV) \quad|\quad Alertes \& Brouillons
+        };
+
+        \node[nd, below=0.65cm of be, xshift=-4.3cm, text width=5.0cm, fill=gray!8] (db) {\textbf{Base de Données PostgreSQL}\\Utilisateurs, Abonnements, QR Codes,\\Stocks, Mouvements, Preuves, Alertes};
+        \node[nd, below=0.65cm of be, xshift=1.8cm, text width=4.6cm, fill=orange!6] (dl) {\textbf{Dolibarr API REST}\\Tiers, Fiches Produits sans QR,\\Commandes, BL, Factures, Stocks};
+        \node[nd, right=0.4cm of dl, text width=3.0cm, fill=orange!6] (ext) {\textbf{APIs Externes}\\Générateur QR Code\\Géolocalisation GPS};
+
+        \draw[arr] (mob) -- node[right, font=\tiny]{HTTPS / JSON} (be);
+        \draw[arr] (be) -- (db);
+        \draw[arr] (be) -- node[right, font=\tiny]{REST API} (dl);
+        \draw[darr] (be) -| (ext);
+    \end{tikzpicture}
+    \caption{\textit{Architecture technique globale de PHAOS TRACE et ses interfaces}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme d'architecture technique met en lumière le rôle central du backend REST de PHAOS TRACE comme point d'orchestration unique entre les interfaces Web/Mobile, la base PostgreSQL, Dolibarr API et les services externes (génération de QR codes et géolocalisation GPS). Toute requête entrante est soumise à la vérification du jeton JWT, du rôle RBAC et de la validité de l'abonnement mensuel. Les QR codes (\texttt{image} et \texttt{code}) demeurent strictement cloisonnés dans la base PHAOS, tandis que les quantités reçues lors des transferts ou livraisons transitent par un état de brouillon avant validation finale par le Superadmin.
+
+% ==========================================
+% III.3 FONCTIONNALITÉ 1 : CATALOGUE ET CONFORMITÉ PRODUITS
+% ==========================================
+
+\subsection{Catalogue et conformité produits}
+
+Ce premier pôle fonctionnel couvre le référencement des équipements (référence, catégorie, modèle, numéro de série/lot, prix, fournisseur/producteur et caractéristiques techniques) ainsi que la gestion des statuts de conformité et la validation unitaire ou en masse avant l'isolation des produits conformes dans la section QR Codes (\textit{Tâches 2.1 à 2.6}).
+
+\subsubsection*{Tâche 2.1 -- Modélisation des entités d'importation, lots et produits}
+\textbf{Description :} Initialise la persistance des campagnes d'importation, des regroupements techniques par lot et des caractéristiques physiques des foyers améliorés.\\
+\textbf{Réalisation technique :} Création des tables \texttt{LotImport} (\texttt{id} UUID, \texttt{nom\_fichier}, \texttt{empreinte\_fichier} SHA-256, \texttt{nombre\_lignes}, \texttt{statut}), \texttt{LotProduit} (\texttt{code\_lot}, \texttt{id\_entreprise\_ref}, \texttt{signature\_caracteristiques}) et \texttt{Produit} (\texttt{numero\_serie} unique, \texttt{reference\_lot}, \texttt{categorie}, \texttt{modele}, \texttt{combustible}, \texttt{materiau}, \texttt{prix\_indicatif}, \texttt{masse}, \texttt{rendement}, \texttt{economie\_combustible}, \texttt{dimensions}, \texttt{statut\_conformite}, \texttt{statut\_stock}, \texttt{unites\_en\_transit}), avec clés étrangères \texttt{1->*} et migrations PostgreSQL.\\
+\textbf{Critères d'acceptation :} Intégrité référentielle garantie entre produits et lots, index unique sur \texttt{numero\_serie} et valeurs par défaut initialisées (\texttt{statut\_stock = 'en\_attente'}, \texttt{unites\_en\_transit = 0}).
+
+\subsubsection*{Tâche 2.2 -- Upload de fichier Excel, calcul d'empreinte SHA-256 et historisation}
+\textbf{Description :} Sécurise la réception des fichiers tableurs (\texttt{.xlsx}, \texttt{.xls}, \texttt{.csv}) téléversés par le Superadmin tout en prévenant les imports redondants.\\
+\textbf{Réalisation technique :} Configuration de \texttt{FileInterceptor} (Multer) sur l'endpoint \texttt{POST /api/v1/imports/excel} avec filtrage MIME, calcul du hash SHA-256 du buffer entrant, vérification d'existence préalable en base et insertion immédiate d'une trace d'historique dans \texttt{LotImport} au statut \texttt{en\_cours}.\\
+\textbf{Critères d'acceptation :} Rejet des formats non autorisés (HTTP 415), stockage exact de l'empreinte SHA-256 et signalement automatique de tout doublon d'import.
+
+\subsubsection*{Tâche 2.3 -- Extraction, mapping des colonnes et normalisation des données techniques}
+\textbf{Description :} Analyse le classeur importé pour transformer les données brutes en objets métier typés et normalisés.\\
+\textbf{Réalisation technique :} Processeur \texttt{exceljs} avec algorithme de mapping tolérant aux variations d'en-têtes (casse, accents, espaces), conversion flottante des grandeurs physiques (rendement, masse, dimensions) et isolement des lignes incomplètes via \texttt{mapperColonnes(buffer)}.\\
+\textbf{Critères d'acceptation :} Extraction intégrale des lignes, conversion numérique sans perte de précision (virgule ou point) et mise à jour du compteur dans \texttt{LotImport}.
+
+\subsubsection*{Tâche 2.4 -- Génération des numéros de série séquentiels et des codes de lot}
+\textbf{Description :} Attribue un identifiant unitaire unique à chaque équipement et regroupe les unités aux caractéristiques identiques sous un même code de lot.\\
+\textbf{Réalisation technique :} Générateur au format institutionnel \texttt{PHS-\{ANNEE\}-\{CODE\_ENTREPRISE\}-\{SEQ\_NUM\}}, calcul de signature technique (catégorie, modèle, combustible, dimensions) et méthode \texttt{genererCodeLot()} (ex. \texttt{LOT-2026-FBA-001}) avec réservation de séquence anti-collision.\\
+\textbf{Critères d'acceptation :} Aucune collision possible avec la base existante et regroupement cohérent des équipements identiques.
+
+\subsubsection*{Tâche 2.5 -- Moteur de contrôle automatique de conformité et calcul du score de risque}
+\textbf{Description :} Inspecte chaque ligne importée par rapport aux seuils normatifs de performance thermique et dimensionnelle.\\
+\textbf{Réalisation technique :} Service \texttt{ControleConformiteService} appliquant les règles métier (rendement $> 25\,\%$, économie $> 30\,\%$, épaisseurs conformes) et qualifiant chaque unité en \texttt{CONFORME}, \texttt{NON\_CONFORME\_MINEUR} ou \texttt{NON\_CONFORME\_MAJEUR} avec génération d'un rapport synthétique.\\
+\textbf{Critères d'acceptation :} Soumission systématique de toutes les lignes, attribution exacte des statuts et explication détaillée des motifs d'écart.
+
+\subsubsection*{Tâche 2.6 -- Interface Web d'aperçu tabulaire, d'édition en ligne et de sauvegarde locale}
+\textbf{Description :} Offre au Superadmin un écran de relecture et de correction avant validation définitive et passage vers la génération de QR codes.\\
+\textbf{Réalisation technique :} Composant \texttt{DataGrid} React avec pagination, filtres, badges couleur (vert/orange/rouge), édition directe en ligne via \texttt{PATCH /api/v1/imports/:id/rows/:rowId} et sauvegarde locale intermédiaire.\\
+\textbf{Critères d'acceptation :} Recalcul en temps réel du statut de conformité après modification d'une cellule et reprise fidèle du tableau sauvegardé sans altération des numéros de série.
+
+% ==========================================
+% III.4 FONCTIONNALITÉ 2 : GESTION DES STOCKS ET MOUVEMENTS
+% ==========================================
+
+\subsection{Gestion des stocks et mouvements}
+
+Ce module assure le suivi des entrepôts, des quantités disponibles, des réceptions physiques, des transferts inter-dépôts et des mouvements de stock en lien avec Dolibarr, avec mise à jour automatique des statuts et arbitrage des écarts (\textit{Tâches 5.1 à 5.5} et \textit{8.1 à 8.7}).
+
+\subsubsection*{Tâche 5.1 -- Modélisation de l'entrepôt, du contrôle d'inventaire et des pièces de preuve}
+\textbf{Description :} Structure les entités de stockage et de preuve terrain nécessaires aux réceptions physiques en entrepôt.\\
+\textbf{Réalisation technique :} Création des tables \texttt{Entrepot} (\texttt{nom}, \texttt{libelle\_lieu}, \texttt{latitude}, \texttt{longitude}, contact), \texttt{ControleInventaire} (\texttt{score\_risque} vert/orange/rouge, \texttt{statut}) et \texttt{PiecePreuve} (\texttt{type\_source}, \texttt{url\_fichier}, \texttt{type\_mime}) avec contraintes d'intégrité.\\
+\textbf{Critères d'acceptation :} Association directe des preuves aux contrôles et protection contre la suppression d'un entrepôt actif.
+
+\subsubsection*{Tâche 5.2 -- Formulaire Mobile de réception d'inventaire avec coordonnées GPS et photos}
+\textbf{Description :} Permet au Responsable Stock de déclarer une réception physique sur smartphone avec preuves certifiées.\\
+\textbf{Réalisation technique :} Écran React Native intégrant \texttt{expo-location} (relevé GPS automatique non éditable), \texttt{expo-camera} (clichés obligatoires des colis et étiquettes avec prévisualisation) et verrouillage du bouton de soumission tant que GPS et photos sont absents.\\
+\textbf{Critères d'acceptation :} Capture GPS automatique et au moins une photo nette exigée avant envoi.
+
+\subsubsection*{Tâche 5.3 -- Endpoint de soumission, validation des champs obligatoires et historisation}
+\textbf{Description :} Réceptionne et archive de manière fiable les déclarations d'inventaire mobile.\\
+\textbf{Réalisation technique :} Endpoint multipart \texttt{POST /api/v1/inventory/reception} validant le DTO, stockant les images dans \texttt{PiecePreuve}, enregistrant \texttt{ControleInventaire} au statut \texttt{soumis} avec horodatage serveur et déclenchant le scoring automatique.\\
+\textbf{Critères d'acceptation :} Rejet HTTP 400 si pièce manquante et traçabilité horodatée certifiée côté serveur.
+
+\subsubsection*{Tâche 5.4 -- Algorithme de scoring de risque et classification (Haversine)}
+\textbf{Description :} Évalue la cohérence spatiale et documentaire de chaque réception d'inventaire.\\
+\textbf{Réalisation technique :} Méthode \texttt{calculerScoreRisque()} calculant la distance géodésique (formule de Haversine) entre la position capturée et l'entrepôt théorique : Vert ($\le 200$\,m et preuves complètes), Orange ($200$\,m à $1000$\,m ou justificatif incomplet), Rouge ($> 1000$\,m, absence de preuves ou incohérence de stock) avec création automatique d'\texttt{AlerteAnomalie}.\\
+\textbf{Critères d'acceptation :} Évaluation en moins d'une seconde et génération immédiate d'alerte critique pour tout score Rouge.
+
+\subsubsection*{Tâche 5.5 -- Tableau de bord Superadmin de traitement et résolution des anomalies d'inventaire}
+\textbf{Description :} Permet au Superadmin d'investiguer visuellement et de clôturer les écarts d'inventaire.\\
+\textbf{Réalisation technique :} Écran React avec visionneuse photo HD, carte comparative (position GPS vs entrepôt), formulaire de conclusion et endpoint \texttt{POST /api/v1/inventory/:id/resolve} (\texttt{marquerCommeTraite()}).\\
+\textbf{Critères d'acceptation :} Passage au statut \texttt{resolu} avec conservation de l'identité de l'arbitre et de la date de clôture.
+
+\subsubsection*{Tâche 8.1 -- Modélisation de l'entité Transfert et gestion des unités en transit}
+\textbf{Description :} Formalise les mouvements logistiques inter-entrepôts et le suivi des quantités en cours de déplacement.\\
+\textbf{Réalisation technique :} Création de la table \texttt{Transfert} (\texttt{entrepot\_source\_id}, \texttt{entrepot\_destination\_id}, \texttt{statut} : \texttt{initie}, \texttt{en\_transit}, \texttt{reception\_brouillon}, \texttt{valide}, \texttt{bloque}, \texttt{anomalie}, \texttt{quantite\_expediee}, \texttt{quantite\_recue}, \texttt{quantite\_brouillon\_deduction}, coordonnées GPS départ/arrivée) et colonne \texttt{unites\_en\_transit}.\\
+\textbf{Critères d'acceptation :} Machine à états stricte interdisant tout saut d'étape non autorisé.
+
+\subsubsection*{Tâche 8.2 -- Déclaration mobile de départ de transfert avec photos et GPS}
+\textbf{Description :} Enregistre l'expédition physique depuis l'entrepôt source par l'Agent terrain.\\
+\textbf{Réalisation technique :} Écran mobile avec scan QR des unités ou sélection de lot, photo du chargement, GPS automatique et endpoint \texttt{POST /api/v1/transfers/ship} passant les produits à \texttt{en\_cours\_de\_transfert} et incrémentant \texttt{unites\_en\_transit}.\\
+\textbf{Critères d'acceptation :} Affichage temps réel des unités en transit et preuve photographique obligatoire.
+
+\subsubsection*{Tâche 8.3 -- Déclaration mobile de réception et quantité en état brouillon}
+\textbf{Description :} Constate l'arrivée des équipements sans modifier prématurément les stocks officiels.\\
+\textbf{Réalisation technique :} Écran mobile de réception avec scan des unités arrivées, photos de déchargement, GPS et endpoint \texttt{POST /api/v1/transfers/receive} consignant \texttt{quantite\_recue} dans \texttt{quantite\_brouillon\_deduction} au statut \texttt{reception\_brouillon}.\\
+\textbf{Critères d'acceptation :} Stock définitif inchangé tant que l'arbitrage Superadmin n'est pas effectué.
+
+\subsubsection*{Tâche 8.4 -- Interface Web Superadmin de rapprochement expédition / réception}
+\textbf{Description :} Met en vis-à-vis les données de départ et d'arrivée pour contrôle visuel.\\
+\textbf{Réalisation technique :} Tableau comparatif React (\texttt{quantite\_expediee}, \texttt{quantite\_recue}, écart calculé), affichage côte à côte des photos et coordonnées GPS, et boutons conditionnels (\textit{Valider le transfert} si écart nul, \textit{Déclarer une anomalie} sinon).\\
+\textbf{Critères d'acceptation :} Badges visuels clairs (vert si conforme, orange/rouge en cas d'écart).
+
+\subsubsection*{Tâche 8.5 -- Procédure de validation nominale et mise à jour des stocks}
+\textbf{Description :} Exécute le transfert comptable et physique lorsque les quantités concordent.\\
+\textbf{Réalisation technique :} Endpoint transactionnel \texttt{POST /api/v1/transfers/:id/validate} vérifiant \texttt{quantite\_expediee === quantite\_recue}, décrémentant l'entrepôt source, incrémentant l'entrepôt cible, soldant \texttt{unites\_en\_transit} à zéro et passant le transfert à \texttt{valide}.\\
+\textbf{Critères d'acceptation :} Double écriture atomique et retour des produits au statut \texttt{en\_stock} sur le site cible.
+
+\subsubsection*{Tâche 8.6 -- Moteur de détection des écarts de quantité et alerte d'anomalie}
+\textbf{Description :} Gère les divergences entre quantités expédiées et réceptionnées.\\
+\textbf{Réalisation technique :} Méthode \texttt{detecterEcartTransfert()} calculant le delta (manquant ou excédentaire), créant une \texttt{AlerteAnomalie} (\texttt{ECART\_TRANSFERT\_STOCK}, gravité \texttt{grave}, couleur \texttt{rouge}), basculant le transfert à \texttt{anomalie} et notifiant le Superadmin.\\
+\textbf{Critères d'acceptation :} Gel immédiat de toute écriture automatique de stock dès détection d'écart.
+
+\subsubsection*{Tâche 8.7 -- Procédures d'arbitrage Superadmin : régularisation ou blocage définitif}
+\textbf{Description :} Donne au Superadmin les leviers finaux de résolution d'un contentieux de transfert.\\
+\textbf{Réalisation technique :} Endpoints \texttt{POST /api/v1/transfers/:id/resolve} (ajustement réel des stocks selon arbitrage, clôture \texttt{marquerCommeTraite()} et PV textuel obligatoire) et \texttt{POST /api/v1/transfers/:id/block} (statut \texttt{bloque}, verrouillage des unités en litige).\\
+\textbf{Critères d'acceptation :} Traçabilité complète du motif décisionnel et interdiction de remise en circulation d'un lot bloqué.
+
+% ==========================================
+% III.5 FONCTIONNALITÉ 3 : IDENTIFICATION ET QR CODES
+% ==========================================
+
+\subsection{Identification et QR codes}
+
+Ce module assure la génération, le stockage sécurisé, la synchronisation descriptive sans QR vers Dolibarr, l'activation anti-doublon et la lecture par scan caméra sur Web et Mobile (\textit{Tâches 3.1 à 3.4}, \textit{4.1 à 4.5} et \textit{6.1}).
+
+\subsubsection*{Tâche 3.1 -- Service de génération cryptographique et matricielle des codes QR}
+\textbf{Description :} Produit un identifiant infalsifiable et une image matricielle haute définition pour chaque numéro de série.\\
+\textbf{Réalisation technique :} Service \texttt{QrCodeGeneratorService} basé sur \texttt{qrcode} avec correction d'erreur élevée (\textit{Level H}), encodant l'identifiant normalisé et sa signature de contrôle en PNG/SVG.\\
+\textbf{Critères d'acceptation :} Lisibilité garantie par capteur mobile standard même avec 25\,\% d'obstruction partielle.
+
+\subsubsection*{Tâche 3.2 -- Enregistrement et persistance des QR codes avec statut initial \texttt{non-attribué}}
+\textbf{Description :} Archive les images QR et leurs métadonnées en base PHAOS TRACE.\\
+\textbf{Réalisation technique :} Table \texttt{CodeQR} liée en 1-à-1 à \texttt{Produit} (\texttt{code} unique, \texttt{url\_image}, \texttt{statut}, dates) et endpoint transactionnel \texttt{POST /api/v1/qrcodes/generate-batch}.\\
+\textbf{Critères d'acceptation :} Statut initial obligatoirement \texttt{non-attribue} et insertion atomique par lot.
+
+\subsubsection*{Tâche 3.3 -- Synchronisation des fiches descriptives produits sans QR code vers Dolibarr}
+\textbf{Description :} Publie les nouveaux équipements dans le catalogue commercial Dolibarr tout en conservant la confidentialité des QR codes dans PHAOS TRACE.\\
+\textbf{Réalisation technique :} Classe \texttt{FicheProduitDolibarr} et méthode \texttt{envoyerFicheProduit()} appelant \texttt{/products} de Dolibarr en excluant formellement code brut, URL image et clé de signature, puis sauvegardant l'\texttt{id\_produit\_dolibarr} en retour.\\
+\textbf{Critères d'acceptation :} Zéro donnée QR transmise à l'ERP et traçabilité croisée assurée par l'identifiant Dolibarr.
+
+\subsubsection*{Tâche 3.4 -- Moteur de mise en page et export de planches d'étiquettes PDF}
+\textbf{Description :} Prépare les planches A4 prêtes pour l'impression industrielle en atelier.\\
+\textbf{Réalisation technique :} Service \texttt{pdfkit} sur \texttt{GET /api/v1/qrcodes/export-pdf?lotId=...} assemblant grille standard (3x8 ou 4x10), image QR HD, numéro de série lisible, modèle et repères de massicotage.\\
+\textbf{Critères d'acceptation :} Téléchargement immédiat au format A4 et décodage optique à 100\,\% des étiquettes imprimées.
+
+\subsubsection*{Tâche 4.1 -- Moteur de détection de doublons et contrôle d'intégrité avant activation}
+\textbf{Description :} Inspecte l'unicité intra-lot et inter-lots des QR codes préalablement à toute activation en masse.\\
+\textbf{Réalisation technique :} Méthode \texttt{verifierDoublon(listeCodeQrIds)} croisant \texttt{CodeQR} et \texttt{Produit}, vérifiant le statut préalable \texttt{non-attribue} et séparant les éléments sains des collisions.\\
+\textbf{Critères d'acceptation :} Aucune activation lancée avant achèvement complet du contrôle d'unicité.
+
+\subsubsection*{Tâche 4.2 -- Blocage automatique des QR codes doublons et alerte rouge}
+\textbf{Description :} Confine immédiatement tout QR code conflictuel détecté lors de l'activation.\\
+\textbf{Réalisation technique :} Méthode \texttt{bloquer(qrId, motif)} passant le QR à \texttt{bloque}, insertion d'une \texttt{AlerteAnomalie} (\texttt{DOUBLON\_QR}, gravité \texttt{grave}, couleur \texttt{rouge}) et notification temps réel (WebSocket/SSE) au Superadmin.\\
+\textbf{Critères d'acceptation :} Produit rattaché immédiatement verrouillé contre toute distribution ou transfert.
+
+\subsubsection*{Tâche 4.3 -- Mécanisme de régénération unitaire de QR code pour produit ciblé}
+\textbf{Description :} Permet de corriger un produit en doublon sans rejeter l'ensemble du lot.\\
+\textbf{Réalisation technique :} Endpoint \texttt{POST /api/v1/qrcodes/:id/regenerate} réservé au Superadmin, révoquant l'ancien code (conservé en historique) et liant un nouveau \texttt{CodeQR} sain au statut \texttt{non-attribue}.\\
+\textbf{Critères d'acceptation :} Nouveau QR code unique immédiatement éligible à un nouveau cycle d'activation.
+
+\subsubsection*{Tâche 4.4 -- Traitement transactionnel de l'activation en masse et passage en stock}
+\textbf{Description :} Rend opérationnels les équipements certifiés sans anomalie.\\
+\textbf{Réalisation technique :} Endpoint \texttt{POST /api/v1/qrcodes/activate-batch} sous transaction ACID basculant les \texttt{CodeQR} à \texttt{active} et les \texttt{Produit} à \texttt{en\_stock} / \texttt{valide} avec journalisation d'audit.\\
+\textbf{Critères d'acceptation :} Atomicité totale (rollback en cas d'erreur) et disponibilité immédiate pour les mouvements logistiques.
+
+\subsubsection*{Tâche 4.5 -- Interface Web d'activation par lot, alertes et actions correctives}
+\textbf{Description :} Offre une console de pilotage visuel pour activer les lots et traiter les doublons.\\
+\textbf{Réalisation technique :} Écran React listant les lots en attente, modale d'alerte rouge en cas de blocage, bouton \textit{Régénérer le QR code} par ligne incriminée et bouton \textit{Activer la sélection} avec jauge de progression.\\
+\textbf{Critères d'acceptation :} Actualisation temps réel des compteurs et badges verts \textit{Activé - En stock}.
+
+\subsubsection*{Tâche 6.1 -- Moteur de recherche produit par numéro de série et scanner caméra QR}
+\textbf{Description :} Permet l'identification instantanée d'un équipement sur Web et Mobile.\\
+\textbf{Réalisation technique :} Endpoint \texttt{GET /api/v1/products/search?q=\{query\}}, barre de recherche avec debounce sur Web, lecteur webcam \texttt{html5-qrcode} et scanner mobile \texttt{expo-barcode-scanner} / \texttt{vision-camera}.\\
+\textbf{Critères d'acceptation :} Redirection directe vers la fiche produit dès reconnaissance du QR ou affichage explicite \textit{Produit non trouvé}.
+
+% ==========================================
+% III.6 FONCTIONNALITÉ 4 : VENTES, AFFECTATION ET DISTRIBUTION TERRAIN
+% ==========================================
+
+\subsection{Ventes, affectation et distribution terrain}
+
+Ce module orchestre l'ensemble des flux commerciaux et opérationnels vers les clients et ménages bénéficiaires : commandes et expéditions interfacées avec Dolibarr (\textit{001\_tasks.md, Tâches 2.1 à 2.10}), ventes terrain par les revendeurs (\textit{001\_tasks.md, Tâches 3.1 à 3.5}) et distributions gratuites ou subventionnées avec mode hors ligne (\textit{00\_tasks\_v2.md, Tâches 7.1 à 7.5}).
+
+\subsubsection*{A. Commandes, expéditions et livraisons (Dolibarr)}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Tâche 2.1 -- Modélisation Commande et Expédition :} tables \texttt{Commande} (statuts \texttt{1 = Validée}, \texttt{2 = Expédition en cours}, \texttt{3 = Délivrée}), \texttt{Expedition} (\texttt{quantite\_brouillon\_deduction}, photos chargement/livraison, GPS départ/arrivée) et \texttt{commande\_produits} avec statut \texttt{reserve}.
+    \item \textbf{Tâche 2.2 -- Connecteur Dolibarr commande validée :} méthode \texttt{enregistrerCommandeValidee()} récupérant le bon de commande officiel Dolibarr et basculant les produits et QR codes associés à \texttt{reserve}.
+    \item \textbf{Tâche 2.3 -- Interface Web Superadmin Commande :} page \texttt{OrdersManagementPage.tsx} (\texttt{/admin/commandes}) avec canal \texttt{commande}, récapitulatif des unités réservées, export/impression du bon de commande et appel \texttt{POST /api/v1/commandes/synchroniser}.
+    \item \textbf{Tâche 2.4 -- Mobile Début d'expédition (Agent PHAOS) :} écran \texttt{CommandeExpeditionDepartScreen.tsx} réservé au profil \texttt{PHAOS}, imposant photos du chargement et GPS certifié (\texttt{POST /api/v1/expeditions/depart}).
+    \item \textbf{Tâche 2.5 -- Synchronisation Dolibarr en cours d'expédition :} passage au statut Dolibarr \texttt{2}, mise en transit du stock et exposition du compteur d'unités en transit dans PHAOS TRACE (avec file d'attente en cas de coupure réseau).
+    \item \textbf{Tâche 2.6 -- Mobile Déclaration de livraison (Agent PHAOS) :} écran \texttt{CommandeLivraisonScreen.tsx} avec photos de déchargement/récépissé et GPS d'arrivée (\texttt{POST /api/v1/expeditions/livraison}).
+    \item \textbf{Tâche 2.7 -- Synchronisation Dolibarr commande délivrée et brouillon :} passage au statut Dolibarr \texttt{3}, récupération du Bon de livraison (BL) et mise en \textbf{brouillon} de la quantité à déduire sans altération immédiate du stock.
+    \item \textbf{Tâche 2.8 -- Interface Web rapprochement BL vs Brouillon :} page \texttt{OrdersReconciliationPage.tsx} comparant BL Dolibarr et brouillon PHAOS ; le clic sur \textit{Valider} (\texttt{POST /api/v1/expeditions/:id/valider}) déclenche la décrémentation définitive du stock dans Dolibarr.
+    \item \textbf{Tâche 2.9 -- Détection des écarts et alerte :} endpoint \texttt{POST /api/v1/expeditions/:id/anomalie} créant une \texttt{AlerteAnomalie} (\texttt{ECART\_LIVRAISON\_COMMANDE}, gravité \texttt{grave}, couleur \texttt{rouge}) et gelant le stock.
+    \item \textbf{Tâche 2.10 -- Arbitrage Superadmin (Traiter ou Bloquer) :} \texttt{POST /api/v1/expeditions/:id/traiter} (régularisation stock Dolibarr et clôture \texttt{resolue}) ou \texttt{POST /api/v1/expeditions/:id/bloquer} (statut \texttt{bloque} et verrouillage des unités en litige).
+\end{itemize}
+
+\subsubsection*{B. Ventes terrain (Agent Revendeur)}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Tâche 3.1 -- Modélisation Vente :} table \texttt{Vente} (\texttt{agent\_id}, client, \texttt{prix\_vente} et \texttt{montant\_total} en \texttt{decimal}, \texttt{terminal\_id}, \texttt{moyen\_paiement}, \texttt{statut\_paiement}, GPS), liaison \texttt{vente\_produits} et \texttt{PiecePreuve}.
+    \item \textbf{Tâche 3.2 -- Formulaire Mobile Vente (Revendeur) :} écran \texttt{VenteTerrainScreen.tsx} restreint au profil \texttt{Revendeur}, avec scan QR des séries, calcul temps réel du total, choix du moyen de paiement et capture photo obligatoire.
+    \item \textbf{Tâche 3.3 -- Moteur transactionnel Vente :} endpoint \texttt{POST /api/v1/ventes} certifiant GPS et horodatage, passant le paiement à \texttt{paye}, le produit et le QR à \texttt{vendu}, historisant dans la section \textit{Vente} et émettant \texttt{vente.validee}.
+    \item \textbf{Tâche 3.4 -- Connecteur Dolibarr Vente :} méthode \texttt{synchroniserVenteDolibarr()} décrémentant le stock (\texttt{/stockmovements}), générant la facture payée (\texttt{/invoices}, \texttt{/payments}) et mettant à jour la fiche produit (\texttt{PUT /products/:id}) avec mécanisme de réessai.
+    \item \textbf{Tâche 3.5 -- Historique Web Vente :} page \texttt{SalesHistoryPage.tsx} (\texttt{/admin/ventes}) avec filtres avancés, consultation des preuves photo, lien facture Dolibarr, position GPS sur carte et exports Excel/CSV.
+\end{itemize}
+
+\subsubsection*{C. Distributions terrain (gratuite et subventionnée) et mode hors ligne}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Tâche 7.1 -- Modélisation Distribution :} table \texttt{Distribution} distinguant les canaux \texttt{gratuit} et \texttt{subventionne} (avec \texttt{prix} et \texttt{statut\_paiement} obligatoires si subventionné), localité (région, commune, district), projet et liaison 1-à-1 avec \texttt{Produit} et \texttt{PiecePreuve}.
+    \item \textbf{Tâche 7.2 -- Formulaire Mobile dynamique :} bascule visuelle Gratuit/Subventionné affichant conditionnellement les champs financiers, saisie du ménage bénéficiaire et scan QR direct.
+    \item \textbf{Tâche 7.3 -- Acquisition GPS et preuves terrain :} relevé GPS haute précision verrouillé, capture photo obligatoire (bénéficiaire et fiche d'émargement) avec compression côté client et horodatage.
+    \item \textbf{Tâche 7.4 -- Exécution transactionnelle :} endpoint \texttt{POST /api/v1/distributions} vérifiant l'état \texttt{en\_stock}/\texttt{active}, rejetant les doublons (HTTP 409), décrémentant le stock et passant produit et QR à \texttt{distribue}.
+    \item \textbf{Tâche 7.5 -- Cache local et synchronisation hors ligne :} base locale mobile (SQLite / WatermelonDB), file d'attente \textit{Offline Action Queue}, écoute réseau \texttt{@react-native-community/netinfo}, synchronisation automatique en arrière-plan au retour du réseau et indicateur visuel de dossiers en attente.
+\end{itemize}
+
+% ==========================================
+% III.7 FONCTIONNALITÉ 5 : LOCALISATION ET HISTORIQUE COMPLET
+% ==========================================
+
+\subsection{Localisation et historique complet}
+
+Ce volet assure la restitution unitaire complète de chaque équipement : synchronisation de la fiche commerciale, reconstitution de la frise chronologique de vie, cartographie interactive des points de passage et isolation stricte par organisation (\textit{00\_tasks\_v2.md, Tâches 6.2 à 6.5}).
+
+\subsubsection*{Tâche 6.2 -- Intégration Dolibarr pour récupération synchrone de la fiche produit}
+\textbf{Description :} Fusionne en temps réel les métadonnées commerciales de Dolibarr avec les données de traçabilité internes de PHAOS TRACE.\\
+\textbf{Réalisation technique :} Méthode \texttt{recupererFicheProduit(idProduitDolibarr)} sur \texttt{GET /api/v1/products/:id/details} dotée d'un cache mémoire (Redis, TTL 5 minutes) et d'un mode dégradé affichant les données locales PHAOS si Dolibarr est momentanément indisponible.\\
+\textbf{Critères d'acceptation :} Consultation fluide sans appel redondant à l'ERP et tolérance aux coupures de liaison Dolibarr.
+
+\subsubsection*{Tâche 6.3 -- Reconstitution de l'historique chronologique des mouvements}
+\textbf{Description :} Assemble la frise de vie complète d'un équipement depuis sa fabrication/import jusqu'à sa distribution et ses interventions SAV.\\
+\textbf{Réalisation technique :} Service \texttt{ProductHistoryService} agrégeant chronologiquement \texttt{LotImport}, \texttt{ControleInventaire}, \texttt{Transfert}, \texttt{Distribution} et anomalies, avec restitution sur composant \textit{Timeline} Web et Mobile (acteur, date, lieu, statut et accès direct aux preuves).\\
+\textbf{Critères d'acceptation :} Frise exhaustive incluant anomalies et résolutions avec ouverture directe des photos et bordereaux.
+
+\subsubsection*{Tâche 6.4 -- Cartographie interactive des points de passage, entrepôts et distributions}
+\textbf{Description :} Visualise géographiquement le parcours physique des équipements et les indicateurs de couverture territoriale.\\
+\textbf{Réalisation technique :} Composant cartographique \textbf{Leaflet / OpenStreetMap} sur Web affichant marqueurs différenciés (entrepôt, transit, PDV, bénéficiaire), tracé chronologique du trajet, infobulles détaillées et filtres par entreprise, statut, modèle et période.\\
+\textbf{Critères d'acceptation :} Recadrage automatique sur les points du parcours et mise à jour dynamique selon les filtres.
+
+\subsubsection*{Tâche 6.5 -- Cloisonnement des données par organisation et vues Web / Mobile}
+\textbf{Description :} Garantit l'isolation stricte des données entre entreprises partenaires et adapte l'ergonomie au terminal.\\
+\textbf{Réalisation technique :} Filtre de sécurité vérifiant l'appartenance organisationnelle (accès global pour Superadmin, cloisonné avec rejet HTTP 403 pour Responsable Entreprise), vue Web multi-onglets (\textit{Spécifications, Historique, Carte, Documents}) et vue Mobile synthétique.\\
+\textbf{Critères d'acceptation :} Étanchéité totale inter-entreprises et affichage optimisé sur grand écran comme sur smartphone.
+
+% ==========================================
+% III.8 FONCTIONNALITÉ 6 : GARANTIE, SAV ET INCIDENTS
+% ==========================================
+
+\subsection{Garantie, SAV et incidents}
+
+Ce pôle regroupe l'ensemble du cycle après-vente : gestion des retours en stock (\textit{001\_tasks.md, Tâches 4.1 à 4.3}), déclassement définitif en rebut (\textit{Tâches 5.1 à 5.3}), activation automatique de la garantie d'un mois, suivi d'usage auprès des ménages et arbitrage SAV par le Superadmin (\textit{Tâches 6.1 à 6.7}).
+
+\subsubsection*{A. Retour produit et remise en stock (Tâches 4.1 à 4.3)}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Tâche 4.1 -- Modélisation Retour SAV :} table \texttt{retours} (\texttt{produit\_id}, \texttt{agent\_id}, \texttt{origine\_mouvement} : \texttt{transfert}, \texttt{vente} ou \texttt{distribution}, \texttt{motif}, GPS, \texttt{entrepot\_id}) liée à \texttt{PiecePreuve}.
+    \item \textbf{Tâche 4.2 -- Canal Mobile Retour multi-profil :} écran \texttt{RetourProduitScreen.tsx} accessible aux profils \texttt{PHAOS}, \texttt{Distributeur} et \texttt{Revendeur}, imposant scan QR/série, origine, motif, photos et GPS automatique.
+    \item \textbf{Tâche 4.3 -- Recalcul de stock et remise en service :} endpoint \texttt{POST /api/v1/sav/retours} enregistrant GPS/horodatage, incrémentant le stock de l'entrepôt cible (\texttt{+1}), repassant produit et QR à \texttt{En stock} et levant tout verrouillage antérieur.
+\end{itemize}
+
+\subsubsection*{B. Rebut et blocage définitif (Tâches 5.1 à 5.3)}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Tâche 5.1 -- Modélisation Rebut SAV :} table \texttt{rebuts} (\texttt{produit\_id}, \texttt{agent\_id}, \texttt{origine\_mouvement}, \texttt{motif} technique obligatoire, GPS, \texttt{entrepot\_id}) liée à \texttt{PiecePreuve}.
+    \item \textbf{Tâche 5.2 -- Canal Mobile Rebut :} écran \texttt{RebutProduitScreen.tsx} réservé aux profils \texttt{PHAOS} et \texttt{Distributeur}, avec scan QR, sélection d'origine, motif détaillé, photo du dommage et GPS certifié.
+    \item \textbf{Tâche 5.3 -- Moteur de mise au rebut et blocage irréversible :} endpoint \texttt{POST /api/v1/sav/rebuts} décrémentant définitivement le stock (\texttt{-1}), basculant produit et QR à \texttt{Rebuté} / \texttt{bloque} et interdisant toute réutilisation future.
+\end{itemize}
+
+\subsubsection*{C. Garantie (1 mois), suivi d'usage ménager et arbitrage SAV (Tâches 6.1 à 6.7)}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Tâche 6.1 -- Modélisation Garantie (1 mois) :} table \texttt{garanties} (\texttt{date\_activation}, \texttt{date\_expiration} à J+30, \texttt{statut} \texttt{active}/\texttt{expiree}, \texttt{pourcentage\_restant}) et statut étendu \texttt{Sous-garantie}.
+    \item \textbf{Tâche 6.2 -- Déclenchement automatique à la remise :} listeners \texttt{@OnEvent('vente.validee')} et \texttt{@OnEvent('distribution.enregistree')} dans \texttt{GarantiesService} activant la garantie d'un mois dès la réception effective par le bénéficiaire.
+    \item \textbf{Tâche 6.3 -- Interface Web section GARANTIE :} page \texttt{WarrantySupervisionPage.tsx} (\texttt{/admin/garantie}) affichant la liste des équipements couverts, leur bénéficiaire, la jauge temps réel du pourcentage restant et des alertes visuelles (jaune J-7, rouge J-2/expiré).
+    \item \textbf{Tâche 6.4 -- Modélisation Suivi d'usage SAV :} table \texttt{suivi\_usage\_sav} (\texttt{id\_menage}, \texttt{nom\_menage}, \texttt{sensibilisation\_realisee}, \texttt{categorie\_suivi} \texttt{utilisation}/\texttt{incident}, détails normalisés, \texttt{satisfaction\_etoiles} de 1 à 5, GPS).
+    \item \textbf{Tâche 6.5 -- Formulaire Mobile Suivi d'usage :} écran \texttt{SuiviUsageScreen.tsx} (\texttt{PHAOS} et \texttt{Distributeur}) avec liste déroulante ménages (\texttt{id\_menage - nom\_menage}), toggle \textit{Sensibilisation réalisée}, listes conditionnelles (\textit{Utilisation} : mauvaises pratiques, jamais utilisé, utilisé régulièrement/partiellement ; \textit{Incident} : casse, défaut de fabrication, incompatibilité marmites locales, poignée desserrée, allumage difficile), note 1 à 5 étoiles et GPS auto.
+    \item \textbf{Tâche 6.6 -- Moteur backend Suivi d'usage :} endpoint \texttt{POST /api/v1/sav/suivi-usage} certifiant GPS et horodatage, historisant dans \textit{Suivi d'usage} et émettant une notification en cas d'incident.
+    \item \textbf{Tâche 6.7 -- Arbitrage SAV Superadmin (*Retour vs *Rebut) :} page \texttt{SavArbitrationPage.tsx} (\texttt{/admin/sav/arbitrage}) permettant au Superadmin de vérifier l'état de la garantie puis d'orienter le dossier soit vers \texttt{*Retour} (Tâche 4.3), soit vers \texttt{*Rebut} (Tâche 5.3) avec journalisation d'audit inaltérable.
+\end{itemize}
+
+% ==========================================
+% III.9 FONCTIONNALITÉ 7 : TABLEAUX DE BORD, REPORTING, ACCÈS ET INTEROPÉRABILITÉ
+% ==========================================
+
+\subsection{Tableaux de bord, reporting, gestion des accès et interopérabilité}
+
+Ce dernier volet rassemble la gestion sécurisée des utilisateurs et des abonnements mensuels (\textit{00\_tasks\_v2.md, Tâches 1.1 à 1.6} et \textit{001\_tasks.md, Tâches 1.1 à 1.6}), les tableaux de bord analytiques et cartographiques pour les clients et institutions, ainsi que l'interopérabilité avec Dolibarr et l'orientation d'intégration avec PHAOS FIELD.
+
+\subsubsection*{A. Gestion des utilisateurs, rôles et authentification (00\_tasks\_v2, Tâches 1.1 à 1.6)}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Tâche 1.1 -- Modélisation Utilisateurs et Rôles :} table \texttt{utilisateurs} (\texttt{id} UUID, \texttt{email} unique, \texttt{mot\_de\_passe\_hash}, \texttt{role} : \texttt{SUPERADMIN}, \texttt{RESPONSABLE\_ENTREPRISE}, \texttt{RESPONSABLE\_STOCK}, \texttt{AGENT\_TERRAIN}, \texttt{dolibarr\_tiers\_id}).
+    \item \textbf{Tâche 1.2 -- Synchronisation Tiers Dolibarr :} service \texttt{TiersDolibarrService} créant ou associant automatiquement le Tiers/Client dans Dolibarr via \texttt{DolibarrApiClient} avec gestion de résilience réseau.
+    \item \textbf{Tâche 1.3 -- Génération de mots de passe et hachage bcrypt :} \texttt{PasswordGeneratorService} ($\ge 12$ caractères, 4 classes) et \texttt{PasswordHashService} (\texttt{bcrypt} salé, sans stockage en clair).
+    \item \textbf{Tâche 1.4 -- Inscription Superadmin :} route \texttt{POST /api/v1/auth/users} et modale Web affichant une seule fois le mot de passe temporaire pour copie en un clic.
+    \item \textbf{Tâche 1.5 -- Authentification JWT et Guards RBAC :} configuration \texttt{@nestjs/jwt}, \texttt{JwtAuthGuard} et \texttt{RolesGuard} avec codes HTTP 401/403.
+    \item \textbf{Tâche 1.6 -- Login et routage dynamique Web/Mobile :} interfaces React/Tailwind et React Native (\texttt{Expo SecureStore}) redirigeant chaque profil vers son espace métier.
+\end{itemize}
+
+\subsubsection*{B. Abonnements mensuels, tableaux de bord et reporting (001\_tasks, Tâches 1.1 à 1.6)}
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Tâche 1.1 -- Modélisation Abonnement (1 mois) :} table \texttt{abonnements} liée en 1-à-1 à \texttt{Utilisateur} (\texttt{statut} : \texttt{actif}, \texttt{expire}, \texttt{suspendu}, \texttt{date\_debut}, \texttt{date\_expiration} à J+30, \texttt{pourcentage\_restant}).
+    \item \textbf{Tâche 1.2 -- Activation automatique à la création de compte :} activation atomique à l'inscription des rôles \texttt{Responsable entreprise}, \texttt{Bailleur} et \texttt{Ministère} (l'Agent terrain indépendant n'étant pas soumis à abonnement).
+    \item \textbf{Tâche 1.3 -- Calcul du pourcentage restant et Cron d'expiration :} formule dynamique linéaire de 100\,\% à 0\,\%, tâche planifiée \texttt{@Cron} basculant les comptes expirés, et endpoints Superadmin \texttt{GET /api/v1/abonnements} et \texttt{POST /api/v1/abonnements/:id/reactiver}.
+    \item \textbf{Tâche 1.4 -- Guard \texttt{SubscriptionActiveGuard} et verrouillage client :} rejet HTTP 403 (\texttt{SUBSCRIPTION\_EXPIRED}) sur les routes protégées et intercepteurs Web/Mobile bloquant l'interface dès expiration.
+    \item \textbf{Tâche 1.5 -- Section Web ABONNEMENT :} page \texttt{SubscriptionsAdminPage.tsx} (\texttt{/admin/abonnements}) avec jauge colorée (vert $> 50\,\%$, orange 20--50\,\%, rouge $< 20\,\%$) et bouton \textit{Activer} réactivant immédiatement pour un mois.
+    \item \textbf{Tâche 1.6 -- Dashboards clients, cartographie PDV et interopérabilité :} page \texttt{DonorMinistryDashboardPage.tsx} (indicateurs agrégés de déploiement et couverture pour Bailleur et Ministère), composant \texttt{PointsDeVenteMap.tsx} (cartographie des revendeurs et stocks pour le Responsable entreprise), et synchronisation bidirectionnelle continue avec Dolibarr API, préparant l'intégration directe des collectes terrain issues de \textbf{PHAOS FIELD}.
+\end{itemize}
+
+% ==========================================
+% PARTIE IV : ÉVALUATION DU PROJET ET PERSPECTIVES
+% ==========================================
+
+\newpage
+
+\section*{IV. ÉVALUATION DU PROJET ET PERSPECTIVES}
+\addcontentsline{toc}{section}{IV. ÉVALUATION DU PROJET ET PERSPECTIVES}
+
+\setcounter{subsection}{0}
+\renewcommand{\thesubsection}{IV.\arabic{subsection}}
+
+% ==========================================
+% IV.1 ÉTUDE DES RISQUES TECHNIQUES, FONCTIONNELS ET ORGANISATIONNELS
+% ==========================================
+
+\subsection{Étude des risques techniques, fonctionnels et organisationnels}
+
+La mise en œuvre du PHAOS TRACE interfacé avec Dolibarr API expose le projet à plusieurs risques techniques, fonctionnels et organisationnels, pour lesquels des mesures préventives et correctives ont été intégrées dès la conception.
+
+\begin{longtable}{|p{0.10\textwidth}|p{0.25\textwidth}|p{0.13\textwidth}|p{0.42\textwidth}|}
+    \hline
+    \textbf{ID} & \textbf{Risque identifié} & \textbf{Impact / Prob.} & \textbf{Mesures de prévention et d'atténuation} \\
+    \hline
+    \endfirsthead
+    \hline
+    \textbf{ID} & \textbf{Risque identifié} & \textbf{Impact / Prob.} & \textbf{Mesures de prévention et d'atténuation} \\
+    \hline
+    \endhead
+    RT-01 & Indisponibilité ou latence de Dolibarr API & Élevé / Moyenne & Timeouts maîtrisés, relances (\textit{retry}) idempotentes, journalisation et maintien local des brouillons dans PHAOS. \\
+    \hline
+    RT-02 & Échec ou imprécision GPS / API QR sur mobile & Moyen / Moyenne & Détection automatique d'absence GPS, blocage des soumissions incomplètes et isolation du service QR. \\
+    \hline
+    RT-03 & Fuite de données ou compromission des accès & Critique / Faible & Hachage \texttt{bcrypt}, jetons \texttt{JWT}, contrôle RBAC strict et affichage unique du mot de passe en modale. \\
+    \hline
+    RT-04 & Dégradation des performances (scan / activation en masse) & Moyen / Moyenne & Indexation des colonnes critiques (\texttt{numero\_serie}, \texttt{code} QR) et traitements par lots contrôlés. \\
+    \hline
+    RT-05 & Mélange des données entre Dolibarr et PHAOS & Élevé / Faible & Séparation stricte : QR codes et preuves terrain exclusivement dans PHAOS ; Tiers et fiches sans QR dans Dolibarr. \\
+    \hline
+    RF-01 & Double comptabilisation ou décrémentation prématurée du stock & Élevé / Moyenne & Mise en \textbf{brouillon} des quantités à déduire jusqu'à vérification et validation du Superadmin. \\
+    \hline
+    RF-02 & Doublons de QR codes ou de numéros de série & Élevé / Moyenne & Génération normée, contrôle automatique et blocage immédiat (\texttt{bloqué}) avec alerte rouge et régénération ciblée. \\
+    \hline
+    RF-03 & Opérations sur produit rebuté/bloqué ou abonnement expiré & Élevé / Moyenne & Verrouillage automatique au Rebut, blocage des flux en anomalie et verrouillage de l'interface client à expiration. \\
+    \hline
+    RF-04 & Erreurs de saisie ou preuves manquantes sur mobile & Moyen / Élevée & Champs obligatoires, capture photo/GPS imposée, listes déroulantes structurées et scoring de risque. \\
+    \hline
+    RF-05 & Perte de lisibilité dans le suivi des garanties et anomalies & Moyen / Moyenne & Calcul automatique du pourcentage restant (1 mois) et historique horodaté lors du traitement (\texttt{réglé}). \\
+    \hline
+    RO-01 & Ambiguïté liée au statut indépendant de l'Agent terrain & Élevé / Moyenne & Gestion dédiée hors Tiers Dolibarr, traçabilité par identifiant agent, GPS, photos et habilitations par canal. \\
+    \hline
+    RO-02 & Goulot d'étranglement d'arbitrage sur le Superadmin & Moyen / Élevée & Alertes priorisées par code couleur (Vert/Orange/Rouge), filtres dédiés et procédures rapides de traitement. \\
+    \hline
+    RO-03 & Résistance au changement des équipes terrain & Moyen / Moyenne & Interfaces mobiles guidées, bouton \textit{Sensibilisation réalisée} et sessions d'accompagnement. \\
+    \hline
+    RO-04 & Décalage entre processus ERP et workflows de traçabilité & Moyen / Faible & Documentation des frontières et alignement des statuts entre Dolibarr et PHAOS TRACE. \\
+    \hline
+    \caption{\textit{Synthèse des risques techniques (RT), fonctionnels (RF) et organisationnels (RO)}}
+\end{longtable}
+
+% ==========================================
+% IV.2 COÛT DE MISE EN ŒUVRE ET ESTIMATION DES RESSOURCES
+% ==========================================
+
+\subsection{Coût de mise en œuvre et estimation des ressources nécessaires}
+
+% À rédiger ultérieurement.
+
+% ==========================================
+% IV.3 LIMITES DE LA SOLUTION RÉALISÉE
+% ==========================================
+
+\subsection{Limites de la solution réalisée}
+
+Bien que la solution couvre l'ensemble du cycle de vie des équipements, certaines limites techniques, fonctionnelles et organisationnelles subsistent dans cette version :
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.35}
+    \begin{tabular}{|p{0.16\textwidth}|p{0.26\textwidth}|p{0.48\textwidth}|}
+        \hline
+        \textbf{Catégorie} & \textbf{Limite constatée} & \textbf{Description et piste d'évolution} \\
+        \hline
+        Technique & Dépendance à la connectivité et aux API externes & L'acquisition GPS, l'API QR et Dolibarr nécessitent une liaison réseau. \textit{Piste :} généraliser la file d'attente \textit{offline-first} et le rejeu automatique. \\
+        \hline
+        Technique & Séparation stricte PHAOS / Dolibarr & Le maintien de deux périmètres impose une coordination rigoureuse des statuts. \textit{Piste :} réconciliation périodique et idempotence renforcée. \\
+        \hline
+        Fonctionnelle & Abonnement et garantie fixés à 1 mois & Paramétrage fixe sur une fenêtre d'un mois. \textit{Piste :} durées configurables par contrat, bailleur ou catégorie produit. \\
+        \hline
+        Fonctionnelle & Arbitrage centralisé sur le Superadmin & Risque d'engorgement si le volume d'anomalies et d'imports augmente fortement. \textit{Piste :} délégation de niveau 1 par zone ou entrepôt. \\
+        \hline
+        Organisationnelle & Suivi des agents terrain indépendants & Habilitations multi-canaux gérées manuellement. \textit{Piste :} tableaux de bord de conformité et complétude par agent. \\
+        \hline
+        SAV / Ergonomie & Listes prédéfinies d'incidents ménagers & Qualification standardisée (\textit{Utilisation} / \textit{Incident}, 1 à 5 étoiles). \textit{Piste :} statistiques agrégées par modèle, lot et zone. \\
+        \hline
+    \end{tabular}
+    \caption{\textit{Synthèse des limites de la solution réalisée et pistes d'évolution}}
+\end{table}
+
+% ==========================================
+% IV.4 PERSPECTIVES D'ÉVOLUTION ET AMÉLIORATIONS ENVISAGEABLES
+% ==========================================
+
+\subsection{Perspectives d'évolution et améliorations envisageables}
+
+Plusieurs axes d'évolution sont envisagés pour renforcer l'automatisation et la valeur analytique de l'écosystème PHAOS TRACE :
+
+\begin{enumerate}
+    \item \textbf{Intégration avec PHAOS FIELD et envoi automatique vers PHAOS TRACE :}
+    \begin{itemize}[label=\textbullet]
+        \item \textit{Synchronisation automatique des collectes terrain :} transmission directe des données saisies sur PHAOS FIELD (ménages, bénéficiaires, suivis, photos, GPS) sans ressaisie manuelle ;
+        \item \textit{File d'attente hors ligne et reprise sur erreur :} suivi d'état (\texttt{en attente}, \texttt{synchronisé}, \texttt{en erreur}) et mécanisme de réessai automatique en zone blanche ;
+        \item \textit{Mapping et validation à la réception :} contrats d'échange (webhooks/endpoints) avec contrôle de schéma, dédoublonnage et journalisation.
+    \end{itemize}
+    \item \textbf{Supervision, alertes et tableaux de bord temps réel :} ajout d'indicateurs avancés (taux d'écoulement par lot/modèle, alertes de seuil de stock bas, détection d'anomalies de conformité).
+    \item \textbf{Sécurité et gestion fine des rôles (RBAC) :} renforcement du contrôle d'accès par profil (auditeur, gestionnaire de zone) et traçabilité étendue des actions sensibles.
+    \item \textbf{Optimisation de l'expérience terrain et de la performance :} amélioration de la lecture QR en conditions difficiles (éclairage, codes abîmés), optimisation de la pagination sur gros volumes et exports automatisés PDF/Excel pour les audits.
+\end{enumerate}
+
+\newpage

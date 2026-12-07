@@ -1,0 +1,35 @@
+Recapitulatif des 7 fichiers HTML générés :
+01_referencement_import.html — Référencement, Import & Attribution QR Codes
+
+02_moteur_controle_ctrl.html — Moteur de Contrôle CTRL & Traitement des Anomalies
+
+03_reception_transfert_stock.html — Réception & Transferts de Stock
+
+04_commande_expedition_livraison.html — Commandes Directes, Expéditions & Livraisons
+
+05_enregistrement_validation_vente.html — Enregistrement & Validation des Ventes (Vente directe, Vente à revendeur, Vente à crédit)
+
+06_enregistrement_validation_distribution.html — Enregistrement & Validation des Distributions (Distribution subventionnée, Distribution gratuite)
+
+07_garantie_sav_retour.html — Garantie, SAV & Retours / Remboursements
+
+Points clés intégrés dans la séparation :
+Fichier 05 - Vente :
+
+Canaux : Vente directe, Vente à revendeur, Vente à crédit.
+
+Changements de statuts QR : Vendu, Chez Revendeur / Vendu à tiers, Vendu / Client Final, En service (Sous crédit).
+
+Statuts transactions & garanties : Démarrage de la Garantie, Enregistrée / À recouvrir, Génération de l'échéancier.
+
+Preuves exigées : Photo produit + reçu/facture + GPS, Contrat de crédit signé + Photos + GPS.
+
+Fichier 06 - Distribution :
+
+Canaux : Distribution subventionnée (Projets/Programmes), Distribution gratuite (Social/ONG).
+
+Changements de statuts QR : Distribué Gratuitement, Non-vente, Sortie enregistrée en Non-vente.
+
+Statuts transactions & accompagnements : Enregistrée / À recouvrir (si part payée par ménage), En service (Sous crédit).
+
+Preuves exigées : Décharge / Signature + Fiche bénéficiaire + Photos + Contrat + GPS.

@@ -1,0 +1,51 @@
+sequenceDiagram
+    autonumber
+    actor AgentTerrain as Agent Terrain / Commercial
+    actor Superviseur as Analyste Superviseur
+    participant AppMobileWeb as Application Mobile / Plateforme Web
+    participant MoteurCTRL as Moteur de Contrôle CTRL
+    participant BaseDeDonnees as Base de Données
+
+    AgentTerrain ->> AppMobileWeb: scanneQRCode(id_qr) & saisitDonnees(photos, GPS, infos_client)
+    activate AppMobileWeb
+
+    AppMobileWeb ->> MoteurCTRL: soumettreTransaction(id_qr, type_mouvement, localisation_gps, preuves)
+    activate MoteurCTRL
+
+    MoteurCTRL ->> BaseDeDonnees: requeteVerification(id_qr, statut_stock, abonnement_actif)
+    activate BaseDeDonnees
+    BaseDeDonnees -->> MoteurCTRL: donneesRetournees(QR_Actif, Stock_Disponible)
+    deactivate BaseDeDonnees
+
+    MoteurCTRL -> MoteurCTRL: calculerScoreDeRisque()
+    Note right of MoteurCTRL: Intégrité, doublons, cohérence des dates
+
+    Note over MoteurCTRL: Décision du Moteur CTRL
+    alt Contrôle Conforme / Risque Faible
+        MoteurCTRL ->> BaseDeDonnees: mettreAJourStock(Stock = Stock_Initial - 1)
+        activate BaseDeDonnees
+        MoteurCTRL ->> BaseDeDonnees: activerGarantie Et ChangerStatutQR(Statut : Vendu / En service)
+        create participant FicheGarantie as FicheGarantie
+        BaseDeDonnees ->> FicheGarantie: creerFicheGarantie(id_qr)
+        BaseDeDonnees -->> MoteurCTRL: confirmationEnregistrement()
+        deactivate BaseDeDonnees
+        MoteurCTRL -->> AppMobileWeb: validationNotification("Transaction Validée - Garantie Active")
+    else Contrôle Non Conforme / Risque Élevé / Écart Stock
+        MoteurCTRL ->> BaseDeDonnees: bloquerTransaction(Statut : Ajustement/Correction)
+        activate BaseDeDonnees
+        deactivate BaseDeDonnees
+        MoteurCTRL -->> Superviseur: alerteAnomalie(id_transaction, motif_blocage)
+        alt Option A : Validation manuelle
+            Superviseur ->> MoteurCTRL: forcerValidation(nouvelles_preuves)
+            MoteurCTRL ->> BaseDeDonnees: mettreAJourBDD(id_transaction, statut_valide)
+            activate BaseDeDonnees
+            BaseDeDonnees -->> MoteurCTRL: confirmationEnregistrement()
+            deactivate BaseDeDonnees
+        else Option B : Rejet définitif
+            Superviseur ->> MoteurCTRL: confirmerRejet()
+            MoteurCTRL -->> AppMobileWeb: notificationRejet("Transaction Rejetée")
+        end
+    end
+
+    deactivate MoteurCTRL
+    deactivate AppMobileWeb

@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Commandes Directes, Expéditions & Livraisons</title><style>body{margin:0;padding:16px;background:#fff;color:#17202a;font-family:"Segoe UI",Arial,sans-serif}h1{font-size:20px;margin:0 0 8px}.lg{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;margin-bottom:12px}.lg span{padding:3px 8px;border:1px solid #2c3e50;border-radius:4px}.w{overflow-x:auto}</style></head><body><h1>Commandes Directes, Expéditions & Livraisons</h1><div class="lg"><span style="background:#2ecc71;color:#17202a">Début</span><span style="background:#ec7063;color:#17202a">Fin</span><span style="background:#fff;color:#17202a">Processus</span><span style="background:#fff;color:#17202a">Décision CTRL</span><span style="background:#fef9e7;color:#17202a">Données</span><span style="background:#f0b27a;color:#17202a">Preuves terrain</span><span style="background:#ebf5fb;color:#17202a">Statut</span><span style="background:#cb4335;color:#fff">Alerte / Blocage</span><span style="background:#f5cba7;color:#17202a">Base de données</span></div><div class="w"><pre class="mermaid">
+flowchart TD
+subgraph C["Commercial"]
+A(["Début Commande Directe"]):::s
+B["Importe ou saisit le bon de commande direct"]:::p
+D[/"Saisie : id_commande, id_client, nom, contact, email, adresse de livraison, Incoterms, articles, quantité, numéro de lot, montant total, taxes TVA, total TTC, frais annexes"/]:::d
+LV["Transport et livraison au client final : scan à l'arrivée"]:::p
+LP[/"Preuves : signature du BL + photos + GPS"/]:::o
+end
+subgraph S["Système PHAOS / Moteur CTRL"]
+E{"CTRL : Stock physique disponible ?"}:::x
+X["Commande bloquée ou en attente d'approvisionnement"]:::a
+X1[/"Statut Commande : En attente / Bloquée"/]:::t
+V["Validation de la commande"]:::p
+V1[/"Statut Commande : Commandée&lt;br/&gt;Statut QR : Commandé"/]:::t
+RS["Réservation du stock pour la commande"]:::p
+RS1[/"Statut QR : Réservé&lt;br/&gt;État Produit : Réservé (stock réservé, non disponible)"/]:::t
+G{"CTRL : Validation départ OK ?"}:::x
+J["Mise à jour"]:::p
+J1[/"Statut Commande : Expédiée&lt;br/&gt;Statut Expédition : Débutée / En transit&lt;br/&gt;Statut QR : En expédition / En transit&lt;br/&gt;État Produit : En transit indisponible&lt;br/&gt;Statut Garantie : Non activée (stock/transit)"/]:::t
+Q{"CTRL : Validation livraison OK ?"}:::x
+AJ["Ajustement / Correction sans modifier le stock : nouveau passage CTRL + validation humaine"]:::a
+U["Décrémentation définitive du stock"]:::p
+U1[/"Statut Commande : Livrée&lt;br/&gt;Statut Expédition : Terminée&lt;br/&gt;Statut QR : Livré / Client final&lt;br/&gt;Statut Garantie : Active (réception effective, preuve de livraison)&lt;br/&gt;État Produit : Sous-garantie"/]:::t
+DB[("Stock mis à jour")]:::b
+end
+subgraph R["Responsable production / stock"]
+H["Prépare l'expédition : bon de livraison, feuille d'expédition"]:::p
+H1[/"Statut Expédition : Non débutée"/]:::t
+I["Scan des unités à l'expédition"]:::p
+IP[/"Preuves : photos + GPS"/]:::o
+end
+Z(["Fin Commande, Expédition et Livraison"]):::f
+A--&gt;B--&gt;D--&gt;E
+E--&gt;|"NON"|X--&gt;X1--&gt;Z
+E--&gt;|"OUI"|V--&gt;V1--&gt;RS--&gt;RS1--&gt;H--&gt;H1--&gt;I--&gt;IP--&gt;G
+G--&gt;|"NON"|AJ
+G--&gt;|"OUI"|J--&gt;J1--&gt;LV--&gt;LP--&gt;Q
+Q--&gt;|"NON"|AJ
+AJ--&gt;Z
+Q--&gt;|"OUI"|U--&gt;U1--&gt;DB--&gt;Z
+classDef s fill:#2ecc71,stroke:#1e8449,color:#17202a
+classDef f fill:#ec7063,stroke:#922b21,color:#17202a
+classDef p fill:#ffffff,stroke:#2c3e50,color:#17202a
+classDef x fill:#ffffff,stroke:#2980b9,stroke-width:3px,color:#17202a
+classDef d fill:#fef9e7,stroke:#b7950b,color:#17202a
+classDef o fill:#f0b27a,stroke:#af601a,color:#17202a
+classDef t fill:#ebf5fb,stroke:#2980b9,color:#17202a
+classDef a fill:#cb4335,stroke:#7b241c,color:#ffffff
+classDef b fill:#f5cba7,stroke:#af601a,color:#17202a
+style C fill:#fcf0f8,stroke:#d8b4e2,color:#17202a
+style S fill:#edf9f7,stroke:#a3e4d7,color:#17202a
+style R fill:#fff5eb,stroke:#f8c471,color:#17202a
+</pre></div><script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script><script>mermaid.initialize({startOnLoad:true,securityLevel:"loose",theme:"base",themeVariables:{fontSize:"14px",lineColor:"#2c3e50",edgeLabelBackground:"#ffffff"},flowchart:{htmlLabels:true,useMaxWidth:false,curve:"basis"}});</script></body></html>

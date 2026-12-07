@@ -1,0 +1,49 @@
+---
+title: "Workflow 3 - Prise de Commande, Réservation & Vente/Distribution Terrain (PHAOS TRACE)"
+---
+sequenceDiagram
+    autonumber
+    actor Commercial as Commercial<br/>/ Agent Terrain
+    participant AppMobileWeb as App Mobile<br/>/ Plateforme Web
+    participant MoteurCTRL as Moteur de Contrôle CTRL
+    participant BDD as Base de Données
+
+    Commercial->>AppMobileWeb: 1. saisirCommande(canal, client, articles, infos_credit)
+    activate AppMobileWeb
+    AppMobileWeb->>MoteurCTRL: 2. verifierStockEtReserver(id_produit)
+    activate MoteurCTRL
+    MoteurCTRL->>BDD: 3. requeteDisponibilite()
+    activate BDD
+    BDD-->>MoteurCTRL: 4. resultatStock()
+    deactivate BDD
+
+    alt Réservation Amont : Stock Disponible
+        MoteurCTRL->>BDD: 5. statutQR = Réservé / Commandé
+        activate BDD
+        deactivate BDD
+    else Rupture
+        MoteurCTRL-->>AppMobileWeb: 5b. statut = En attente d'approvisionnement
+    end
+    deactivate MoteurCTRL
+    deactivate AppMobileWeb
+
+    Commercial->>AppMobileWeb: 6. scannerQR_Terrain & uploaderPreuves(photos, GPS, contrat)
+    activate AppMobileWeb
+    AppMobileWeb->>MoteurCTRL: 7. validerVenteTerrain(id_qr, canal_vente)
+    activate MoteurCTRL
+    MoteurCTRL->MoteurCTRL: 8. calculerScoreDeRisque()
+    activate BDD
+
+    alt Canal de Vente / Distribution : Voie A - Vente Directe / Comptant
+        MoteurCTRL->>BDD: 9a. deduireStock(-1) & statutQR = Vendu & Garantie = Active
+    else Voie C : Vente à Crédit / Pay-As-You-Go
+        MoteurCTRL->>BDD: 9b. genererEcheancier & statutQR = En service (sous crédit)
+    else Voie Subventionnée / Gratuite
+        MoteurCTRL->>BDD: 9c. enregistrerSortieNonVente & statutQR = Distribué
+    end
+
+    BDD-->>MoteurCTRL: 10. confirmationTransaction()
+    deactivate BDD
+    MoteurCTRL-->>AppMobileWeb: 11. notificationSuccesVente()
+    deactivate MoteurCTRL
+    deactivate AppMobileWeb

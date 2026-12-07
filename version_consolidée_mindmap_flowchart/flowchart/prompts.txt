@@ -1,0 +1,137 @@
+1. Cycle de Vie des Identifiants & Évolution des Statuts QR Codes
+Pour assurer une traçabilité univoque sans ambiguïté ni duplication, le système distingue nettement 4 niveaux :   
+JPG
+
+Référence produit : Modèle type ou gamme (ex. foyers améliorés ADES).   
+JPG
+
+Numéro de lot : Regroupement de fabrication ou d'importation.   
+JPG
+
+Identifiant individuel : Numéro de série unique / identifiant interne unitaire.   
+JPG
+
+QR Code : Empreinte numérique sécurisée et signée liée à l'équipement.   
+JPG
+
+Matrice de transition des Statuts QR :
+
+Créé : Généré par le système lors de l'import validé des données de fabrication (via fichier modèle standard, vérification des champs obligatoires, formats et absence de doublons).   
+JPG
+
+Attribué : Assigné à l'unité physique spécifique (référence, lot, numéro de série).   
+JPG
+
+Actif : Activé lors de l'impression, de la pose de l'étiquette et de la sortie de ligne / enregistrement initial.   
+JPG
+
+Commandé : Attribué dès la validation d'une commande ferme (pas de réservation, vérification immédiate du stock disponible).   
+JPG
+
+En transit : Appliqué lors des transferts inter-entrepôts ou des expéditions.   
+JPG
++ 1
+
+Vendu / Vendu au client final : Déclenché lors d'une vente directe ou finale ; la garantie démarre et le stock est décrémenté d'une unité.   
+JPG
+
+Chez revendeur : Statut intermédiaire lors d'une vente en gros à un tiers ; le stock principal diminue et la garantie est en attente de confirmation finale.   
+JPG
+
+Distribué Gratuitement / Non-vente : Pour les programmes sociaux ou subventionnés (avec fiches bénéficiaires, décharges et preuves GPS).   
+JPG
+
+Bloqué / En attente de correction / Rejeté : États générés par le moteur de contrôle en cas d'anomalie, fraude, double scan ou erreur de données.   
+JPG
++ 4
+
+Indisponible / Rebut / Casse : États appliqués lors des retours SAV, pannes irréparables ou mises au rebut.   
+JPG
++ 1
+
+2. Le Moteur de Contrôle (CTRL) et Traitement des Erreurs
+Toute action terrain ou bureau passe par le Moteur de Contrôle (CTRL) selon le cycle suivant :
+
+Saisie initiale : L'utilisateur saisit ou importe les données + preuves (photos, GPS, fiches, bons) 
+→ Statut initial : Brouillon puis Soumis.   
+JPG
++ 4
+
+Vérifications automatiques : Le système contrôle les doublons, les dates, le risque de stock négatif, les pièces justificatives, la cohérence des références, les coordonnées GPS et la validité du QR code (s'il est actif, non déjà utilisé, etc.).   
+JPG
++ 4
+
+Résultats du contrôle :
+
+Conforme (Validé) : Applique l'effet sur le stock, met à jour le statut du QR code et valide la transaction.   
+JPG
++ 4
+
+Anomalie Mineure / Majeure (Bloqué / En attente de correction) : L'enregistrement est suspendu. L'utilisateur doit corriger et renvoyer le dossier avec de nouvelles preuves 
+→ Statut : Corrigé.   
+JPG
++ 4
+
+Rejet (Rejeté + motif) : Analyse par le superviseur pour décision ou demande de correction.   
+JPG
++ 4
+
+Règle absolue sur les stocks :
+Une correction ou une opération rejetée ne doit jamais modifier automatiquement les stocks. Tout ajustement quantitatif nécessite impérativement un nouveau contrôle validé et une confirmation humaine (superviseur). Le calcul formel du stock obéit strictement à la formule :
+   
+JPG
++ 4
+
+Stock final=Stock initial+Entr 
+e
+ˊ
+ es valid 
+e
+ˊ
+ es−Sorties valid 
+e
+ˊ
+ es
+   
+JPG
++ 2
+
+3. Commandes (Sans Réservation) & Logistique
+Commandes directes : Il n'y a aucune réservation de stock. Le processus analyse directement si le stock est disponible (Stock disponible ? OUI / NON). Si le stock est insuffisant, la commande est immédiatement bloquée ou mise en attente.   
+JPG
++ 1
+
+Données de commande et d'expédition : Saisie complète (numéro de bon de commande, ID client, coordonnées, adresses de livraison, codes postaux, Incoterms, quantités, lots, montants TTC, taxes, frais annexes et modes de paiement).   
+JPG
+
+Expédition et Livraison : Édition du bon de livraison et de la feuille d'expédition, scan des unités, ajout de preuves (photos, GPS, signature), passage du statut de la commande à Expédiée puis Livrée et mise à jour définitive du stock.   
+JPG
+
+4. Ventes et Distributions (Détails et Canaux)
+Canaux de Vente :
+
+Vente Directe (Agent commercial) : QR code passe à Vendu, stock principal -1, démarrage immédiat de la garantie.   
+JPG
+
+Vente à Revendeur (Responsable commercial) : QR code passe à Chez revendeur, stock principal décrémenté, garantie en attente de confirmation finale.   
+JPG
+
+Vente à Crédit : Génération d'un échéancier de recouvrement et d'un plan de paiement associé à l'organisme financeur.   
+JPG
+
+Canaux de Distribution :
+
+Distribution Subventionnée / Gratuite (ONG, projets sociaux) : Saisie des critères d'éligibilité, part payée par le ménage, enregistrement de la fiche bénéficiaire, décharge signée, photos et géolocalisation GPS. Le QR code passe au statut Distribué Gratuitement / Non-vente et la sortie de stock est comptabilisée hors circuit commercial.   
+JPG
++ 1
+
+5. Garantie, SAV et Retours
+Déclencheurs : Écarts d'expédition, suivi d'usage ou signalement direct du bénéficiaire.   
+JPG
+
+Vérification : Scan du QR code, vérification de l'éligibilité de la garantie (sous garantie vs expirée).   
+JPG
+
+Décisions et Flux : Orientation vers le Rebut (QR code indisponible), le Retour en stock (en stock après contrôle de conformité) ou la Casse, avec traçabilité intégrale de l'intervention technique et des preuves associées (photos, GPS, fiches de réclamation).   
+JPG
++ 1

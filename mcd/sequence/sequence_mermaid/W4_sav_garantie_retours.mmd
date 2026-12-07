@@ -1,0 +1,59 @@
+---
+title: "Workflow 4 - Service Après-Vente (SAV), Garantie & Retours (PHAOS TRACE)"
+---
+sequenceDiagram
+    autonumber
+    actor AgentTerrain as Agent Terrain<br/>/ Bénéficiaire
+    participant AppMobile as Application Mobile
+    participant MoteurCTRL as Moteur de Contrôle
+    actor RespSAV as Responsable SAV<br/>/ Entreprise
+    participant BDD as Base de Données
+
+    AgentTerrain->>AppMobile: 1. declarerPanne & scannerQR & uploaderPreuves(photos_defaut, GPS)
+    activate AppMobile
+    AppMobile->>MoteurCTRL: 2. soumettreReclamationSAV(id_qr, description)
+    activate MoteurCTRL
+    MoteurCTRL->>BDD: 3. verifierValiditeGarantie(id_qr)
+    activate BDD
+    BDD-->>MoteurCTRL: 4. retournerEtatGarantie()
+    deactivate BDD
+
+    alt Statut de la Garantie : Garantie Expirée
+        MoteurCTRL->>BDD: 5a. statutGarantie = Expirée & StatutSAV = Rejeté
+        activate BDD
+        deactivate BDD
+        MoteurCTRL-->>AppMobile: 6a. notifierDevisPayantHorsGarantie()
+    else Sous Garantie
+        MoteurCTRL->>BDD: 5b. statutSAV = En attente de confirmation
+        activate BDD
+        deactivate BDD
+        MoteurCTRL-->>RespSAV: 6b. assignerDossierSAV()
+        activate RespSAV
+        RespSAV->>AppMobile: 7. soumettreDecisionSAV(option : Reparation / Rebut / Echange)
+
+        alt Options SAV : Option Réparation
+            RespSAV->>BDD: 8a. enregistrerIntervention & statutQR = Actif / Remis en service
+            activate BDD
+            deactivate BDD
+        else Option Rebut / Casse
+            RespSAV->>BDD: 8b. statutQR = Rebut & sortieDefinitiveStock()
+            activate BDD
+            deactivate BDD
+        else Option Échange / Retour Entrepôt
+            RespSAV->>BDD: 8c. verifierReconditionnabilité()
+            activate BDD
+            deactivate BDD
+            alt Produit reconditionnable
+                RespSAV->>BDD: 8c. incrementerStock
+                activate BDD
+                deactivate BDD
+            else Produit non reconditionnable
+                RespSAV->>BDD: 8c. mettreAuRebut
+                activate BDD
+                deactivate BDD
+            end
+        end
+        deactivate RespSAV
+    end
+    deactivate MoteurCTRL
+    deactivate AppMobile

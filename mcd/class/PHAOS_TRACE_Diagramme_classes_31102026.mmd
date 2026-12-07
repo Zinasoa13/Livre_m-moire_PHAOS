@@ -1,0 +1,271 @@
+---
+title: PHAOS TRACE - Diagramme de classes UML (version 2)
+config:
+  layout: elk
+  elk:
+    mergeEdges: false
+    nodePlacementStrategy: BRANDES_KOEPF
+---
+classDiagram
+direction TB
+
+class Organisation {
+  - idOrganisation : String
+  - nomOrganisation : String
+  - typeOrganisation : TypeOrganisation
+  - statutOrganisation : StatutOrganisation
+}
+
+class Utilisateur {
+  - idUtilisateur : String
+  - nom : String
+  - email : String
+  - role : RoleUtilisateur
+  - statutCompte : StatutCompte
+  + verifierDroitsAcces(action : String) Boolean
+  + modifierProfil(nom : String) void
+  + changerEmail(nouvelEmail : String) void
+}
+
+class Abonnement {
+  - idAbonnement : String
+  - typeAcces : TypeAcces
+  - dateDebut : Date
+  - dateFin : Date
+  - estActif : Boolean
+  + verifierAbonnement() Boolean
+}
+
+class Produit {
+  - idProduit : String
+  - modele : String
+  - dimensions : String
+  - poids : Decimal
+  - variante : String
+  + creerFiche() void
+}
+
+class Equipement {
+  - idEquipement : String
+  - numeroSerie : String
+  - numeroLot : String [0..1]
+  - statutEquipement : StatutEquipement
+  - dateReferencement : DateTime
+}
+
+class QRCode {
+  - idQR : String
+  - statut : StatutQR
+  - dateEtiquetage : Date
+  + activer() void
+  + changerStatut(nouveauStatut : StatutQR) void
+  + verifierValidite() Boolean
+}
+
+class Commande {
+  - idCommande : String
+  - referenceExterne : String
+  - dateCommande : Date
+  - statutImport : StatutImport
+  - dateImport : DateTime
+  - montantTotal : Decimal
+  + controlerImport() ResultatControle
+  + validerImport() void
+  + rejeterImport() void
+}
+
+class LigneCommande {
+  - idLigneCommande : String
+  - referenceProduitExterne : String
+  - quantiteCommandee : Integer
+  - prixUnitaire : Decimal
+  - numeroLot : String [0..1]
+  - quantiteAffectee : Integer
+  - statutAffectation : StatutAffectation
+  + reserverEquipements() void
+}
+
+class DocumentJustificatif {
+  - idDocument : String
+  - typeDocument : TypeDocument
+  - nomFichier : String
+  - urlFichier : String
+  - dateImport : DateTime
+}
+
+class Depot {
+  - idDepot : String
+  - nomDepot : String
+  - localisation : String
+  + consulterStock() List~Equipement~
+}
+
+class MouvementStock {
+  - idMouvement : String
+  - typeMouvement : TypeMouvement
+  - quantiteEnvoyee : Integer
+  - quantiteRecue : Integer
+  - dateMouvement : DateTime
+  - statutMouvement : StatutMouvement
+  + initialiserTransfert() void
+  + detecterEcart() Boolean
+  + validerParSuperviseur() void
+}
+
+class LigneMouvementStock {
+  - idLigneMouvement : String
+  - numeroLot : String [0..1]
+  - controleReception : ResultatReception
+}
+
+class PreuveTerrain {
+  - idPreuve : String
+  - typePreuve : TypePreuve
+  - urlFichier : String
+  - coordonneesGPS : Coordonnees
+  - dateCapture : DateTime
+  + uploaderPreuve() void
+}
+
+class VenteDistribution {
+  - idVente : String
+  - canalVente : CanalVente
+  - dateVente : Date
+  - montantPaye : Decimal
+  + enregistrerVente() void
+  + genererEcheancier() void
+}
+
+class EcheancePaiement {
+  - idEcheance : String
+  - datePrevue : Date
+  - montant : Decimal
+  - statutEcheance : StatutEcheance
+}
+
+class Garantie {
+  - idGarantie : String
+  - dateDebut : Date
+  - dateFin : Date
+  - statutGarantie : StatutGarantie
+  + activerGarantie() void
+  + verifierExpiration() Boolean
+}
+
+class ReclamationSAV {
+  - idSAV : String
+  - typeProbleme : TypeProbleme
+  - description : String
+  - statutSAV : StatutSAV
+  + soumettreReclamation() void
+  + traiterSAV() void
+}
+
+class InterventionSAV {
+  - idIntervention : String
+  - typeIntervention : TypeIntervention
+  - dateIntervention : DateTime
+  - resultat : String
+}
+
+class Coordonnees {
+  <<dataType>>
+  - latitude : Decimal
+  - longitude : Decimal
+  - precision : Decimal
+}
+
+note for Equipement "numeroSerie : identifie UN équipement (unique).<br/>numeroLot : regroupe plusieurs unités d'un même lot,<br/>{optionnel selon le contexte} : requis surtout pour les grandes<br/>quantités (commandes, transferts, distributions)."
+note for LigneMouvementStock "numeroLot : {optionnel selon le contexte}<br/>(transferts en grande quantité)"
+note for LigneCommande "numeroLot : {optionnel selon le contexte}<br/>(si présent dans l'import)"
+
+%% Groupe utilisateurs et organisations
+Organisation "1" -- "0..*" Utilisateur : emploie
+Organisation "1" -- "0..*" Abonnement : souscrit
+
+%% Catalogue et identification
+Organisation "0..1" -- "0..*" Produit : fournit
+Produit "1" -- "0..*" Equipement : modèle de
+Equipement "1" -- "1" QRCode : identifié par
+
+%% Commandes importées et réservation
+Organisation "1" -- "0..*" Commande : émet
+Utilisateur "1" -- "0..*" Commande : importe
+Commande "1" -- "1..*" LigneCommande : contient
+Commande "1" -- "0..*" DocumentJustificatif : justifiée par
+LigneCommande "0..*" -- "0..1" Produit : correspond à
+LigneCommande "0..1" -- "0..*" Equipement : réserve
+
+%% Stocks et mouvements
+Depot "0..1" -- "0..*" Equipement : stocke
+MouvementStock "1" -- "1..*" LigneMouvementStock : détaille
+LigneMouvementStock "0..*" -- "1" Equipement : concerne
+MouvementStock "0..*" -- "1" Depot : origine
+MouvementStock "0..*" -- "1" Depot : destination
+Utilisateur "0..1" -- "0..*" MouvementStock : responsable de
+PreuveTerrain "0..*" -- "0..1" MouvementStock : justifie
+
+%% Vente et distribution
+VenteDistribution "0..1" -- "1..*" Equipement : distribue
+VenteDistribution "1" -- "0..*" EcheancePaiement : planifie
+Organisation "0..1" -- "0..*" VenteDistribution : destinataire de
+PreuveTerrain "0..*" -- "0..1" VenteDistribution : prouve la livraison de
+Utilisateur "0..1" -- "0..*" PreuveTerrain : capture
+
+%% Garanties et SAV
+Equipement "1" -- "0..1" Garantie : couvert par
+Equipement "1" -- "0..*" ReclamationSAV : fait l'objet de
+Garantie "0..1" -- "0..*" ReclamationSAV : invoquée dans
+ReclamationSAV "1" -- "0..*" InterventionSAV : donne lieu à
+PreuveTerrain "0..*" -- "0..1" InterventionSAV : documente
+
+class StatutImport { <<enumeration>>
+  EN_ATTENTE
+  EN_CONTROLE
+  REJETE
+  VALIDE
+}
+class StatutEquipement { <<enumeration>>
+  DISPONIBLE
+  RESERVE
+  EN_TRANSIT
+  DISTRIBUE
+  EN_SAV
+  REBUTE
+}
+class StatutMouvement { <<enumeration>>
+  PREPARE
+  EN_TRANSIT
+  RECU
+  EN_ANOMALIE
+  VALIDE
+}
+class StatutQR { <<enumeration>>
+  GENERE
+  ACTIF
+  SUSPENDU
+  REMPLACE
+  ANNULE
+}
+class StatutGarantie { <<enumeration>>
+  ACTIVE
+  EXPIREE
+  SUSPENDUE
+}
+class StatutSAV { <<enumeration>>
+  OUVERT
+  EN_TRAITEMENT
+  RESOLU
+  FERME
+}
+class StatutAffectation { <<enumeration>>
+  EN_ATTENTE_RAPPROCHEMENT
+  PARTIELLE
+  COMPLETE
+}
+class TypePreuve { <<enumeration>>
+  PHOTO
+  SIGNATURE
+  BON_LIVRAISON
+  PV_RECEPTION
+}

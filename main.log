@@ -1,0 +1,2663 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.4)  7 DEC 2026 12:14
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**e:/PHAOS/SOUTENANCE/developpement_phaos_trace/boky/main.tex
+(e:/PHAOS/SOUTENANCE/developpement_phaos_trace/boky/main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(E:\installs\miktex\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(E:\installs\miktex\tex/latex/base\size12.clo
+File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+)
+(E:\installs\miktex\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+)
+(E:\installs\miktex\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+)
+(E:\installs\miktex\tex/generic/babel\babel.sty
+Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
+\babel@savecnt=\count283
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2068.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2070.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2072.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2073.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2074.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2076.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2101.
+\U@D=\dimen149
+\l@unhyphenated=\language79
+
+(E:\installs\miktex\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count284
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4196.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(E:\installs\miktex\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(E:\installs\miktex\tex/generic/babel/locale/fr\babel-french.tex)
+Package babel Info: Importing font and identification data for french
+(babel)             from babel-fr.ini. Reported on input line 4320.
+
+(E:\installs\miktex\tex/generic/babel-french\french.ldf
+Language: french 2026-06-06 v4.1a French support from the babel system
+
+(E:\installs\miktex\tex/generic/babel-french\french3.ldf
+Language: french 2026-06-06 v3.7f French support from the babel system
+\FB@stdchar=\count285
+Package babel Info: Making : an active character on input line 266.
+Package babel Info: Making ; an active character on input line 267.
+Package babel Info: Making ! an active character on input line 268.
+Package babel Info: Making ? an active character on input line 269.
+\FBguill@level=\count286
+\FBold@everypar=\toks19
+\FB@Mht=\dimen150
+\mc@charclass=\count287
+\mc@charfam=\count288
+\mc@charslot=\count289
+\std@mcc=\count290
+\dec@mcc=\count291
+\listindentFB=\dimen151
+\descindentFB=\dimen152
+\labelwidthFB=\dimen153
+\labelfullwidthFB=\dimen154
+\FB@pardim=\dimen155
+\parindentFFN=\dimen156
+\FBfnindent=\dimen157
+)))
+(E:\installs\miktex\tex/latex/carlisle\scalefnt.sty)
+(E:\installs\miktex\tex/latex/geometry\geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+
+(E:\installs\miktex\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks20
+)
+(E:\installs\miktex\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(E:\installs\miktex\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count292
+\Gm@cntv=\count293
+\c@Gm@tempcnt=\count294
+\Gm@bindingoffset=\dimen158
+\Gm@wd@mp=\dimen159
+\Gm@odd@mp=\dimen160
+\Gm@even@mp=\dimen161
+\Gm@layoutwidth=\dimen162
+\Gm@layoutheight=\dimen163
+\Gm@layouthoffset=\dimen164
+\Gm@layoutvoffset=\dimen165
+\Gm@dimlist=\toks21
+
+(E:\installs\miktex\tex/latex/geometry\geometry.cfg))
+(E:\installs\miktex\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(E:\installs\miktex\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(E:\installs\miktex\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(E:\installs\miktex\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(E:\installs\miktex\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen166
+\Gin@req@width=\dimen167
+)
+(E:\installs\miktex\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(E:\installs\miktex\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(E:\installs\miktex\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(E:\installs\miktex\tex/latex/pgf/frontendlayer\tikz.sty
+(E:\installs\miktex\tex/latex/pgf/basiclayer\pgf.sty
+(E:\installs\miktex\tex/latex/pgf/utilities\pgfrcs.sty
+(E:\installs\miktex\tex/generic/pgf/utilities\pgfutil-common.tex
+\pgfutil@everybye=\toks22
+\pgfutil@tempdima=\dimen168
+\pgfutil@tempdimb=\dimen169
+)
+(E:\installs\miktex\tex/generic/pgf/utilities\pgfutil-latex.def
+\pgfutil@abb=\box53
+)
+(E:\installs\miktex\tex/generic/pgf/utilities\pgfrcs.code.tex
+(E:\installs\miktex\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+
+(E:\installs\miktex\tex/latex/pgf/basiclayer\pgfcore.sty
+(E:\installs\miktex\tex/latex/pgf/systemlayer\pgfsys.sty
+(E:\installs\miktex\tex/generic/pgf/systemlayer\pgfsys.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+
+(E:\installs\miktex\tex/generic/pgf/utilities\pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks23
+\pgfkeys@temptoks=\toks24
+
+(E:\installs\miktex\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks25
+))
+\pgf@x=\dimen170
+\pgf@y=\dimen171
+\pgf@xa=\dimen172
+\pgf@ya=\dimen173
+\pgf@xb=\dimen174
+\pgf@yb=\dimen175
+\pgf@xc=\dimen176
+\pgf@yc=\dimen177
+\pgf@xd=\dimen178
+\pgf@yd=\dimen179
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count295
+\c@pgf@countb=\count296
+\c@pgf@countc=\count297
+\c@pgf@countd=\count298
+\t@pgf@toka=\toks26
+\t@pgf@tokb=\toks27
+\t@pgf@tokc=\toks28
+\pgf@sys@id@count=\count299
+(E:\installs\miktex\tex/generic/pgf/systemlayer\pgf.cfg
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(E:\installs\miktex\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(E:\installs\miktex\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(E:\installs\miktex\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count300
+\pgfsyssoftpath@bigbuffer@items=\count301
+)
+(E:\installs\miktex\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcore.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+
+(E:\installs\miktex\tex/generic/pgf/math\pgfmath.code.tex
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathutil.code.tex)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathparser.code.tex
+\pgfmath@dimen=\dimen180
+\pgfmath@count=\count302
+\pgfmath@box=\box54
+\pgfmath@toks=\toks29
+\pgfmath@stack@operand=\toks30
+\pgfmath@stack@operation=\toks31
+)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathfunctions.code.tex)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.te
+x) (E:\installs\miktex\tex/generic/pgf/math\pgfmathfunctions.random.code.tex)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathfunctions.base.code.tex)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathfunctions.round.code.tex)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.co
+de.tex) (E:\installs\miktex\tex/generic/pgf/math\pgfmathcalc.code.tex)
+(E:\installs\miktex\tex/generic/pgf/math\pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count303
+))
+(E:\installs\miktex\tex/generic/pgf/math\pgfint.code.tex)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen181
+\pgf@picmaxx=\dimen182
+\pgf@picminy=\dimen183
+\pgf@picmaxy=\dimen184
+\pgf@pathminx=\dimen185
+\pgf@pathmaxx=\dimen186
+\pgf@pathminy=\dimen187
+\pgf@pathmaxy=\dimen188
+\pgf@xx=\dimen189
+\pgf@xy=\dimen190
+\pgf@yx=\dimen191
+\pgf@yy=\dimen192
+\pgf@zx=\dimen193
+\pgf@zy=\dimen194
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen195
+\pgf@path@lasty=\dimen196
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen197
+\pgf@shorten@start@additional=\dimen198
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box55
+\pgf@hbox=\box56
+\pgf@layerbox@main=\box57
+\pgf@picture@serial@count=\count304
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen199
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen256
+\pgf@pt@y=\dimen257
+\pgf@pt@temp=\dimen258
+) (E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen259
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen260
+\pgf@sys@shading@range@num=\count305
+\pgf@shadingcount=\count306
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box58
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(E:\installs\miktex\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box59
+)
+(E:\installs\miktex\tex/generic/pgf/modules\pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen261
+\pgf@nodesepend=\dimen262
+)
+(E:\installs\miktex\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+))
+(E:\installs\miktex\tex/latex/pgf/utilities\pgffor.sty
+(E:\installs\miktex\tex/latex/pgf/utilities\pgfkeys.sty
+(E:\installs\miktex\tex/generic/pgf/utilities\pgfkeys.code.tex))
+(E:\installs\miktex\tex/latex/pgf/math\pgfmath.sty
+(E:\installs\miktex\tex/generic/pgf/math\pgfmath.code.tex))
+(E:\installs\miktex\tex/generic/pgf/utilities\pgffor.code.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen263
+\pgffor@skip=\dimen264
+\pgffor@stack=\toks32
+\pgffor@toks=\toks33
+))
+(E:\installs\miktex\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+
+(E:\installs\miktex\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count307
+\pgfplotmarksize=\dimen265
+)
+\tikz@lastx=\dimen266
+\tikz@lasty=\dimen267
+\tikz@lastxsaved=\dimen268
+\tikz@lastysaved=\dimen269
+\tikz@lastmovetox=\dimen270
+\tikz@lastmovetoy=\dimen271
+\tikzleveldistance=\dimen272
+\tikzsiblingdistance=\dimen273
+\tikz@figbox=\box60
+\tikz@figbox@bg=\box61
+\tikz@tempbox=\box62
+\tikz@tempbox@bg=\box63
+\tikztreelevel=\count308
+\tikznumberofchildren=\count309
+\tikznumberofcurrentchild=\count310
+\tikz@fig@count=\count311
+
+(E:\installs\miktex\tex/generic/pgf/modules\pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count312
+\pgfmatrixcurrentcolumn=\count313
+\pgf@matrix@numberofcolumns=\count314
+)
+\tikz@expandcount=\count315
+
+(E:\installs\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytop
+aths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(E:\installs\miktex\tex/generic/pgf/libraries\pgflibraryarrows.meta.code.tex
+File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowinset=\dimen274
+\pgfarrowlength=\dimen275
+\pgfarrowwidth=\dimen276
+\pgfarrowlinewidth=\dimen277
+)
+(E:\installs\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarysha
+pes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(E:\installs\miktex\tex/generic/pgf/libraries/shapes\pgflibraryshapes.geometric
+.code.tex
+File: pgflibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(E:\installs\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarypos
+itioning.code.tex
+File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryfit
+.code.tex
+File: tikzlibraryfit.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(E:\installs\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarybac
+kgrounds.code.tex
+File: tikzlibrarybackgrounds.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@layerbox@background=\box64
+\pgf@layerboxsaved@background=\box65
+)
+(E:\installs\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarycal
+c.code.tex
+File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (E:\installs\miktex\tex/latex/tcolorbox\tcolorbox.sty
+Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
+
+(E:\installs\miktex\tex/latex/tools\verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks34
+\verbatim@line=\toks35
+\verbatim@in@stream=\read4
+)
+(E:\installs\miktex\tex/latex/environ\environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(E:\installs\miktex\tex/latex/trimspaces\trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+)
+\@envbody=\toks36
+)
+(E:\installs\miktex\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count316
+)
+\tcb@titlebox=\box66
+\tcb@upperbox=\box67
+\tcb@lowerbox=\box68
+\tcb@phantombox=\box69
+\c@tcbbreakpart=\count317
+\c@tcblayer=\count318
+\c@tcolorbox@number=\count319
+\l__tcobox_tmpa_box=\box70
+\l__tcobox_tmpa_dim=\dimen278
+\tcb@temp=\box71
+\tcb@temp=\box72
+\tcb@temp=\box73
+\tcb@temp=\box74
+
+(E:\installs\miktex\tex/latex/tcolorbox\tcbraster.code.tex
+Library (tcolorbox): 'tcbraster.code.tex' version '6.9.0'
+\c@tcbrastercolumn=\count320
+\c@tcbrasterrow=\count321
+\c@tcbrasternum=\count322
+\c@tcbraster=\count323
+) (E:\installs\miktex\tex/latex/tcolorbox\tcbskins.code.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.9.0'
+(E:\installs\miktex\tex/latex/tikzfill\tikzfill.image.sty
+Package: tikzfill.image 2026/04/23 v1.2.0 Image filling library for TikZ
+
+(E:\installs\miktex\tex/latex/tikzfill\tikzlibraryfill.image.code.tex
+File: tikzlibraryfill.image.code.tex 2026/04/23 v1.2.0 Image filling library
+\l__tikzfill_tmpa_dim=\dimen279
+\l__tikzfill_tmpb_dim=\dimen280
+\l__tikzfill_img_box=\box75
+))
+(E:\installs\miktex\tex/latex/tcolorbox\tcbskinsjigsaw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.9.0'
+)) (E:\installs\miktex\tex/latex/tcolorbox\tcbbreakable.code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.9.0'
+(E:\installs\miktex\tex/latex/pdfcol\pdfcol.sty
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+
+(E:\installs\miktex\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(E:\installs\miktex\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+))
+Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
+\tcb@testbox=\box76
+\tcb@totalupperbox=\box77
+\tcb@totallowerbox=\box78
+)
+(E:\installs\miktex\tex/latex/tcolorbox\tcbhooks.code.tex
+Library (tcolorbox): 'tcbhooks.code.tex' version '6.9.0'
+) (E:\installs\miktex\tex/latex/tcolorbox\tcbtheorems.code.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.9.0'
+(E:\installs\miktex\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(E:\installs\miktex\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(E:\installs\miktex\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks37
+\ex@=\dimen281
+))
+(E:\installs\miktex\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen282
+)
+(E:\installs\miktex\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count324
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count325
+\leftroot@=\count326
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count327
+\DOTSCASE@=\count328
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box79
+\strutbox@=\box80
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen283
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count329
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count330
+\dotsspace@=\muskip17
+\c@parentequation=\count331
+\dspbrk@lvl=\count332
+\tag@help=\toks38
+\row@=\count333
+\column@=\count334
+\maxfields@=\count335
+\andhelp@=\toks39
+\eqnshift@=\dimen284
+\alignsep@=\dimen285
+\tagshift@=\dimen286
+\tagwidth@=\dimen287
+\totwidth@=\dimen288
+\lineht@=\dimen289
+\@envbody=\toks40
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks41
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+))
+(E:\installs\miktex\tex/latex/tcolorbox\tcbfitting.code.tex
+Library (tcolorbox): 'tcbfitting.code.tex' version '6.9.0'
+\tcbfitdim=\dimen290
+\tcb@lowerfitdim=\dimen291
+\tcb@upperfitdim=\dimen292
+\tcb@cur@hbadness=\count336
+) (E:\installs\miktex\tex/latex/tcolorbox\tcblistingsutf8.code.tex
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.9.0'
+(E:\installs\miktex\tex/latex/tcolorbox\tcblistings.code.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '6.9.0'
+(E:\installs\miktex\tex/latex/listings\listings.sty
+\lst@mode=\count337
+\lst@gtempboxa=\box81
+\lst@token=\toks42
+\lst@length=\count338
+\lst@currlwidth=\dimen293
+\lst@column=\count339
+\lst@pos=\count340
+\lst@lostspace=\dimen294
+\lst@width=\dimen295
+\lst@newlines=\count341
+\lst@lineno=\count342
+\lst@maxwidth=\dimen296
+
+(E:\installs\miktex\tex/latex/listings\lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+(E:\installs\miktex\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count343
+\lst@skipnumbers=\count344
+\lst@framebox=\box82
+)
+(E:\installs\miktex\tex/latex/listings\listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(E:\installs\miktex\tex/latex/tcolorbox\tcblistingscore.code.tex
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.9.0'
+(E:\installs\miktex\tex/latex/tcolorbox\tcbprocessing.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.9.0'
+)
+\c@tcblisting=\count345
+)) (E:\installs\miktex\tex/latex/listingsutf8\listingsutf8.sty
+Package: listingsutf8 2019-12-10 v1.5 Allow UTF-8 in listings input (HO)
+
+(E:\installs\miktex\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+(E:\installs\miktex\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+
+(E:\installs\miktex\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+))))
+(E:\installs\miktex\tex/latex/tcolorbox\tcbexternal.code.tex
+Library (tcolorbox): 'tcbexternal.code.tex' version '6.9.0'
+) (E:\installs\miktex\tex/latex/tcolorbox\tcbmagazine.code.tex
+Library (tcolorbox): 'tcbmagazine.code.tex' version '6.9.0'
+) (E:\installs\miktex\tex/latex/tcolorbox\tcbvignette.code.tex
+Library (tcolorbox): 'tcbvignette.code.tex' version '6.9.0'
+
+(E:\installs\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryfad
+ings.code.tex
+File: tikzlibraryfadings.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(E:\installs\miktex\tex/generic/pgf/libraries\pgflibraryfadings.code.tex
+File: pgflibraryfadings.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(E:\installs\miktex\tex/latex/tcolorbox\tcbposter.code.tex
+Library (tcolorbox): 'tcbposter.code.tex' version '6.9.0'
+)) (E:\installs\miktex\tex/latex/setspace\setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(E:\installs\miktex\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box83
+\beforetitleunit=\skip54
+\aftertitleunit=\skip55
+\ttl@plus=\dimen297
+\ttl@minus=\dimen298
+\ttl@toksa=\toks43
+\titlewidth=\dimen299
+\titlewidthlast=\dimen300
+\titlewidthfirst=\dimen301
+)
+(E:\installs\miktex\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip56
+\enit@outerparindent=\dimen302
+\enit@toks=\toks44
+\enit@inbox=\box84
+\enit@count@id=\count346
+\enitdp@description=\count347
+)
+(E:\installs\miktex\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count348
+\float@exts=\toks45
+\float@box=\box85
+\@float@everytoks=\toks46
+\@floatcapt=\box86
+)
+(E:\installs\miktex\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+
+(E:\installs\miktex\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(E:\installs\miktex\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(E:\installs\miktex\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(E:\installs\miktex\tex/latex/hyperref\nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+
+(E:\installs\miktex\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(E:\installs\miktex\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(E:\installs\miktex\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count349
+)
+\@linkdim=\dimen303
+\Hy@linkcounter=\count350
+\Hy@pagecounter=\count351
+
+(E:\installs\miktex\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(E:\installs\miktex\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count352
+
+(E:\installs\miktex\tex/latex/hyperref\puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count353
+
+(E:\installs\miktex\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen304
+
+(E:\installs\miktex\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(E:\installs\miktex\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count354
+\Field@Width=\dimen305
+\Fld@charsize=\dimen306
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring OFF on input line 6098.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count355
+\c@Item=\count356
+\c@Hfootnote=\count357
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(E:\installs\miktex\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
+\Fld@listcount=\count358
+\c@bookmark@seq@number=\count359
+
+(E:\installs\miktex\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(E:\installs\miktex\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip57
+)
+(E:\installs\miktex\tex/latex/tools\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen307
+\ar@mcellbox=\box87
+\extrarowheight=\dimen308
+\NC@list=\toks47
+\extratabsurround=\skip58
+\backup@length=\skip59
+\ar@cellbox=\box88
+)
+(E:\installs\miktex\tex/latex/tools\longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip60
+\LTright=\skip61
+\LTpre=\skip62
+\LTpost=\skip63
+\LTchunksize=\count360
+\LTcapwidth=\dimen309
+\LT@head=\box89
+\LT@firsthead=\box90
+\LT@foot=\box91
+\LT@lastfoot=\box92
+\LT@gbox=\box93
+\LT@cols=\count361
+\LT@rows=\count362
+\c@LT@tables=\count363
+\c@LT@chunks=\count364
+\LT@p@ftn=\toks48
+)
+(E:\installs\miktex\tex/latex/cellspace\cellspace.sty
+Package: cellspace 2026/01/24 v1.9.1a Spacing table cells (JN)
+
+(E:\installs\miktex\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+(E:\installs\miktex\tex/latex/tools\calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count365
+\calc@Bcount=\count366
+\calc@Adimen=\dimen310
+\calc@Bdimen=\dimen311
+\calc@Askip=\skip64
+\calc@Bskip=\skip65
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count367
+\calc@Cskip=\skip66
+)
+(E:\installs\miktex\tex/latex/xkeyval\xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(E:\installs\miktex\tex/generic/xkeyval\xkeyval.tex
+(E:\installs\miktex\tex/generic/xkeyval\xkvutils.tex
+\XKV@toks=\toks49
+\XKV@tempa@toks=\toks50
+)
+\XKV@depth=\count368
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+\cellspacetoplimit=\dimen312
+\cellspacebottomlimit=\dimen313
+\cellspace@firstht=\dimen314
+\cellspace@lastdp=\dimen315
+)
+(E:\installs\miktex\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+
+(E:\installs\miktex\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(E:\installs\miktex\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen316
+\captionmargin=\dimen317
+\caption@leftmargin=\dimen318
+\caption@rightmargin=\dimen319
+\caption@width=\dimen320
+\caption@indent=\dimen321
+\caption@parindent=\dimen322
+\caption@hangindent=\dimen323
+Package caption Info: Standard document class detected.
+Package caption Info: french babel package is loaded.
+)
+\c@caption@flags=\count369
+\c@continuedfloat=\count370
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: longtable package is loaded.
+
+(E:\installs\miktex\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+))
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count371
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count372
+)
+(E:\installs\miktex\tex/latex/placeins\placeins.sty
+Package: placeins 2005/04/18  v 2.2
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 42.
+Package french3.ldf Info: Setting StandardItemizeEnv=true for
+(french3.ldf)             compatibility with enumitem package,
+(french3.ldf)             reported on input line 73.
+Package french3.ldf Info: Setting StandardEnumerateEnv=true for
+(french3.ldf)             compatibility with enumitem package,
+(french3.ldf)             reported on input line 73.
+
+(E:\installs\miktex\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count373
+) (main.aux
+Package babel Info: 'french' activates 'french' shorthands.
+(babel)             Reported on input line 11.
+)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Info: Redefining \degres on input line 73.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(56.9055pt, 483.69687pt, 56.9055pt)
+* v-part:(T,H,B)=(56.9055pt, 731.23584pt, 56.9055pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=483.69687pt
+* \textheight=731.23584pt
+* \oddsidemargin=-15.36449pt
+* \evensidemargin=-15.36449pt
+* \topmargin=-52.36449pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(E:\installs\miktex\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count374
+\scratchdimen=\dimen324
+\scratchbox=\box94
+\nofMPsegments=\count375
+\nofMParguments=\count376
+\everyMPshowfont=\toks51
+\MPscratchCnt=\count377
+\MPscratchDim=\dimen325
+\MPnumerator=\count378
+\makeMPintoPDFobject=\count379
+\everyMPtoPDFconversion=\toks52
+) (E:\installs\miktex\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(E:\installs\miktex\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+\c@lstlisting=\count380
+Package hyperref Info: Link coloring ON on input line 73.
+ (main.out) (main.out)
+\@outlinefile=\write4
+\openout4 = `main.out'.
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: End \AtBeginDocument code.
+(pages/couverture/Couverture.tex
+<pages/couverture/insi.png, id=203, 501.875pt x 501.875pt>
+File: pages/couverture/insi.png Graphic file (type png)
+<use pages/couverture/insi.png>
+Package pdftex.def Info: pages/couverture/insi.png  used on input line 13.
+(pdftex.def)             Requested size: 113.81102pt x 113.80533pt.
+ [1
+
+{C:/Users/ZINASOA/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./pages/co
+uverture/insi.png>])
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.82 \newpage
+              [1] (pages/remerciements/remerciements.tex)
+(pages/sommaire/Sommaire.tex [2] [3] [4] [5])
+(pages/introduction/Introduction.tex [6] [7] [8] [9])
+(pages/presentation_insi/PresentationINSI.tex
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.19 \subsection{Informations d'ordre gÃ©nÃ©ral}
+                                                
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+2}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.33 \subsection{Missions et historique}
+                                        
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+3}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.57 \subsection{Organigramme de l'INSI}
+                                        
+<pages/presentation_insi/insi_organigramme.png, id=297, 770.88pt x 578.16pt>
+File: pages/presentation_insi/insi_organigramme.png Graphic file (type png)
+<use pages/presentation_insi/insi_organigramme.png>
+Package pdftex.def Info: pages/presentation_insi/insi_organigramme.png  used on
+ input line 64.
+(pdftex.def)             Requested size: 455.23872pt x 341.42903pt.
+ [10] [11 <./pages/presentation_insi/insi_organigramme.png>]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+4}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.96 \subsection{Domaines de spÃ©cialisation}
+                                              [12]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+5}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.156 ...rchitecture des formations pÃ©dagogiques}
+                                                  
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 156.
+
+
+Underfull \hbox (badness 2027) in paragraph at lines 171--172
+[]|\T1/cmr/m/n/12 Management des Sys-tèmes d'In-for-ma-tion
+ []
+
+
+Underfull \hbox (badness 2150) in paragraph at lines 173--173
+[]|\T1/cmr/m/n/12 Administration Ré-seaux, Sys-tèmes et
+ []
+
+[13] [14] [15] [16] [17]) (pages/developpement/developpement.tex
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.21 ...ntation de l'entreprise d'accueil : PHAOS}
+                                                  
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+2}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.49 ...e PHAOS TRACE et identification du projet}
+                                                   [18] [19]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+3}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.137 ...ction{Contexte et problÃ©matique mÃ©tier}
+                                                   [20]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+4}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.147 ...jectifs et rÃ©sultats attendus du projet}
+                                                   [21]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+5}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.207 ...imÃ¨tre fonctionnel et limites du projet}
+                                                   [22] [23]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+6}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.243 ...tion{MÃ©thodologie de conduite du projet}
+                                                  
+Underfull \hbox (badness 10000) in paragraph at lines 262--262
+[]|\T1/cmr/m/n/12 SAV/garantie, da-sh-boards, in-té-gra-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 264--265
+[]|\T1/cmr/m/n/12 Version conso-li-dée +
+ []
+
+[24]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.286 ... des pratiques de suivi des Ã©quipements}
+                                                  
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+2}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.317 ...istant et des solutions de traÃ§abilitÃ©}
+                                                   [25]
+Underfull \hbox (badness 10000) in paragraph at lines 330--331
+[]|\T1/cmr/m/n/12 Référentiel com-mer-cial des
+ []
+
+
+Underfull \hbox (badness 1655) in paragraph at lines 332--332
+[]|\T1/cmr/m/n/12 2. Trans-ferts inter-
+ []
+
+
+Underfull \hbox (badness 2096) in paragraph at lines 352--352
+[]|\T1/cmr/bx/n/10 Registres pa-pier
+ []
+
+
+Underfull \hbox (badness 2744) in paragraph at lines 352--352
+[]|\T1/cmr/bx/n/10 ERP seul (Do-li-
+ []
+
+
+Overfull \hbox (14.0273pt too wide) in alignment at lines 350--354
+ [] [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 2096) in paragraph at lines 356--356
+[]|\T1/cmr/bx/n/10 Registres pa-pier
+ []
+
+
+Underfull \hbox (badness 2744) in paragraph at lines 356--356
+[]|\T1/cmr/bx/n/10 ERP seul (Do-li-
+ []
+
+
+Overfull \hbox (14.0273pt too wide) in alignment at lines 354--358
+ [] [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
+[]|\T1/cmr/bx/n/10 Identification
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
+[]|\T1/cmr/m/n/10 Inscription ma-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
+\T1/cmr/m/n/10 nuelle sou-vent
+ []
+
+
+Underfull \hbox (badness 3536) in paragraph at lines 359--359
+\T1/cmr/m/n/10 in-com-plète ou ré-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
+\T1/cmr/m/n/10 pé-ti-tive ; risque
+ []
+
+
+Underfull \hbox (badness 1603) in paragraph at lines 359--359
+\T1/cmr/m/n/10 élevé de confu-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
+\T1/cmr/m/n/10 entre équi-pe-ments
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
+[]|\T1/cmr/m/n/10 Gestion par ré-fé-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
+\T1/cmr/m/n/10 rence ou lot/série
+ []
+
+
+Underfull \hbox (badness 3049) in paragraph at lines 359--359
+\T1/cmr/m/n/10 ter-rain ni planches
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
+[]|\T1/cmr/m/n/10 Génération au-to-ma-
+ []
+
+
+Underfull \hbox (badness 1565) in paragraph at lines 359--360
+\T1/cmr/m/n/10 et de lot, QR codes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
+\T1/cmtt/m/n/10 activé\T1/cmr/m/n/10 , \T1/cmtt/m/n/10 bloqué\T1/cmr/m/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
+\T1/cmtt/m/n/10 vendu\T1/cmr/m/n/10 , \T1/cmtt/m/n/10 distribué\T1/cmr/m/n/10 ,
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
+\T1/cmtt/m/n/10 rebuté\T1/cmr/m/n/10 ) gé-rés dans
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
+\T1/cmr/bx/n/10 PHAOS TRACE\T1/cmr/m/n/10 ,
+ []
+
+
+Underfull \hbox (badness 3148) in paragraph at lines 359--360
+\T1/cmr/m/n/10 tan-dis que \T1/cmr/bx/n/10 Do-li-barr
+ []
+
+
+Underfull \hbox (badness 2088) in paragraph at lines 359--360
+\T1/cmr/m/n/10 gère la fiche pro-duit
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
+\T1/cmr/bx/n/10 ter-rain et
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
+[]|\T1/cmr/m/n/10 Écriture ma-nuelle
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
+\T1/cmr/m/n/10 sur car-net ; pho-
+ []
+
+
+Underfull \hbox (badness 3954) in paragraph at lines 361--361
+\T1/cmr/m/n/10 tos et jus-ti-fi-ca-tifs
+ []
+
+
+Underfull \hbox (badness 7308) in paragraph at lines 361--361
+[]|\T1/cmr/m/n/10 Saisie dif-fé-rée au
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
+\T1/cmr/m/n/10 bu-reau ; pièces
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
+\T1/cmr/m/n/10 jointes épar-pillées
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
+\T1/cmr/m/n/10 tée back-office /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
+\T1/cmr/m/n/10 peu adap-tée aux
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
+\T1/cmr/m/n/10 preuves photo +
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
+[]|\T1/cmr/m/n/10 Application mo-bile
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
+\T1/cmr/m/n/10 dé-diée (in-ven-taire,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
+\T1/cmr/m/n/10 ex-pé-di-tion, li-vrai-
+ []
+
+
+Underfull \hbox (badness 4024) in paragraph at lines 361--362
+\T1/cmr/m/n/10 son, trans-fert, vente,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
+\T1/cmr/m/n/10 dis-tri-bu-tion, re-tour,
+ []
+
+
+Underfull \hbox (badness 5008) in paragraph at lines 361--362
+\T1/cmr/m/n/10 re-but, suivi d'usage)
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
+\T1/cmr/m/n/10 avec pho-tos/preuves,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
+\T1/cmr/m/n/10 ho-ro-da-tage et géo-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
+\T1/cmr/m/n/10 lo-ca-li-sa-tion GPS
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
+[]|\T1/cmr/bx/n/10 Fiabilité et
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
+\T1/cmr/bx/n/10 cal-cul des
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
+\T1/cmr/m/n/10 ma-nuels ; ra-tures
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
+\T1/cmr/m/n/10 fré-quentes, ou-blis
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
+\T1/cmr/m/n/10 d'en-trées/sorties,
+ []
+
+
+Underfull \hbox (badness 7613) in paragraph at lines 363--363
+\T1/cmr/m/n/10 écra-sées par plu-
+ []
+
+
+Underfull \hbox (badness 5260) in paragraph at lines 363--363
+\T1/cmr/m/n/10 sieurs uti-li-sa-teurs ;
+ []
+
+
+Underfull \hbox (badness 3942) in paragraph at lines 363--363
+[]|\T1/cmr/m/n/10 Gestion des stocks
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
+\T1/cmr/m/n/10 li-vrai-sons et fac-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
+\T1/cmr/m/n/10 tures \T1/cmr/bx/n/10 Do-li-barr\T1/cmr/m/n/10 ,
+ []
+
+
+Underfull \hbox (badness 1371) in paragraph at lines 363--363
+\T1/cmr/m/n/10 mais sans suivi fin
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
+\T1/cmr/m/n/10 des mou-ve-ments
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
+[]|\T1/cmr/m/n/10 Double pi-lo-tage :
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
+\T1/cmr/bx/n/10 Do-li-barr \T1/cmr/m/n/10 gère les
+ []
+
+
+Underfull \hbox (badness 2293) in paragraph at lines 363--364
+\T1/cmr/m/n/10 stocks liés aux com-
+ []
+
+
+Overfull \hbox (19.22424pt too wide) in paragraph at lines 363--364
+\T1/cmr/m/n/10 mandes/livraisons/factures,
+ []
+
+
+Underfull \hbox (badness 6927) in paragraph at lines 363--364
+\T1/cmr/m/n/10 gère les stocks ter-
+ []
+
+
+Underfull \hbox (badness 6188) in paragraph at lines 363--364
+\T1/cmr/m/n/10 brouillons de dé-duc-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
+\T1/cmr/m/n/10 tion, en-trées/sorties
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
+\T1/cmr/m/n/10 (re-tour/rebut) et
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
+\T1/cmr/m/n/10 ajus-te-ments après
+ []
+
+
+Underfull \hbox (badness 2237) in paragraph at lines 365--365
+[]|\T1/cmr/bx/n/10 Détection et
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/bx/n/10 ges-tion des
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+[]|\T1/cmr/m/n/10 Écarts re-mar-qués
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/m/n/10 du tout ; au-cun
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/m/n/10 sta-tut for-ma-lisé
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/m/n/10 ni his-to-rique de
+ []
+
+
+Underfull \hbox (badness 6510) in paragraph at lines 365--365
+[]|\T1/cmr/m/n/10 Tri ou co-lo-ra-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/m/n/10 ma-nuelle ; au-cune
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/m/n/10 alerte au-to-ma-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/m/n/10 tique ni blo-cage
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+[]|\T1/cmr/m/n/10 Contrôles ERP
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/m/n/10 clas-siques, sans
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/m/n/10 sco-ring de risque
+ []
+
+
+Underfull \hbox (badness 1824) in paragraph at lines 365--365
+\T1/cmr/m/n/10 ter-rain ni work-flow
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+\T1/cmr/m/n/10 d'ar-bi-trage uni-fié
+ []
+
+
+Underfull \hbox (badness 8170) in paragraph at lines 365--365
+\T1/cmr/m/n/10 sur les écarts de
+ []
+
+
+Underfull \hbox (badness 4699) in paragraph at lines 365--366
+[]|\T1/cmr/m/n/10 Contrôle au-to-ma-tique
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--366
+\T1/cmr/m/n/10 (conforme / mi-neur
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--366
+\T1/cmr/m/n/10 / ma-jeur), blo-cage
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--366
+\T1/cmr/m/n/10 im-mé-diat (\T1/cmtt/m/n/10 bloqué\T1/cmr/m/n/10 ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--366
+\T1/cmr/m/n/10 alertes cri-tiques, ré-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--366
+\T1/cmr/m/n/10 gé-né-ra-tion de QR
+ []
+
+
+Underfull \hbox (badness 2088) in paragraph at lines 365--366
+\T1/cmr/m/n/10 en dou-blon et his-to-
+ []
+
+
+Underfull \hbox (badness 4060) in paragraph at lines 365--366
+\T1/cmr/m/n/10 rique ho-ro-daté après
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+[]|\T1/cmr/bx/n/10 Suivi des
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/cmr/bx/n/10 ac-teurs et
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+[]|\T1/cmr/m/n/10 Liste no-mi-na-tive
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/cmr/m/n/10 sé-cu-ri-sés ; au-cun
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/cmr/m/n/10 blo-cage au-to-ma-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+[]|\T1/cmr/m/n/10 Gestion des
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/cmr/m/n/10 Tiers/Clients et
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/cmr/m/n/10 uti-li-sa-teurs ERP,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/cmr/m/n/10 mais sans ges-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/cmr/m/n/10 (1 mois) ni sta-
+ []
+
+
+Underfull \hbox (badness 3098) in paragraph at lines 367--367
+\T1/cmr/m/n/10 tut d'agent ter-rain
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/cmr/m/n/10 in-dé-pen-dant sans
+ []
+
+
+Underfull \hbox (badness 1436) in paragraph at lines 367--368
+\T1/cmr/m/n/10 ges-tion spé-ci-fique des
+ []
+
+
+Underfull \hbox (badness 2245) in paragraph at lines 367--368
+\T1/cmr/m/n/10 dants (sans or-ga-ni-sa-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
+[]|\T1/cmr/bx/n/10 Garantie et
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
+\T1/cmr/m/n/10 dif-fi-cile à croi-ser
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
+\T1/cmr/m/n/10 mé-na-ger struc-turé
+ []
+
+
+Underfull \hbox (badness 3872) in paragraph at lines 369--369
+\T1/cmr/m/n/10 (sen-si-bi-li-sa-tion, uti-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
+\T1/cmr/m/n/10 sa-tis-fac-tion 1--5
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 369--370
+[]|\T1/cmr/m/n/10 Activation au-to-ma-
+ []
+
+
+Underfull \hbox (badness 3635) in paragraph at lines 369--370
+\T1/cmr/m/n/10 tique de la ga-ran-tie
+ []
+
+
+Underfull \hbox (badness 1048) in paragraph at lines 369--370
+\T1/cmr/m/n/10 res-tant, for-mu-laire de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 369--370
+\T1/cmr/m/n/10 sen-si-bi-li-sa-tion, uti-li-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 369--370
+\T1/cmr/m/n/10 sa-tion/incident, note
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 371--371
+[]|\T1/cmr/bx/n/10 Auditabilité
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 371--371
+\T1/cmr/bx/n/10 et consul-ta-
+ []
+
+
+Underfull \hbox (badness 1348) in paragraph at lines 371--371
+[]|\T1/cmr/m/n/10 Consultation lente,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 371--371
+\T1/cmr/m/n/10 ar-chi-vage phy-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 371--371
+\T1/cmr/m/n/10 de perte ou de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 371--371
+[]|\T1/cmr/m/n/10 Versions mul-tiples
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 371--371
+\T1/cmr/m/n/10 (\T1/cmtt/m/n/10 v1\T1/cmr/m/n/10 , \T1/cmtt/m/n/10 v2\T1/cmr/m/
+n/10 , \T1/cmtt/m/n/10 final\T1/cmr/m/n/10 )
+ []
+
+
+Underfull \hbox (badness 1590) in paragraph at lines 371--371
+\T1/cmr/m/n/10 créant des in-co-hé-
+ []
+
+
+Underfull \hbox (badness 5217) in paragraph at lines 371--371
+[]|\T1/cmr/m/n/10 Historique ad-mi-nis-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 371--371
+\T1/cmr/m/n/10 fiable dans \T1/cmr/bx/n/10 Do-li-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 371--372
+[]|\T1/cmr/m/n/10 Traçabilité com-plète
+ []
+
+
+Underfull \hbox (badness 4647) in paragraph at lines 371--372
+\T1/cmr/m/n/10 (qui, quand, où via
+ []
+
+
+Overfull \hbox (14.0273pt too wide) in alignment at lines 358--374
+ [] [] [] [] [] 
+ []
+
+[26]
+pages/developpement/developpement.tex:374: ignored error: Infinite glue shrinka
+ge found in box being split [27] [28]
+Overfull \hbox (3.93237pt too wide) in paragraph at lines 397--398
+[]\T1/cmr/bx/n/12 Dolibarr \T1/cmr/m/n/12 reste la ré-fé-rence ad-mi-nis-tra-ti
+ve et com-mer-ciale : ges-tion des Tiers (\T1/cmtt/m/n/12 Responsable
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+3}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.407 ...besoins fonctionnels et non fonctionnels}
+                                                   [29]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+4}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.437 ...teurs, des rÃ´les et des droits d'accÃ¨s}
+                                                  
+Underfull \hbox (badness 1953) in paragraph at lines 450--450
+[]|\T1/cmr/bx/n/12 Responsable En-tre-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 450--450
+[]|\T1/cmr/m/n/12 Web & Mo-bile
+ []
+
+
+Underfull \hbox (badness 1681) in paragraph at lines 452--452
+[]|\T1/cmr/m/n/12 Web (Tiers Do-li-
+ []
+
+
+Underfull \hbox (badness 1931) in paragraph at lines 452--453
+[]|\T1/cmr/m/n/12 Accès aux ta-bleaux de bord de suivi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 452--453
+\T1/cmr/m/n/12 des pro-grammes, car-to-gra-phie ré-gio-
+ []
+
+
+Underfull \hbox (badness 8038) in paragraph at lines 452--453
+\T1/cmr/m/n/12 nale/nationale, re-por-ting ins-ti-tu-tion-nel
+ []
+
+
+Underfull \hbox (badness 5302) in paragraph at lines 452--453
+\T1/cmr/m/n/12 et in-di-ca-teurs d'im-pact (sous ré-serve
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 454--454
+[]|\T1/cmr/bx/n/12 Responsable Pro-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 456--456
+[]|\T1/cmr/m/n/12 Mobile (PHAOS,
+ []
+
+
+Underfull \hbox (badness 6428) in paragraph at lines 456--457
+\T1/cmtt/m/n/12 Entreprise\T1/cmr/m/n/12 ) : ex-pé-di-tions, li-vrai-sons,
+ []
+
+
+Underfull \hbox (badness 1184) in paragraph at lines 458--458
+[]|\T1/cmr/bx/n/12 Acheteur / Bé-né-fi-
+ []
+
+
+Underfull \hbox (badness 2726) in paragraph at lines 458--458
+[]|\T1/cmr/m/n/12 Consultation pas-
+ []
+
+[30]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+5}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.468 ...rocessus mÃ©tier et des flux de donnÃ©es}
+                                                   [31]
+Underfull \hbox (badness 10000) in paragraph at lines 489--489
+[]|\T1/cmr/m/n/12 Catalogue &
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 489--489
+[]|\T1/cmr/m/n/12 Gestionnaire
+ []
+
+
+Underfull \hbox (badness 4013) in paragraph at lines 489--489
+[]|\T1/cmr/m/n/12 Base mé-tier &
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--491
+[]|\T1/cmr/m/n/12 Commercial /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--492
+[]|\T1/cmr/m/n/12 Identité client/bénéficiaire,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--492
+\T1/cmr/m/n/12 quan-ti-tés, sta-tuts de com-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 493--493
+[]|\T1/cmr/m/n/12 Distribution &
+ []
+
+
+Underfull \hbox (badness 1831) in paragraph at lines 493--493
+[]|\T1/cmr/m/n/12 Application ter-
+ []
+
+
+Underfull \hbox (badness 2538) in paragraph at lines 493--494
+[]|\T1/cmr/m/n/12 Identifiant QR, type/statut de
+ []
+
+
+Underfull \hbox (badness 6876) in paragraph at lines 493--494
+\T1/cmr/m/n/12 mou-ve-ment, date, res-pon-sable,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 493--494
+\T1/cmr/m/n/12 preuve, co-or-don-nées GPS (à
+ []
+
+
+Underfull \hbox (badness 6893) in paragraph at lines 495--495
+[]|\T1/cmr/m/n/12 Consultation &
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 495--495
+[]|\T1/cmr/m/n/12 Interfaces
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 495--495
+\T1/cmr/m/n/12 contrôle &
+ []
+
+
+Overfull \hbox (1.61993pt too wide) in paragraph at lines 485--498
+ [][] 
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+6}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.507 ...de l'architecture gÃ©nÃ©rale du systÃ¨me}
+                                                   [32]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+7}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.576 ...tion{ModÃ©lisation des cas d'utilisation}
+                                                   [33] [34]
+Overfull \hbox (21.61601pt too wide) in paragraph at lines 722--723
+ [][] 
+ []
+
+[35]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+8}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.796 ...ion des donnÃ©es et diagramme de classes}
+                                                  
+<pages/developpement/images/vue-d-ensemble-des-modules.png, id=467, 1349.04pt x
+ 419.5675pt>
+File: pages/developpement/images/vue-d-ensemble-des-modules.png Graphic file (t
+ype png)
+<use pages/developpement/images/vue-d-ensemble-des-modules.png>
+Package pdftex.def Info: pages/developpement/images/vue-d-ensemble-des-modules.
+png  used on input line 804.
+(pdftex.def)             Requested size: 459.5115pt x 142.91354pt.
+ [36]
+<pages/developpement/images/module-identite-et-acces.png, id=475, 1104.125pt x 
+799.98875pt>
+File: pages/developpement/images/module-identite-et-acces.png Graphic file (typ
+e png)
+<use pages/developpement/images/module-identite-et-acces.png>
+Package pdftex.def Info: pages/developpement/images/module-identite-et-acces.pn
+g  used on input line 816.
+(pdftex.def)             Requested size: 431.97168pt x 312.98311pt.
+ [37 <./pages/developpement/images/vue-d-ensemble-des-modules.png>]
+<pages/developpement/images/module-organisations.png, id=482, 1197.47375pt x 62
+8.3475pt>
+File: pages/developpement/images/module-organisations.png Graphic file (type pn
+g)
+<use pages/developpement/images/module-organisations.png>
+Package pdftex.def Info: pages/developpement/images/module-organisations.png  u
+sed on input line 828.
+(pdftex.def)             Requested size: 459.50311pt x 241.11395pt.
+ [38 <./pages/developpement/images/module-identite-et-acces.png>]
+<pages/developpement/images/module-abonnements.png, id=489, 956.57375pt x 750.8
+05pt>
+File: pages/developpement/images/module-abonnements.png Graphic file (type png)
+
+<use pages/developpement/images/module-abonnements.png>
+Package pdftex.def Info: pages/developpement/images/module-abonnements.png  use
+d on input line 840.
+(pdftex.def)             Requested size: 398.76602pt x 312.9874pt.
+ [39 <./pages/developpement/images/module-organisations.png>]
+<pages/developpement/images/module-produits-lots-et-codes-qr.png, id=496, 713.6
+6624pt x 1351.0475pt>
+File: pages/developpement/images/module-produits-lots-et-codes-qr.png Graphic f
+ile (type png)
+<use pages/developpement/images/module-produits-lots-et-codes-qr.png>
+Package pdftex.def Info: pages/developpement/images/module-produits-lots-et-cod
+es-qr.png  used on input line 852.
+(pdftex.def)             Requested size: 165.32675pt x 312.98146pt.
+ [40 <./pages/developpement/images/module-abonnements.png>]
+<pages/developpement/images/module-entrepots-et-controle-d-inventaire.png, id=5
+03, 1326.9575pt x 1154.3125pt>
+File: pages/developpement/images/module-entrepots-et-controle-d-inventaire.png 
+Graphic file (type png)
+<use pages/developpement/images/module-entrepots-et-controle-d-inventaire.png>
+Package pdftex.def Info: pages/developpement/images/module-entrepots-et-control
+e-d-inventaire.png  used on input line 864.
+(pdftex.def)             Requested size: 359.78165pt x 312.97192pt.
+ [41 <./pages/developpement/images/module-produits-lots-et-codes-qr.png>]
+<pages/developpement/images/module-commandes-et-expeditions.png, id=510, 834.11
+626pt x 816.04875pt>
+File: pages/developpement/images/module-commandes-et-expeditions.png Graphic fi
+le (type png)
+<use pages/developpement/images/module-commandes-et-expeditions.png>
+Package pdftex.def Info: pages/developpement/images/module-commandes-et-expedit
+ions.png  used on input line 876.
+(pdftex.def)             Requested size: 319.90755pt x 312.97813pt.
+ [42 <./pages/developpement/images/module-entrepots-et-controle-d-inventaire.pn
+g>]
+<pages/developpement/images/module-transferts-entre-entrepots.png, id=518, 456.
+70625pt x 841.1425pt>
+File: pages/developpement/images/module-transferts-entre-entrepots.png Graphic 
+file (type png)
+<use pages/developpement/images/module-transferts-entre-entrepots.png>
+Package pdftex.def Info: pages/developpement/images/module-transferts-entre-ent
+repots.png  used on input line 888.
+(pdftex.def)             Requested size: 169.93338pt x 312.97623pt.
+ [43 <./pages/developpement/images/module-commandes-et-expeditions.png>]
+<pages/developpement/images/module-distribution-beneficiaires-et-projets.png, i
+d=525, 1540.75626pt x 1252.68pt>
+File: pages/developpement/images/module-distribution-beneficiaires-et-projets.p
+ng Graphic file (type png)
+<use pages/developpement/images/module-distribution-beneficiaires-et-projets.pn
+g>
+Package pdftex.def Info: pages/developpement/images/module-distribution-benefic
+iaires-et-projets.png  used on input line 900.
+(pdftex.def)             Requested size: 384.95302pt x 312.97809pt.
+ [44 <./pages/developpement/images/module-transferts-entre-entrepots.png>]
+<pages/developpement/images/module-alertes-et-anomalies.png, id=532, 1737.49126
+pt x 592.2125pt>
+File: pages/developpement/images/module-alertes-et-anomalies.png Graphic file (
+type png)
+<use pages/developpement/images/module-alertes-et-anomalies.png>
+Package pdftex.def Info: pages/developpement/images/module-alertes-et-anomalies
+.png  used on input line 912.
+(pdftex.def)             Requested size: 459.50508pt x 156.61928pt.
+ [45 <./pages/developpement/images/module-distribution-beneficiaires-et-projets
+.png> <./pages/developpement/images/module-alertes-et-anomalies.png>]
+<pages/developpement/images/module-audit.png, id=541, 192.72pt x 388.45125pt>
+File: pages/developpement/images/module-audit.png Graphic file (type png)
+<use pages/developpement/images/module-audit.png>
+Package pdftex.def Info: pages/developpement/images/module-audit.png  used on i
+nput line 924.
+(pdftex.def)             Requested size: 155.28188pt x 312.99007pt.
+<pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png, id=
+542, 940.51375pt x 609.27625pt>
+File: pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png
+ Graphic file (type png)
+<use pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png>
+
+Package pdftex.def Info: pages/developpement/images/module-ventes-retours-et-re
+buts-conceptuel.png  used on input line 936.
+(pdftex.def)             Requested size: 459.50677pt x 297.67407pt.
+ [46 <./pages/developpement/images/module-audit.png>]
+<pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.png, i
+d=549, 682.55pt x 726.715pt>
+File: pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.p
+ng Graphic file (type png)
+<use pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.pn
+g>
+Package pdftex.def Info: pages/developpement/images/module-garanties-et-suivi-d
+-usage-conceptuel.png  used on input line 948.
+(pdftex.def)             Requested size: 293.95944pt x 312.98035pt.
+ [47 <./pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.p
+ng>]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+9}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.958 ...e validation et de gestion des anomalies}
+                                                   [48 <./pages/developpement/i
+mages/module-garanties-et-suivi-d-usage-conceptuel.png>] [49] [50]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1078 ...rÃ©sentation des outils et technologies}
+                                                  
+Underfull \hbox (badness 10000) in paragraph at lines 1089--1089
+[]|\T1/cmr/m/n/12 Dolibarr (API
+ []
+
+
+Underfull \hbox (badness 1728) in paragraph at lines 1091--1091
+[]|\T1/cmr/m/n/12 Node.js (Ex-press /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1099--1099
+[]|\T1/cmr/m/n/12 React Na-tive (ou
+ []
+
+
+Underfull \hbox (badness 3396) in paragraph at lines 1099--1100
+[]|\T1/cmr/m/n/12 Interfaces Res-pon-sable Stock et Agent
+ []
+
+[51]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+2}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1117 ...l'application et architecture technique}
+                                                  
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+3}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1157 ...ction{Catalogue et conformitÃ© produits}
+                                                  
+Overfull \hbox (42.43544pt too wide) in paragraph at lines 1162--1165
+\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Créa-tion des tables \T
+1/cmtt/m/n/12 LotImport \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 id \T1/cmr/m/n/12 UUID,
+ \T1/cmtt/m/n/12 nom_fichier\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 empreinte_fichier
+ []
+
+
+Overfull \hbox (101.54735pt too wide) in paragraph at lines 1162--1165
+\T1/cmr/m/n/12 SHA-256, \T1/cmtt/m/n/12 nombre_lignes\T1/cmr/m/n/12 , \T1/cmtt/
+m/n/12 statut\T1/cmr/m/n/12 ), \T1/cmtt/m/n/12 LotProduit \T1/cmr/m/n/12 (\T1/c
+mtt/m/n/12 code_lot\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 id_entreprise_ref\T1/cmr/m/
+n/12 , \T1/cmtt/m/n/12 signature_caracteristiques\T1/cmr/m/n/12 )
+ []
+
+
+Underfull \hbox (badness 1424) in paragraph at lines 1162--1165
+\T1/cmr/m/n/12 et \T1/cmtt/m/n/12 Produit \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 numer
+o_serie \T1/cmr/m/n/12 unique, \T1/cmtt/m/n/12 reference_lot\T1/cmr/m/n/12 , \T
+1/cmtt/m/n/12 categorie\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 modele\T1/cmr/m/n/12 , 
+\T1/cmtt/m/n/12 combustible\T1/cmr/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 5417) in paragraph at lines 1162--1165
+\T1/cmtt/m/n/12 materiau\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 prix_indicatif\T1/cmr/
+m/n/12 , \T1/cmtt/m/n/12 masse\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 rendement\T1/cmr
+/m/n/12 , \T1/cmtt/m/n/12 economie_combustible\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 
+dimensions\T1/cmr/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 1152) in paragraph at lines 1162--1165
+\T1/cmtt/m/n/12 statut_conformite\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 statut_stock\
+T1/cmr/m/n/12 , \T1/cmtt/m/n/12 unites_en_transit\T1/cmr/m/n/12 ), avec clés ét
+ran-gères \T1/cmtt/m/n/12 1->* \T1/cmr/m/n/12 et
+ []
+
+[52]
+Overfull \hbox (77.86852pt too wide) in paragraph at lines 1177--1180
+\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Gé-né-ra-teur au for-ma
+t ins-ti-tu-tion-nel \T1/cmtt/m/n/12 PHS-{ANNEE}-{CODE_ENTREPRISE}-{SEQ_NUM}\T1
+/cmr/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 1107) in paragraph at lines 1177--1180
+\T1/cmr/m/n/12 cal-cul de si-gna-ture tech-nique (ca-té-go-rie, mo-dèle, com-bu
+s-tible, di-men-sions) et mé-thode
+ []
+
+[53]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+4}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1195 ...ection{Gestion des stocks et mouvements}
+                                                   [54]
+Overfull \hbox (4.26317pt too wide) in paragraph at lines 1220--1223
+\T1/cmr/m/n/12 GPS vs en-tre-pôt), for-mu-laire de conclu-sion et end-point \T1
+/cmtt/m/n/12 POST /api/v1/inventory/:id/resolve
+ []
+
+
+Overfull \hbox (76.78123pt too wide) in paragraph at lines 1225--1228
+\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Créa-tion de la table \
+T1/cmtt/m/n/12 Transfert \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 entrepot_source_id\T1/
+cmr/m/n/12 , \T1/cmtt/m/n/12 entrepot_destination_id\T1/cmr/m/n/12 ,
+ []
+
+
+Overfull \hbox (44.83585pt too wide) in paragraph at lines 1225--1228
+\T1/cmtt/m/n/12 statut \T1/cmr/m/n/12 : \T1/cmtt/m/n/12 initie\T1/cmr/m/n/12 , 
+\T1/cmtt/m/n/12 en_transit\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 reception_brouillon\
+T1/cmr/m/n/12 , \T1/cmtt/m/n/12 valide\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 bloque\T
+1/cmr/m/n/12 , \T1/cmtt/m/n/12 anomalie\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 quantit
+e_expediee\T1/cmr/m/n/12 ,
+ []
+
+[55] [56]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+5}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1263 \subsection{Identification et QR codes}
+                                              
+LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <12> not available
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 1272.
+ [57]
+Overfull \hbox (0.13892pt too wide) in paragraph at lines 1278--1281
+\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Classe \T1/cmtt/m/n/12 
+FicheProduitDolibarr \T1/cmr/m/n/12 et mé-thode \T1/cmtt/m/n/12 envoyerFichePro
+duit()
+ []
+
+[58]
+Underfull \hbox (badness 2653) in paragraph at lines 1313--1316
+\T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 End-point \T1/cmtt/m/n/
+12 GET /api/v1/products/search?q={query}\T1/cmr/m/n/12 , barre
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+6}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1321 ...es, affectation et distribution terrain}
+                                                   [59]
+Underfull \hbox (badness 2035) in paragraph at lines 1327--1328
+[]\T1/cmr/bx/n/12 Tâche 2.1 -- Mo-dé-li-sa-tion Com-mande et Ex-pé-di-tion : \T
+1/cmr/m/n/12 tables \T1/cmtt/m/n/12 Commande
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1327--1328
+\T1/cmr/m/n/12 (sta-tuts \T1/cmtt/m/n/12 1 = Validée\T1/cmr/m/n/12 , \T1/cmtt/m
+/n/12 2 = Expédition en cours\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 3 = Délivrée\T1/c
+mr/m/n/12 ), \T1/cmtt/m/n/12 Expedition
+ []
+
+
+Overfull \hbox (72.72374pt too wide) in paragraph at lines 1328--1329
+[]\T1/cmr/bx/n/12 Tâche 2.2 -- Connec-teur Do-li-barr com-mande va-li-dée : \T1
+/cmr/m/n/12 mé-thode \T1/cmtt/m/n/12 enregistrerCommandeValidee()
+ []
+
+
+Overfull \hbox (22.7096pt too wide) in paragraph at lines 1329--1330
+[]\T1/cmr/bx/n/12 Tâche 2.3 -- In-ter-face Web Su-per-ad-min Com-mande : \T1/cm
+r/m/n/12 page \T1/cmtt/m/n/12 OrdersManagementPage.tsx
+ []
+
+
+Underfull \hbox (badness 1735) in paragraph at lines 1329--1330
+\T1/cmr/m/n/12 (\T1/cmtt/m/n/12 /admin/commandes\T1/cmr/m/n/12 ) avec ca-nal \T
+1/cmtt/m/n/12 commande\T1/cmr/m/n/12 , ré-ca-pi-tu-la-tif des uni-tés ré-ser-vé
+es, ex-
+ []
+
+
+Overfull \hbox (1.71788pt too wide) in paragraph at lines 1329--1330
+\T1/cmr/m/n/12 port/impression du bon de com-mande et ap-pel \T1/cmtt/m/n/12 PO
+ST /api/v1/commandes/synchroniser\T1/cmr/m/n/12 . 
+ []
+
+
+Overfull \hbox (118.86815pt too wide) in paragraph at lines 1330--1331
+[]\T1/cmr/bx/n/12 Tâche 2.4 -- Mo-bile Dé-but d'ex-pé-di-tion (Agent PHAOS) : \
+T1/cmr/m/n/12 écran \T1/cmtt/m/n/12 CommandeExpeditionDepartScreen.tsx
+ []
+
+
+Underfull \hbox (badness 1442) in paragraph at lines 1330--1331
+\T1/cmr/m/n/12 ré-servé au pro-fil \T1/cmtt/m/n/12 PHAOS\T1/cmr/m/n/12 , im-po-
+sant pho-tos du char-ge-ment et GPS cer-ti-fié (\T1/cmtt/m/n/12 POST
+ []
+
+
+Underfull \hbox (badness 1424) in paragraph at lines 1332--1333
+[]\T1/cmr/bx/n/12 Tâche 2.6 -- Mo-bile Dé-cla-ra-tion de li-vrai-son (Agent PHA
+OS) : \T1/cmr/m/n/12 écran
+ []
+
+
+Overfull \hbox (89.3626pt too wide) in paragraph at lines 1334--1335
+[]\T1/cmr/bx/n/12 Tâche 2.8 -- In-ter-face Web rap-pro-che-ment BL vs Brouillon
+ : \T1/cmr/m/n/12 page \T1/cmtt/m/n/12 OrdersReconciliationPage.tsx
+ []
+
+
+Overfull \hbox (97.09322pt too wide) in paragraph at lines 1334--1335
+\T1/cmr/m/n/12 com-pa-rant BL Do-li-barr et brouillon PHAOS ; le clic sur \T1/c
+mr/m/it/12 Va-li-der \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 POST /api/v1/expeditions/:
+id/valider\T1/cmr/m/n/12 )
+ []
+
+
+Overfull \hbox (67.0473pt too wide) in paragraph at lines 1335--1336
+[]\T1/cmr/bx/n/12 Tâche 2.9 -- Dé-tec-tion des écarts et alerte : \T1/cmr/m/n/1
+2 end-point \T1/cmtt/m/n/12 POST /api/v1/expeditions/:id/anomalie
+ []
+
+
+Overfull \hbox (105.03244pt too wide) in paragraph at lines 1336--1337
+[]\T1/cmr/bx/n/12 Tâche 2.10 -- Ar-bi-trage Su-per-ad-min (Trai-ter ou Blo-quer
+) : \T1/cmtt/m/n/12 POST /api/v1/expeditions/:id/traiter
+ []
+
+
+Overfull \hbox (35.27768pt too wide) in paragraph at lines 1336--1337
+\T1/cmr/m/n/12 (ré-gu-la-ri-sa-tion stock Do-li-barr et clô-ture \T1/cmtt/m/n/1
+2 resolue\T1/cmr/m/n/12 ) ou \T1/cmtt/m/n/12 POST /api/v1/expeditions/:id/bloqu
+er
+ []
+
+[60]
+Overfull \hbox (10.07094pt too wide) in paragraph at lines 1342--1343
+[]\T1/cmr/bx/n/12 Tâche 3.2 -- For-mu-laire Mo-bile Vente (Re-ven-deur) : \T1/c
+mr/m/n/12 écran \T1/cmtt/m/n/12 VenteTerrainScreen.tsx
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+7}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1361 ...tion{Localisation et historique complet}
+                                                   [61]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+8}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1389 \subsection{Garantie, SAV et incidents}
+                                              
+Overfull \hbox (5.14465pt too wide) in paragraph at lines 1391--1392
+[]\T1/cmr/m/n/12 Ce pôle re-groupe l'en-semble du cycle après-vente : ges-tion 
+des re-tours en stock (\T1/cmr/m/it/12 001_tasks.md,
+ []
+
+[62]
+Overfull \hbox (34.17477pt too wide) in paragraph at lines 1397--1398
+[]\T1/cmr/bx/n/12 Tâche 4.3 -- Re-cal-cul de stock et re-mise en ser-vice : \T1
+/cmr/m/n/12 end-point \T1/cmtt/m/n/12 POST /api/v1/sav/retours
+ []
+
+
+Overfull \hbox (5.50984pt too wide) in paragraph at lines 1402--1403
+\T1/cmtt/m/n/12 origine_mouvement\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 motif \T1/cmr
+/m/n/12 tech-nique obli-ga-toire, GPS, \T1/cmtt/m/n/12 entrepot_id\T1/cmr/m/n/1
+2 ) liée à \T1/cmtt/m/n/12 PiecePreuve\T1/cmr/m/n/12 . 
+ []
+
+
+Overfull \hbox (51.72882pt too wide) in paragraph at lines 1410--1411
+[]\T1/cmr/bx/n/12 Tâche 6.2 -- Dé-clen-che-ment au-to-ma-tique à la re-mise : \
+T1/cmr/m/n/12 lis-te-ners \T1/cmtt/m/n/12 @OnEvent('vente.validee')
+ []
+
+
+Overfull \hbox (19.03426pt too wide) in paragraph at lines 1411--1412
+[]\T1/cmr/bx/n/12 Tâche 6.3 -- In-ter-face Web sec-tion GA-RAN-TIE : \T1/cmr/m/
+n/12 page \T1/cmtt/m/n/12 WarrantySupervisionPage.tsx
+ []
+
+[63]
+Overfull \hbox (17.46504pt too wide) in paragraph at lines 1414--1415
+[]\T1/cmr/bx/n/12 Tâche 6.6 -- Mo-teur ba-ckend Suivi d'usage : \T1/cmr/m/n/12 
+end-point \T1/cmtt/m/n/12 POST /api/v1/sav/suivi-usage
+ []
+
+
+Underfull \hbox (badness 1484) in paragraph at lines 1415--1416
+[]\T1/cmr/bx/n/12 Tâche 6.7 -- Ar-bi-trage SAV Su-per-ad-min (*Re-tour vs *Re-b
+ut) : \T1/cmr/m/n/12 page
+ []
+
+
+Underfull \hbox (badness 1303) in paragraph at lines 1415--1416
+\T1/cmtt/m/n/12 SavArbitrationPage.tsx \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 /admin/s
+av/arbitrage\T1/cmr/m/n/12 ) per-met-tant au Su-per-ad-min de
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+9}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1422 ...estion des accÃ¨s et interopÃ©rabilitÃ©}
+                                                  
+Overfull \hbox (42.2145pt too wide) in paragraph at lines 1430--1431
+[]\T1/cmr/bx/n/12 Tâche 1.3 -- Gé-né-ra-tion de mots de passe et ha-chage bcryp
+t : \T1/cmtt/m/n/12 PasswordGeneratorService
+ []
+
+[64]
+Overfull \hbox (38.81851pt too wide) in paragraph at lines 1440--1441
+\T1/cmr/m/n/12 points Su-per-ad-min \T1/cmtt/m/n/12 GET /api/v1/abonnements \T1
+/cmr/m/n/12 et \T1/cmtt/m/n/12 POST /api/v1/abonnements/:id/reactiver\T1/cmr/m/
+n/12 . 
+ []
+
+[65]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1462 ...iques, fonctionnels et organisationnels}
+                                                  
+Underfull \hbox (badness 10000) in paragraph at lines 1468--1468
+[]|\T1/cmr/bx/n/12 Impact /
+ []
+
+
+Overfull \hbox (1.63469pt too wide) in alignment at lines 1466--1470
+ [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1472--1472
+[]|\T1/cmr/bx/n/12 Impact /
+ []
+
+
+Overfull \hbox (1.63469pt too wide) in alignment at lines 1470--1474
+ [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 4403) in paragraph at lines 1475--1475
+[]|\T1/cmr/m/n/12 Indisponibilité ou la-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1475--1475
+[]|\T1/cmr/m/n/12 Élevé /
+ []
+
+
+Underfull \hbox (badness 3354) in paragraph at lines 1475--1476
+[]|\T1/cmr/m/n/12 Timeouts maî-tri-sés, re-lances (\T1/cmr/m/it/12 re-try\T1/cm
+r/m/n/12 )
+ []
+
+
+Underfull \hbox (badness 3396) in paragraph at lines 1477--1477
+[]|\T1/cmr/m/n/12 Échec ou im-pré-ci-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1477--1477
+[]|\T1/cmr/m/n/12 Moyen /
+ []
+
+
+Underfull \hbox (badness 2990) in paragraph at lines 1479--1479
+[]|\T1/cmr/m/n/12 Fuite de don-nées ou
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1479--1479
+[]|\T1/cmr/m/n/12 Critique /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1481--1481
+[]|\T1/cmr/m/n/12 Moyen /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1481--1482
+[]|\T1/cmr/m/n/12 Indexation des co-lonnes cri-tiques
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1483--1483
+[]|\T1/cmr/m/n/12 Mélange des don-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1483--1483
+[]|\T1/cmr/m/n/12 Élevé /
+ []
+
+
+Underfull \hbox (badness 1975) in paragraph at lines 1483--1484
+\T1/cmr/m/n/12 ter-rain ex-clu-si-ve-ment dans PHAOS ;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1485--1485
+[]|\T1/cmr/m/n/12 Double comp-ta-bi-li-sa-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1485--1485
+[]|\T1/cmr/m/n/12 Élevé /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1487--1487
+[]|\T1/cmr/m/n/12 Élevé /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T1/cmr/m/n/12 Élevé /
+ []
+
+
+Underfull \hbox (badness 3977) in paragraph at lines 1491--1491
+[]|\T1/cmr/m/n/12 Erreurs de sai-sie ou
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1491--1491
+\T1/cmr/m/n/12 preuves man-quantes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1491--1491
+[]|\T1/cmr/m/n/12 Moyen /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1491--1492
+[]|\T1/cmr/m/n/12 Champs obli-ga-toires, cap-ture
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1491--1492
+\T1/cmr/m/n/12 photo/GPS im-po-sée, listes dé-rou-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1493--1493
+[]|\T1/cmr/m/n/12 Moyen /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1495--1495
+[]|\T1/cmr/m/n/12 Ambiguïté liée au
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1495--1495
+[]|\T1/cmr/m/n/12 Élevé /
+ []
+
+
+Underfull \hbox (badness 1668) in paragraph at lines 1497--1497
+[]|\T1/cmr/m/n/12 Goulot d'étran-gle-ment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1497--1497
+[]|\T1/cmr/m/n/12 Moyen /
+ []
+
+
+Underfull \hbox (badness 3690) in paragraph at lines 1497--1498
+[]|\T1/cmr/m/n/12 Alertes prio-ri-sées par code cou-leur
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1499--1499
+[]|\T1/cmr/m/n/12 Moyen /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1501--1501
+[]|\T1/cmr/m/n/12 Moyen /
+ []
+
+
+Underfull \hbox (badness 1314) in paragraph at lines 1501--1502
+[]|\T1/cmr/m/n/12 Documentation des fron-tières et ali-
+ []
+
+
+Overfull \hbox (1.63469pt too wide) in alignment at lines 1474--1504
+ [] [] [] [] 
+ []
+
+pages/developpement/developpement.tex:1504: ignored error: Infinite glue shrink
+age found in box being split [66]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+2}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1510 ... estimation des ressources nÃ©cessaires}
+                                                  
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+3}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1518 ...ction{Limites de la solution rÃ©alisÃ©e}
+                                                  
+Underfull \hbox (badness 1264) in paragraph at lines 1529--1529
+\T1/cmr/m/n/12 ti-vité et aux API ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1531--1531
+[]|\T1/cmr/m/n/12 Séparation stricte
+ []
+
+
+Underfull \hbox (badness 1946) in paragraph at lines 1533--1534
+\T1/cmr/m/it/12 Piste : \T1/cmr/m/n/12 du-rées confi-gu-rables par contrat,
+ []
+
+
+Overfull \hbox (12.08066pt too wide) in paragraph at lines 1537--1537
+[]|\T1/cmr/m/n/12 Organisationnelle| 
+ []
+
+[67]
+pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
+4}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1549 ...olution et amÃ©liorations envisageables}
+                                                  
+Underfull \hbox (badness 1895) in paragraph at lines 1557--1558
+[]\T1/cmr/m/it/12 File d'at-tente hors ligne et re-prise sur er-reur : \T1/cmr/
+m/n/12 suivi d'état (\T1/cmtt/m/n/12 en attente\T1/cmr/m/n/12 ,
+ []
+
+[68] [69]) (main.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+ ***********
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 93AF81C4057B472E7737358E34511509;12888.
+ ) 
+Here is how much of TeX's memory you used:
+ 33472 strings out of 467870
+ 671447 string characters out of 5430855
+ 1127856 words of memory out of 5000000
+ 61598 multiletter control sequences out of 15000+600000
+ 643844 words of font info for 73 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 86i,12n,131p,998b,1505s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ec
+tt0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
+pi600\ecrm0600.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
+pen/ec/dpi600\tcrm0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfo
+ur/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts
+/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\ZINASOA\AppData\Local\MiKT
+eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\ZINASOA\AppData\Lo
+cal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0800.pk> <C:\Users\ZINASOA\Ap
+pData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\ZI
+NASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\
+Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1200.
+pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\t
+crm1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/
+dpi600\ectt1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
+ppen/ec/dpi600\ecbx2074.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljf
+our/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\font
+s/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\ZINASOA\AppData\Local\MiK
+TeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbi1200.pk> <C:\Users\ZINASOA\AppData\L
+ocal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\ZINASOA\A
+ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><E:/installs
+/miktex/fonts/type1/public/amsfonts/cm/cmmi12.pfb><E:/installs/miktex/fonts/typ
+e1/public/amsfonts/cm/cmr12.pfb><E:/installs/miktex/fonts/type1/public/amsfonts
+/cm/cmsy10.pfb><E:/installs/miktex/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on main.pdf (70 pages, 1561564 bytes).
+PDF statistics:
+ 1541 PDF objects out of 1728 (max. 8388607)
+ 199 named destinations out of 1000 (max. 500000)
+ 624 words of extra memory for PDF output out of 10000 (max. 10000000)
+
