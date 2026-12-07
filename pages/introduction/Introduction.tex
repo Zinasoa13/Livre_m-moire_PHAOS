@@ -7,123 +7,18 @@
 \section*{INTRODUCTION}
 \addcontentsline{toc}{section}{INTRODUCTION}
 
-\setcounter{subsection}{0}
-\renewcommand{\thesubsection}{I.\arabic{subsection}}
+\vspace{0.5cm}
 
-% ==========================================
-% I.1 PROBLÉMATIQUE
-% ==========================================
+À Madagascar, le déploiement des solutions de cuisson propre et d'accès à l'énergie constitue un enjeu majeur de développement socio-économique et environnemental. Pour le cabinet \textbf{PHAOS}, premier conseiller en énergie à Madagascar et en Afrique, ainsi que pour les bailleurs de fonds et partenaires financiers, la traçabilité des équipements distribués sur le terrain représente un défi opérationnel crucial. Le manque de visibilité unitaire sur les foyers ou équipements déployés, les saisies manuelles hétérogènes et l'absence de données géolocalisées fiables peuvent compromettre la vérification des impacts, le suivi des stocks et la crédibilité des audits. Face à ces difficultés, la digitalisation de la chaîne logistique et l'identification unique des produits apparaissent comme des leviers indispensables pour garantir la transparence et l'intégrité des programmes énergétiques.
 
-\subsection{Problématique}
+Face à ce constat, nous avons mobilisé nos compétences en ingénierie logicielle pour concevoir une réponse technique adaptée aux réalités du terrain. Notre projet consiste à développer une plateforme web et mobile baptisée \textbf{PHAOS TRACE} (incluant notamment le module \textit{CookTrace}), destinée à moderniser et sécuriser la traçabilité de bout en bout des équipements suivis par le cabinet. L'idée principale est d'associer chaque produit physique à une identité numérique unique via un code QR, permettant d'enregistrer chaque mouvement de stock, distribution ou contrôle depuis la mise en service jusqu'à l'utilisateur final, tout en assurant une synchronisation fluide avec l'ERP central Dolibarr.
 
-La gestion des équipements et des produits tout au long de leur cycle de vie constitue un enjeu majeur pour les entreprises et les organisations. Elle nécessite de pouvoir retracer chaque matériel depuis son référencement ou sa fabrication jusqu'à son stockage, son transfert, sa vente ou sa distribution, ainsi que son éventuel suivi après-vente. Cette continuité implique une coordination entre plusieurs acteurs et une conservation fiable des informations relatives à chaque opération.
+La solution que nous avons conçue s'adresse aux différents acteurs impliqués dans la chaîne de déploiement et de contrôle. Les agents de terrain et distributeurs disposent d'une application mobile leur permettant de scanner les équipements, d'enregistrer les distributions et de géolocaliser les bénéficiaires, même dans des zones reculées dépourvues de connexion internet. Les gestionnaires logistiques bénéficient d'une interface web centralisée pour suivre l'état des stocks et les transferts en temps réel. Enfin, les auditeurs et les équipes de direction de PHAOS disposent d'outils de supervision et de cartographie pour vérifier la conformité des opérations et produire des rapports fiables à destination des partenaires.
 
-Cependant, les méthodes traditionnelles reposant sur des registres manuscrits, des bons de livraison papier et des cahiers de stock présentent plusieurs limites : erreurs de saisie, perte de documents, absence d'identification individuelle et difficulté d'accès aux informations à distance. Ces contraintes compliquent le suivi des équipements et réduisent la fiabilité des données nécessaires à la prise de décision.
+Ce projet s'inscrit dans le cadre de notre formation en Licence 3 en génie logiciel à l'Institut National des Sciences Informatiques, mais il répond à une problématique opérationnelle concrète rencontrée par le cabinet PHAOS. Pour bâtir cette solution, nous avons analysé les processus métiers existants et intégré les contraintes locales, en particulier l'instabilité de la connectivité réseau en zone rurale. Notre objectif principal a été de concevoir une architecture distribuée, résiliente et sécurisée, reposant sur un fonctionnement hors-ligne (\textit{Offline-First}) avec mise en file d'attente des transactions, une base de données géospatiale et une interopérabilité native avec le système d'information existant. Le système a également été pensé pour être modulaire et évolutif, afin de s'adapter à de nouveaux types de projets d'audit énergétique à l'avenir.
 
-Cette problématique est particulièrement importante dans le secteur des activités énergétiques à Madagascar, notamment à travers deux domaines clés portés par la plateforme : la cuisson propre (\textit{Clean Cooking} via le module \textit{CookTrace}) pour le suivi des foyers améliorés et réchauds[cite: 4], et l'électrification rurale (via le module \textit{EnergieTrace}) pour le suivi des sites, réseaux et compteurs intelligents[cite: 6]. Selon les données sectorielles, la dépendance aux énergies traditionnelles et les défis du déploiement de solutions durables nécessitent un dispositif de suivi fiable et vérifiable.
+Ce mémoire retrace l'ensemble des étapes de conception et de réalisation de ce travail. Il présente d'abord le cadre général du projet, le cabinet PHAOS ainsi que l'étude critique de l'existant aboutissant à la spécification des besoins fonctionnels et techniques. Il détaille ensuite l'analyse et la conception architecturale du système, les choix technologiques retenus, ainsi que l'étude des risques et des exigences de sécurité et de qualité logicielle. Il décrit par la suite la mise en œuvre technique des différentes briques applicatives, les mécanismes de synchronisation hors-ligne et les tests de validation effectués. Enfin, il dresse un bilan des résultats obtenus et propose des perspectives d'évolution pour la plateforme.
 
-Les difficultés sont également accentuées par les contraintes opérationnelles du terrain, notamment dans les zones à faible connectivité. Une solution adaptée doit permettre la collecte locale des informations, leur synchronisation différée et la validation centralisée des opérations afin de préserver la cohérence des données.
-
-Par ailleurs, les ERP existants, tels que Dolibarr, disposent de fonctionnalités de gestion commerciale, de facturation et de stock. Toutefois, les besoins spécifiques de traçabilité unitaire, de collecte de preuves géolocalisées, de suivi des garanties et de gestion des interventions terrain nécessitent une couche applicative complémentaire.
-
-C'est dans ce contexte que s'inscrit PHAOS TRACE, une plateforme numérique dédiée au suivi et à la traçabilité des équipements tout au long de leur cycle de vie. Elle permet de centraliser les informations, de suivre les mouvements des produits, de contrôler les opérations et de conserver l'historique de chaque équipement, depuis son référencement jusqu'à son suivi après-vente.
-
-Ainsi, la problématique centrale du projet est formulée comme suit :
-
-\begin{quote}
-\textit{Comment concevoir une plateforme numérique capable d'assurer la traçabilité fiable des équipements tout au long de leur cycle de vie, en garantissant la cohérence des données, la collecte hors ligne, le contrôle des opérations et l'interopérabilité avec un ERP, tout en facilitant le suivi des indicateurs d'impact ?}
-\end{quote}
-
-Cette problématique soulève cinq interrogations principales :
-
-\begin{itemize}
-    \item Comment assurer l'identification unique des équipements et la conservation de leur historique ?
-    \item Comment structurer et contrôler les opérations de stock, de vente, de distribution et de SAV ?
-    \item Comment garantir la collecte et la synchronisation des données dans les zones à faible connectivité ?
-    \item Comment répartir les responsabilités entre PHAOS TRACE et Dolibarr ?
-    \item Comment exploiter les données collectées pour produire des indicateurs et des rapports d'impact fiables ?
-\end{itemize}
-
-% ==========================================
-% I.2 OBJECTIFS
-% ==========================================
-
-\subsection{Objectifs}
-
-L'objectif général du projet est de concevoir et de développer une plateforme numérique assurant une traçabilité centralisée et fiable des produits et équipements, depuis leur référencement ou leur importation jusqu'à leur distribution et leur suivi après-vente.
-
-Cet objectif se décline en cinq axes spécifiques :
-
-\begin{itemize}
-    \item \textbf{Identification et traçabilité :} attribuer un identifiant unique à chaque équipement à travers un QR Code et un numéro de série, tout en assurant la gestion des lots lorsque nécessaire.
-
-    \item \textbf{Gestion des opérations :} centraliser les informations relatives aux produits, organisations, dépôts, mouvements, ventes, distributions, bénéficiaires et interventions.
-
-    \item \textbf{Collecte terrain :} faciliter la saisie des opérations par application mobile, scan QR Code, photographies, signatures et géolocalisation GPS, avec prise en charge du mode hors ligne.
-
-    \item \textbf{Contrôle et suivi après-vente :} intégrer des mécanismes de validation des opérations, de détection des anomalies et de suivi des garanties, réparations et remplacements.
-
-    \item \textbf{Analyse et aide à la décision :} fournir des tableaux de bord, des cartes de répartition des équipements et des indicateurs d'impact, adaptés aux sous-modules métier (\textit{CookTrace} pour la cuisson propre et \textit{EnergieTrace} pour l'électrification).
-\end{itemize}
-
-% ==========================================
-% I.3 MÉTHODOLOGIE
-% ==========================================
-
-\subsection{Méthodologie}
-
-La réalisation du projet repose sur une démarche progressive organisée en six étapes :
-
-\begin{itemize}
-    \item \textbf{Analyse de l'existant :} étude des pratiques actuelles de gestion et identification des difficultés rencontrées par les différents acteurs.
-
-    \item \textbf{Étude comparative :} analyse des solutions existantes, notamment Dolibarr, Odoo et SAP Business One, afin de déterminer les fonctionnalités réutilisables et les besoins spécifiques à développer.
-
-    \item \textbf{Spécification des besoins :} définition des exigences fonctionnelles, des rôles, des droits d'accès et des contraintes non fonctionnelles, notamment la sécurité et le fonctionnement hors ligne.
-
-    \item \textbf{Conception et modélisation :} définition de l'architecture logicielle et élaboration des diagrammes UML (cas d'utilisation, séquence et classes).
-
-    \item \textbf{Réalisation et intégration :} développement des applications Web et mobile, du module d'importation, du générateur de QR Code et du moteur de contrôle, avec intégration de Dolibarr via API REST.
-
-    \item \textbf{Tests et évaluation :} réalisation des tests fonctionnels et techniques, notamment sur la synchronisation, les doublons et les mouvements de stock, puis vérification de la conformité aux besoins définis.
-\end{itemize}
-
-% ==========================================
-% I.4 JUSTIFICATION
-% ==========================================
-
-\subsection{Justification}
-
-Le développement de PHAOS TRACE se justifie par trois enjeux principaux.
-
-\textbf{Sur le plan organisationnel}, la dématérialisation permet de réduire les erreurs et les pertes documentaires, de centraliser les historiques et de faciliter les contrôles et les audits pour l'ensemble des modules opérationnels.
-
-\textbf{Sur le plan technique}, l'identification unitaire par QR Code et la collecte de preuves terrain renforcent la fiabilité de la traçabilité. Le fonctionnement hors ligne et la synchronisation différée répondent également aux contraintes des zones à connectivité limitée.
-
-\textbf{Sur le plan stratégique et environnemental}, la valorisation des données collectées facilite le suivi des programmes, l'évaluation des équipements distribués et la production d'indicateurs destinés aux entreprises, partenaires institutionnels et bailleurs de fonds. À travers ses sous-modules spécialisés, la plateforme répond à des besoins ciblés : \textit{CookTrace} contribue notamment aux démarches de Mesure, Rapportage et Vérification (MRV) de l'impact environnemental de la cuisson propre[cite: 4], tandis qu'\textit{EnergieTrace} supervise la qualité de service et les performances des infrastructures d'électrification rurale[cite: 6].
-
-Enfin, l'architecture hybride retenue permet de compléter les fonctionnalités de Dolibarr sans remplacer son rôle de gestion commerciale et logistique, tout en répondant aux besoins spécifiques de PHAOS TRACE et de ses déclinaisons sectorielles.
-
-% ==========================================
-% I.5 STRUCTURE DU MÉMOIRE
-% ==========================================
-
-\subsection{Structure du mémoire}
-
-Le présent mémoire est organisé en quatre grandes parties complémentaires :
-
-\textbf{Première partie : Contexte général du projet.}
-Elle présente l'entreprise d'accueil PHAOS, le contexte des programmes énergétiques (\textit{Clean Cooking} et électrification rurale), le positionnement de la plateforme mère PHAOS TRACE (ainsi que ses modules \textit{CookTrace} et \textit{EnergieTrace}) et l'analyse de l'existant.
-
-\textbf{Deuxième partie : Analyse et conception.}
-Elle expose l'étude comparative des solutions, les besoins fonctionnels et non fonctionnels ainsi que la modélisation UML du système.
-
-\textbf{Troisième partie : Réalisation.}
-Elle détaille l'architecture technique, le développement des applications Web et mobile, les modules métier et l'intégration avec Dolibarr.
-
-\textbf{Quatrième partie : Évaluation du projet et perspectives.}
-Elle présente les tests, les résultats obtenus, les limites identifiées et les perspectives d'évolution de la plateforme.
-
-Le mémoire se termine par une conclusion générale, suivie de la bibliographie, de la webographie et des annexes.
+En tant qu'étudiant en fin de cycle de Licence, cette expérience nous a permis de traduire nos acquis théoriques en une solution logicielle complète et déployable en conditions réelles. Ce projet constitue à la fois un accomplissement académique majeur et une contribution pratique à la fiabilisation des missions d'audit et de suivi énergétique menées par PHAOS.
 
 \newpage

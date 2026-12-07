@@ -1,10 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.4)  7 DEC 2026 12:14
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.4)  7 DEC 2026 13:22
 entering extended mode
  restricted \write18 enabled.
- file:line:error style messages enabled.
  %&-line parsing enabled.
-**e:/PHAOS/SOUTENANCE/developpement_phaos_trace/boky/main.tex
-(e:/PHAOS/SOUTENANCE/developpement_phaos_trace/boky/main.tex
+**./main.tex
+(main.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (E:\installs\miktex\tex/latex/base\article.cls
@@ -995,7 +994,7 @@ Package hyperref Info: Link coloring ON on input line 73.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
 (pages/couverture/Couverture.tex
-<pages/couverture/insi.png, id=203, 501.875pt x 501.875pt>
+<pages/couverture/insi.png, id=187, 501.875pt x 501.875pt>
 File: pages/couverture/insi.png Graphic file (type png)
 <use pages/couverture/insi.png>
 Package pdftex.def Info: pages/couverture/insi.png  used on input line 13.
@@ -1011,50 +1010,15 @@ been already used, duplicate ignored
 l.82 \newpage
               [1] (pages/remerciements/remerciements.tex)
 (pages/sommaire/Sommaire.tex [2] [3] [4] [5])
-(pages/introduction/Introduction.tex [6] [7] [8] [9])
+(pages/introduction/Introduction.tex [6] [7])
 (pages/presentation_insi/PresentationINSI.tex
-pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
-1}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.19 \subsection{Informations d'ordre gÃ©nÃ©ral}
-                                                
-pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
-2}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.33 \subsection{Missions et historique}
-                                        
-pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
-3}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.57 \subsection{Organigramme de l'INSI}
-                                        
-<pages/presentation_insi/insi_organigramme.png, id=297, 770.88pt x 578.16pt>
+<pages/presentation_insi/insi_organigramme.png, id=273, 770.88pt x 578.16pt>
 File: pages/presentation_insi/insi_organigramme.png Graphic file (type png)
 <use pages/presentation_insi/insi_organigramme.png>
 Package pdftex.def Info: pages/presentation_insi/insi_organigramme.png  used on
  input line 64.
 (pdftex.def)             Requested size: 455.23872pt x 341.42903pt.
- [10] [11 <./pages/presentation_insi/insi_organigramme.png>]
-pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
-4}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.96 \subsection{Domaines de spÃ©cialisation}
-                                              [12]
-pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
-5}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.156 ...rchitecture des formations pÃ©dagogiques}
-                                                  
-
-Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 156.
-
-
+ [8] [9 <./pages/presentation_insi/insi_organigramme.png>] [10]
 Underfull \hbox (badness 2027) in paragraph at lines 171--172
 []|\T1/cmr/m/n/12 Management des Sys-tèmes d'In-for-ma-tion
  []
@@ -1064,7 +1028,7 @@ Underfull \hbox (badness 2150) in paragraph at lines 173--173
 []|\T1/cmr/m/n/12 Administration Ré-seaux, Sys-tèmes et
  []
 
-[13] [14] [15] [16] [17]) (pages/developpement/developpement.tex
+[11] [12] [13] [14] [15]) (pages/developpement/developpement.tex
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 1}) has been already used, duplicate ignored
 <to be read again> 
@@ -1076,693 +1040,692 @@ pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 <to be read again> 
                    \relax 
 l.49 ...e PHAOS TRACE et identification du projet}
-                                                   [18] [19]
+                                                   [16] [17]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 3}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.137 ...ction{Contexte et problÃ©matique mÃ©tier}
-                                                   [20]
+l.135 ...ction{Contexte et problÃ©matique mÃ©tier}
+                                                   [18]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 4}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.147 ...jectifs et rÃ©sultats attendus du projet}
-                                                   [21]
+l.145 ...jectifs et rÃ©sultats attendus du projet}
+                                                   [19]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 5}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.207 ...imÃ¨tre fonctionnel et limites du projet}
-                                                   [22] [23]
+l.205 ...imÃ¨tre fonctionnel et limites du projet}
+                                                   [20] [21]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 6}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.243 ...tion{MÃ©thodologie de conduite du projet}
+l.241 ...tion{MÃ©thodologie de conduite du projet}
                                                   
-Underfull \hbox (badness 10000) in paragraph at lines 262--262
+Underfull \hbox (badness 10000) in paragraph at lines 260--260
 []|\T1/cmr/m/n/12 SAV/garantie, da-sh-boards, in-té-gra-tion
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 264--265
+Underfull \hbox (badness 10000) in paragraph at lines 262--263
 []|\T1/cmr/m/n/12 Version conso-li-dée +
  []
 
-[24]
+[22]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.286 ... des pratiques de suivi des Ã©quipements}
+l.284 ... des pratiques de suivi des Ã©quipements}
                                                   
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 2}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.317 ...istant et des solutions de traÃ§abilitÃ©}
-                                                   [25]
-Underfull \hbox (badness 10000) in paragraph at lines 330--331
+l.315 ...istant et des solutions de traÃ§abilitÃ©}
+                                                   [23]
+Underfull \hbox (badness 10000) in paragraph at lines 328--329
 []|\T1/cmr/m/n/12 Référentiel com-mer-cial des
  []
 
 
-Underfull \hbox (badness 1655) in paragraph at lines 332--332
+Underfull \hbox (badness 1655) in paragraph at lines 330--330
 []|\T1/cmr/m/n/12 2. Trans-ferts inter-
  []
 
 
-Underfull \hbox (badness 2096) in paragraph at lines 352--352
+Underfull \hbox (badness 2096) in paragraph at lines 350--350
 []|\T1/cmr/bx/n/10 Registres pa-pier
  []
 
 
-Underfull \hbox (badness 2744) in paragraph at lines 352--352
+Underfull \hbox (badness 2744) in paragraph at lines 350--350
 []|\T1/cmr/bx/n/10 ERP seul (Do-li-
  []
 
 
-Overfull \hbox (14.0273pt too wide) in alignment at lines 350--354
+Overfull \hbox (14.0273pt too wide) in alignment at lines 348--352
  [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 2096) in paragraph at lines 356--356
+Underfull \hbox (badness 2096) in paragraph at lines 354--354
 []|\T1/cmr/bx/n/10 Registres pa-pier
  []
 
 
-Underfull \hbox (badness 2744) in paragraph at lines 356--356
+Underfull \hbox (badness 2744) in paragraph at lines 354--354
 []|\T1/cmr/bx/n/10 ERP seul (Do-li-
  []
 
 
-Overfull \hbox (14.0273pt too wide) in alignment at lines 354--358
+Overfull \hbox (14.0273pt too wide) in alignment at lines 352--356
  [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 []|\T1/cmr/bx/n/10 Identification
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 []|\T1/cmr/m/n/10 Inscription ma-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 \T1/cmr/m/n/10 nuelle sou-vent
  []
 
 
-Underfull \hbox (badness 3536) in paragraph at lines 359--359
+Underfull \hbox (badness 3536) in paragraph at lines 357--357
 \T1/cmr/m/n/10 in-com-plète ou ré-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 \T1/cmr/m/n/10 pé-ti-tive ; risque
  []
 
 
-Underfull \hbox (badness 1603) in paragraph at lines 359--359
+Underfull \hbox (badness 1603) in paragraph at lines 357--357
 \T1/cmr/m/n/10 élevé de confu-sion
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 \T1/cmr/m/n/10 entre équi-pe-ments
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 []|\T1/cmr/m/n/10 Gestion par ré-fé-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 \T1/cmr/m/n/10 rence ou lot/série
  []
 
 
-Underfull \hbox (badness 3049) in paragraph at lines 359--359
+Underfull \hbox (badness 3049) in paragraph at lines 357--357
 \T1/cmr/m/n/10 ter-rain ni planches
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--360
+Underfull \hbox (badness 10000) in paragraph at lines 357--358
 []|\T1/cmr/m/n/10 Génération au-to-ma-
  []
 
 
-Underfull \hbox (badness 1565) in paragraph at lines 359--360
+Underfull \hbox (badness 1565) in paragraph at lines 357--358
 \T1/cmr/m/n/10 et de lot, QR codes
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--360
+Underfull \hbox (badness 10000) in paragraph at lines 357--358
 \T1/cmtt/m/n/10 activé\T1/cmr/m/n/10 , \T1/cmtt/m/n/10 bloqué\T1/cmr/m/n/10 ,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--360
+Underfull \hbox (badness 10000) in paragraph at lines 357--358
 \T1/cmtt/m/n/10 vendu\T1/cmr/m/n/10 , \T1/cmtt/m/n/10 distribué\T1/cmr/m/n/10 ,
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--360
+Underfull \hbox (badness 10000) in paragraph at lines 357--358
 \T1/cmtt/m/n/10 rebuté\T1/cmr/m/n/10 ) gé-rés dans
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 359--360
+Underfull \hbox (badness 10000) in paragraph at lines 357--358
 \T1/cmr/bx/n/10 PHAOS TRACE\T1/cmr/m/n/10 ,
  []
 
 
-Underfull \hbox (badness 3148) in paragraph at lines 359--360
+Underfull \hbox (badness 3148) in paragraph at lines 357--358
 \T1/cmr/m/n/10 tan-dis que \T1/cmr/bx/n/10 Do-li-barr
  []
 
 
-Underfull \hbox (badness 2088) in paragraph at lines 359--360
+Underfull \hbox (badness 2088) in paragraph at lines 357--358
 \T1/cmr/m/n/10 gère la fiche pro-duit
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--361
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
 \T1/cmr/bx/n/10 ter-rain et
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--361
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
 []|\T1/cmr/m/n/10 Écriture ma-nuelle
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--361
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
 \T1/cmr/m/n/10 sur car-net ; pho-
  []
 
 
-Underfull \hbox (badness 3954) in paragraph at lines 361--361
+Underfull \hbox (badness 3954) in paragraph at lines 359--359
 \T1/cmr/m/n/10 tos et jus-ti-fi-ca-tifs
  []
 
 
-Underfull \hbox (badness 7308) in paragraph at lines 361--361
+Underfull \hbox (badness 7308) in paragraph at lines 359--359
 []|\T1/cmr/m/n/10 Saisie dif-fé-rée au
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--361
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
 \T1/cmr/m/n/10 bu-reau ; pièces
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--361
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
 \T1/cmr/m/n/10 jointes épar-pillées
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--361
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
 \T1/cmr/m/n/10 tée back-office /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--361
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
 \T1/cmr/m/n/10 peu adap-tée aux
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--361
+Underfull \hbox (badness 10000) in paragraph at lines 359--359
 \T1/cmr/m/n/10 preuves photo +
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--362
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
 []|\T1/cmr/m/n/10 Application mo-bile
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--362
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
 \T1/cmr/m/n/10 dé-diée (in-ven-taire,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--362
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
 \T1/cmr/m/n/10 ex-pé-di-tion, li-vrai-
  []
 
 
-Underfull \hbox (badness 4024) in paragraph at lines 361--362
+Underfull \hbox (badness 4024) in paragraph at lines 359--360
 \T1/cmr/m/n/10 son, trans-fert, vente,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--362
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
 \T1/cmr/m/n/10 dis-tri-bu-tion, re-tour,
  []
 
 
-Underfull \hbox (badness 5008) in paragraph at lines 361--362
+Underfull \hbox (badness 5008) in paragraph at lines 359--360
 \T1/cmr/m/n/10 re-but, suivi d'usage)
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--362
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
 \T1/cmr/m/n/10 avec pho-tos/preuves,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--362
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
 \T1/cmr/m/n/10 ho-ro-da-tage et géo-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 361--362
+Underfull \hbox (badness 10000) in paragraph at lines 359--360
 \T1/cmr/m/n/10 lo-ca-li-sa-tion GPS
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--363
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
 []|\T1/cmr/bx/n/10 Fiabilité et
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--363
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
 \T1/cmr/bx/n/10 cal-cul des
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--363
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
 \T1/cmr/m/n/10 ma-nuels ; ra-tures
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--363
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
 \T1/cmr/m/n/10 fré-quentes, ou-blis
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--363
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
 \T1/cmr/m/n/10 d'en-trées/sorties,
  []
 
 
-Underfull \hbox (badness 7613) in paragraph at lines 363--363
+Underfull \hbox (badness 7613) in paragraph at lines 361--361
 \T1/cmr/m/n/10 écra-sées par plu-
  []
 
 
-Underfull \hbox (badness 5260) in paragraph at lines 363--363
+Underfull \hbox (badness 5260) in paragraph at lines 361--361
 \T1/cmr/m/n/10 sieurs uti-li-sa-teurs ;
  []
 
 
-Underfull \hbox (badness 3942) in paragraph at lines 363--363
+Underfull \hbox (badness 3942) in paragraph at lines 361--361
 []|\T1/cmr/m/n/10 Gestion des stocks
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--363
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
 \T1/cmr/m/n/10 li-vrai-sons et fac-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--363
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
 \T1/cmr/m/n/10 tures \T1/cmr/bx/n/10 Do-li-barr\T1/cmr/m/n/10 ,
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 363--363
+Underfull \hbox (badness 1371) in paragraph at lines 361--361
 \T1/cmr/m/n/10 mais sans suivi fin
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--363
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
 \T1/cmr/m/n/10 des mou-ve-ments
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--364
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
 []|\T1/cmr/m/n/10 Double pi-lo-tage :
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--364
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
 \T1/cmr/bx/n/10 Do-li-barr \T1/cmr/m/n/10 gère les
  []
 
 
-Underfull \hbox (badness 2293) in paragraph at lines 363--364
+Underfull \hbox (badness 2293) in paragraph at lines 361--362
 \T1/cmr/m/n/10 stocks liés aux com-
  []
 
 
-Overfull \hbox (19.22424pt too wide) in paragraph at lines 363--364
+Overfull \hbox (19.22424pt too wide) in paragraph at lines 361--362
 \T1/cmr/m/n/10 mandes/livraisons/factures,
  []
 
 
-Underfull \hbox (badness 6927) in paragraph at lines 363--364
+Underfull \hbox (badness 6927) in paragraph at lines 361--362
 \T1/cmr/m/n/10 gère les stocks ter-
  []
 
 
-Underfull \hbox (badness 6188) in paragraph at lines 363--364
+Underfull \hbox (badness 6188) in paragraph at lines 361--362
 \T1/cmr/m/n/10 brouillons de dé-duc-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--364
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
 \T1/cmr/m/n/10 tion, en-trées/sorties
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--364
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
 \T1/cmr/m/n/10 (re-tour/rebut) et
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 363--364
+Underfull \hbox (badness 10000) in paragraph at lines 361--362
 \T1/cmr/m/n/10 ajus-te-ments après
  []
 
 
-Underfull \hbox (badness 2237) in paragraph at lines 365--365
+Underfull \hbox (badness 2237) in paragraph at lines 363--363
 []|\T1/cmr/bx/n/10 Détection et
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/bx/n/10 ges-tion des
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 []|\T1/cmr/m/n/10 Écarts re-mar-qués
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/m/n/10 du tout ; au-cun
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/m/n/10 sta-tut for-ma-lisé
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/m/n/10 ni his-to-rique de
  []
 
 
-Underfull \hbox (badness 6510) in paragraph at lines 365--365
+Underfull \hbox (badness 6510) in paragraph at lines 363--363
 []|\T1/cmr/m/n/10 Tri ou co-lo-ra-tion
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/m/n/10 ma-nuelle ; au-cune
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/m/n/10 alerte au-to-ma-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/m/n/10 tique ni blo-cage
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 []|\T1/cmr/m/n/10 Contrôles ERP
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/m/n/10 clas-siques, sans
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/m/n/10 sco-ring de risque
  []
 
 
-Underfull \hbox (badness 1824) in paragraph at lines 365--365
+Underfull \hbox (badness 1824) in paragraph at lines 363--363
 \T1/cmr/m/n/10 ter-rain ni work-flow
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--365
+Underfull \hbox (badness 10000) in paragraph at lines 363--363
 \T1/cmr/m/n/10 d'ar-bi-trage uni-fié
  []
 
 
-Underfull \hbox (badness 8170) in paragraph at lines 365--365
+Underfull \hbox (badness 8170) in paragraph at lines 363--363
 \T1/cmr/m/n/10 sur les écarts de
  []
 
 
-Underfull \hbox (badness 4699) in paragraph at lines 365--366
+Underfull \hbox (badness 4699) in paragraph at lines 363--364
 []|\T1/cmr/m/n/10 Contrôle au-to-ma-tique
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--366
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
 \T1/cmr/m/n/10 (conforme / mi-neur
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--366
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
 \T1/cmr/m/n/10 / ma-jeur), blo-cage
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--366
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
 \T1/cmr/m/n/10 im-mé-diat (\T1/cmtt/m/n/10 bloqué\T1/cmr/m/n/10 ),
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--366
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
 \T1/cmr/m/n/10 alertes cri-tiques, ré-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 365--366
+Underfull \hbox (badness 10000) in paragraph at lines 363--364
 \T1/cmr/m/n/10 gé-né-ra-tion de QR
  []
 
 
-Underfull \hbox (badness 2088) in paragraph at lines 365--366
+Underfull \hbox (badness 2088) in paragraph at lines 363--364
 \T1/cmr/m/n/10 en dou-blon et his-to-
  []
 
 
-Underfull \hbox (badness 4060) in paragraph at lines 365--366
+Underfull \hbox (badness 4060) in paragraph at lines 363--364
 \T1/cmr/m/n/10 rique ho-ro-daté après
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 []|\T1/cmr/bx/n/10 Suivi des
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 \T1/cmr/bx/n/10 ac-teurs et
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 []|\T1/cmr/m/n/10 Liste no-mi-na-tive
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 \T1/cmr/m/n/10 sé-cu-ri-sés ; au-cun
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 \T1/cmr/m/n/10 blo-cage au-to-ma-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 []|\T1/cmr/m/n/10 Gestion des
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 \T1/cmr/m/n/10 Tiers/Clients et
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 \T1/cmr/m/n/10 uti-li-sa-teurs ERP,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 \T1/cmr/m/n/10 mais sans ges-tion
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 \T1/cmr/m/n/10 (1 mois) ni sta-
  []
 
 
-Underfull \hbox (badness 3098) in paragraph at lines 367--367
+Underfull \hbox (badness 3098) in paragraph at lines 365--365
 \T1/cmr/m/n/10 tut d'agent ter-rain
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 367--367
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
 \T1/cmr/m/n/10 in-dé-pen-dant sans
  []
 
 
-Underfull \hbox (badness 1436) in paragraph at lines 367--368
+Underfull \hbox (badness 1436) in paragraph at lines 365--366
 \T1/cmr/m/n/10 ges-tion spé-ci-fique des
  []
 
 
-Underfull \hbox (badness 2245) in paragraph at lines 367--368
+Underfull \hbox (badness 2245) in paragraph at lines 365--366
 \T1/cmr/m/n/10 dants (sans or-ga-ni-sa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 369--369
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
 []|\T1/cmr/bx/n/10 Garantie et
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 369--369
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
 \T1/cmr/m/n/10 dif-fi-cile à croi-ser
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 369--369
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
 \T1/cmr/m/n/10 mé-na-ger struc-turé
  []
 
 
-Underfull \hbox (badness 3872) in paragraph at lines 369--369
+Underfull \hbox (badness 3872) in paragraph at lines 367--367
 \T1/cmr/m/n/10 (sen-si-bi-li-sa-tion, uti-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 369--369
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
 \T1/cmr/m/n/10 sa-tis-fac-tion 1--5
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 369--370
+Underfull \hbox (badness 10000) in paragraph at lines 367--368
 []|\T1/cmr/m/n/10 Activation au-to-ma-
  []
 
 
-Underfull \hbox (badness 3635) in paragraph at lines 369--370
+Underfull \hbox (badness 3635) in paragraph at lines 367--368
 \T1/cmr/m/n/10 tique de la ga-ran-tie
  []
 
 
-Underfull \hbox (badness 1048) in paragraph at lines 369--370
+Underfull \hbox (badness 1048) in paragraph at lines 367--368
 \T1/cmr/m/n/10 res-tant, for-mu-laire de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 369--370
+Underfull \hbox (badness 10000) in paragraph at lines 367--368
 \T1/cmr/m/n/10 sen-si-bi-li-sa-tion, uti-li-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 369--370
+Underfull \hbox (badness 10000) in paragraph at lines 367--368
 \T1/cmr/m/n/10 sa-tion/incident, note
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 371--371
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
 []|\T1/cmr/bx/n/10 Auditabilité
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 371--371
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
 \T1/cmr/bx/n/10 et consul-ta-
  []
 
 
-Underfull \hbox (badness 1348) in paragraph at lines 371--371
+Underfull \hbox (badness 1348) in paragraph at lines 369--369
 []|\T1/cmr/m/n/10 Consultation lente,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 371--371
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
 \T1/cmr/m/n/10 ar-chi-vage phy-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 371--371
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
 \T1/cmr/m/n/10 de perte ou de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 371--371
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
 []|\T1/cmr/m/n/10 Versions mul-tiples
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 371--371
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
 \T1/cmr/m/n/10 (\T1/cmtt/m/n/10 v1\T1/cmr/m/n/10 , \T1/cmtt/m/n/10 v2\T1/cmr/m/
 n/10 , \T1/cmtt/m/n/10 final\T1/cmr/m/n/10 )
  []
 
 
-Underfull \hbox (badness 1590) in paragraph at lines 371--371
+Underfull \hbox (badness 1590) in paragraph at lines 369--369
 \T1/cmr/m/n/10 créant des in-co-hé-
  []
 
 
-Underfull \hbox (badness 5217) in paragraph at lines 371--371
+Underfull \hbox (badness 5217) in paragraph at lines 369--369
 []|\T1/cmr/m/n/10 Historique ad-mi-nis-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 371--371
+Underfull \hbox (badness 10000) in paragraph at lines 369--369
 \T1/cmr/m/n/10 fiable dans \T1/cmr/bx/n/10 Do-li-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 371--372
+Underfull \hbox (badness 10000) in paragraph at lines 369--370
 []|\T1/cmr/m/n/10 Traçabilité com-plète
  []
 
 
-Underfull \hbox (badness 4647) in paragraph at lines 371--372
+Underfull \hbox (badness 4647) in paragraph at lines 369--370
 \T1/cmr/m/n/10 (qui, quand, où via
  []
 
 
-Overfull \hbox (14.0273pt too wide) in alignment at lines 358--374
+Overfull \hbox (14.0273pt too wide) in alignment at lines 356--372
  [] [] [] [] [] 
  []
 
-[26]
-pages/developpement/developpement.tex:374: ignored error: Infinite glue shrinka
-ge found in box being split [27] [28]
-Overfull \hbox (3.93237pt too wide) in paragraph at lines 397--398
+[24]
+ignored error: Infinite glue shrinkage found in box being split [25] [26]
+Overfull \hbox (3.93237pt too wide) in paragraph at lines 395--396
 []\T1/cmr/bx/n/12 Dolibarr \T1/cmr/m/n/12 reste la ré-fé-rence ad-mi-nis-tra-ti
 ve et com-mer-ciale : ges-tion des Tiers (\T1/cmtt/m/n/12 Responsable
  []
@@ -1772,151 +1735,151 @@ pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 3}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.407 ...besoins fonctionnels et non fonctionnels}
-                                                   [29]
+l.405 ...besoins fonctionnels et non fonctionnels}
+                                                   [27]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 4}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.437 ...teurs, des rÃ´les et des droits d'accÃ¨s}
+l.435 ...teurs, des rÃ´les et des droits d'accÃ¨s}
                                                   
-Underfull \hbox (badness 1953) in paragraph at lines 450--450
+Underfull \hbox (badness 1953) in paragraph at lines 448--448
 []|\T1/cmr/bx/n/12 Responsable En-tre-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 450--450
+Underfull \hbox (badness 10000) in paragraph at lines 448--448
 []|\T1/cmr/m/n/12 Web & Mo-bile
  []
 
 
-Underfull \hbox (badness 1681) in paragraph at lines 452--452
+Underfull \hbox (badness 1681) in paragraph at lines 450--450
 []|\T1/cmr/m/n/12 Web (Tiers Do-li-
  []
 
 
-Underfull \hbox (badness 1931) in paragraph at lines 452--453
+Underfull \hbox (badness 1931) in paragraph at lines 450--451
 []|\T1/cmr/m/n/12 Accès aux ta-bleaux de bord de suivi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 452--453
+Underfull \hbox (badness 10000) in paragraph at lines 450--451
 \T1/cmr/m/n/12 des pro-grammes, car-to-gra-phie ré-gio-
  []
 
 
-Underfull \hbox (badness 8038) in paragraph at lines 452--453
+Underfull \hbox (badness 8038) in paragraph at lines 450--451
 \T1/cmr/m/n/12 nale/nationale, re-por-ting ins-ti-tu-tion-nel
  []
 
 
-Underfull \hbox (badness 5302) in paragraph at lines 452--453
+Underfull \hbox (badness 5302) in paragraph at lines 450--451
 \T1/cmr/m/n/12 et in-di-ca-teurs d'im-pact (sous ré-serve
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 454--454
+Underfull \hbox (badness 10000) in paragraph at lines 452--452
 []|\T1/cmr/bx/n/12 Responsable Pro-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 456--456
+Underfull \hbox (badness 10000) in paragraph at lines 454--454
 []|\T1/cmr/m/n/12 Mobile (PHAOS,
  []
 
 
-Underfull \hbox (badness 6428) in paragraph at lines 456--457
+Underfull \hbox (badness 6428) in paragraph at lines 454--455
 \T1/cmtt/m/n/12 Entreprise\T1/cmr/m/n/12 ) : ex-pé-di-tions, li-vrai-sons,
  []
 
 
-Underfull \hbox (badness 1184) in paragraph at lines 458--458
+Underfull \hbox (badness 1184) in paragraph at lines 456--456
 []|\T1/cmr/bx/n/12 Acheteur / Bé-né-fi-
  []
 
 
-Underfull \hbox (badness 2726) in paragraph at lines 458--458
+Underfull \hbox (badness 2726) in paragraph at lines 456--456
 []|\T1/cmr/m/n/12 Consultation pas-
  []
 
-[30]
+[28]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 5}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.468 ...rocessus mÃ©tier et des flux de donnÃ©es}
-                                                   [31]
-Underfull \hbox (badness 10000) in paragraph at lines 489--489
+l.466 ...rocessus mÃ©tier et des flux de donnÃ©es}
+                                                   [29]
+Underfull \hbox (badness 10000) in paragraph at lines 487--487
 []|\T1/cmr/m/n/12 Catalogue &
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 489--489
+Underfull \hbox (badness 10000) in paragraph at lines 487--487
 []|\T1/cmr/m/n/12 Gestionnaire
  []
 
 
-Underfull \hbox (badness 4013) in paragraph at lines 489--489
+Underfull \hbox (badness 4013) in paragraph at lines 487--487
 []|\T1/cmr/m/n/12 Base mé-tier &
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 491--491
+Underfull \hbox (badness 10000) in paragraph at lines 489--489
 []|\T1/cmr/m/n/12 Commercial /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 491--492
+Underfull \hbox (badness 10000) in paragraph at lines 489--490
 []|\T1/cmr/m/n/12 Identité client/bénéficiaire,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 491--492
+Underfull \hbox (badness 10000) in paragraph at lines 489--490
 \T1/cmr/m/n/12 quan-ti-tés, sta-tuts de com-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 493--493
+Underfull \hbox (badness 10000) in paragraph at lines 491--491
 []|\T1/cmr/m/n/12 Distribution &
  []
 
 
-Underfull \hbox (badness 1831) in paragraph at lines 493--493
+Underfull \hbox (badness 1831) in paragraph at lines 491--491
 []|\T1/cmr/m/n/12 Application ter-
  []
 
 
-Underfull \hbox (badness 2538) in paragraph at lines 493--494
+Underfull \hbox (badness 2538) in paragraph at lines 491--492
 []|\T1/cmr/m/n/12 Identifiant QR, type/statut de
  []
 
 
-Underfull \hbox (badness 6876) in paragraph at lines 493--494
+Underfull \hbox (badness 6876) in paragraph at lines 491--492
 \T1/cmr/m/n/12 mou-ve-ment, date, res-pon-sable,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 493--494
+Underfull \hbox (badness 10000) in paragraph at lines 491--492
 \T1/cmr/m/n/12 preuve, co-or-don-nées GPS (à
  []
 
 
-Underfull \hbox (badness 6893) in paragraph at lines 495--495
+Underfull \hbox (badness 6893) in paragraph at lines 493--493
 []|\T1/cmr/m/n/12 Consultation &
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 495--495
+Underfull \hbox (badness 10000) in paragraph at lines 493--493
 []|\T1/cmr/m/n/12 Interfaces
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 495--495
+Underfull \hbox (badness 10000) in paragraph at lines 493--493
 \T1/cmr/m/n/12 contrôle &
  []
 
 
-Overfull \hbox (1.61993pt too wide) in paragraph at lines 485--498
+Overfull \hbox (1.61993pt too wide) in paragraph at lines 483--496
  [][] 
  []
 
@@ -1925,198 +1888,295 @@ pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 6}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.507 ...de l'architecture gÃ©nÃ©rale du systÃ¨me}
-                                                   [32]
+l.505 ...de l'architecture gÃ©nÃ©rale du systÃ¨me}
+                                                   [30]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 7}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.576 ...tion{ModÃ©lisation des cas d'utilisation}
-                                                   [33] [34]
-Overfull \hbox (21.61601pt too wide) in paragraph at lines 722--723
- [][] 
- []
+l.574 ...tion{ModÃ©lisation des cas d'utilisation}
+                                                   [31]
+<pages/developpement/images/usecase/module-1-generation-et-activation-des-qr-co
+des.png, id=428, 1747.52875pt x 732.7375pt>
+File: pages/developpement/images/usecase/module-1-generation-et-activation-des-
+qr-codes.png Graphic file (type png)
+<use pages/developpement/images/usecase/module-1-generation-et-activation-des-q
+r-codes.png>
+Package pdftex.def Info: pages/developpement/images/usecase/module-1-generation
+-et-activation-des-qr-codes.png  used on input line 584.
+(pdftex.def)             Requested size: 459.49313pt x 192.66512pt.
+<pages/developpement/images/usecase/module-2-1-2-inventaire-initial-et-controle
+-d-inventaire.png, id=429, 2112.89375pt x 1389.19pt>
+File: pages/developpement/images/usecase/module-2-1-2-inventaire-initial-et-con
+trole-d-inventaire.png Graphic file (type png)
+<use pages/developpement/images/usecase/module-2-1-2-inventaire-initial-et-cont
+role-d-inventaire.png>
+Package pdftex.def Info: pages/developpement/images/usecase/module-2-1-2-invent
+aire-initial-et-controle-d-inventaire.png  used on input line 598.
+(pdftex.def)             Requested size: 459.4862pt x 302.10399pt.
+ [32 <./pages/developpement/images/usecase/module-1-generation-et-activation-de
+s-qr-codes.png>]
+<pages/developpement/images/usecase/module-2-2-2-transferts-entre-entrepots.png
+, id=436, 2143.00626pt x 1422.31375pt>
+File: pages/developpement/images/usecase/module-2-2-2-transferts-entre-entrepot
+s.png Graphic file (type png)
+<use pages/developpement/images/usecase/module-2-2-2-transferts-entre-entrepots
+.png>
+Package pdftex.def Info: pages/developpement/images/usecase/module-2-2-2-transf
+erts-entre-entrepots.png  used on input line 608.
+(pdftex.def)             Requested size: 459.49478pt x 304.9668pt.
 
-[35]
+[33 <./pages/developpement/images/usecase/module-2-1-2-inventaire-initial-et-co
+ntrole-d-inventaire.png>]
+<pages/developpement/images/usecase/module-3-1-2-gestion-des-commandes-et-reser
+vations.png, id=444, 1628.0825pt x 904.37875pt>
+File: pages/developpement/images/usecase/module-3-1-2-gestion-des-commandes-et-
+reservations.png Graphic file (type png)
+<use pages/developpement/images/usecase/module-3-1-2-gestion-des-commandes-et-r
+eservations.png>
+Package pdftex.def Info: pages/developpement/images/usecase/module-3-1-2-gestio
+n-des-commandes-et-reservations.png  used on input line 622.
+(pdftex.def)             Requested size: 459.51184pt x 255.25288pt.
+ [34 <./pages/developpement/images/usecase/module-2-2-2-transferts-entre-entrep
+ots.png>]
+<pages/developpement/images/usecase/module-3-2-2-expedition-et-livraison-des-co
+mmandes.png, id=452, 1438.37375pt x 985.6825pt>
+File: pages/developpement/images/usecase/module-3-2-2-expedition-et-livraison-d
+es-commandes.png Graphic file (type png)
+<use pages/developpement/images/usecase/module-3-2-2-expedition-et-livraison-de
+s-commandes.png>
+Package pdftex.def Info: pages/developpement/images/usecase/module-3-2-2-expedi
+tion-et-livraison-des-commandes.png  used on input line 632.
+(pdftex.def)             Requested size: 456.71152pt x 312.97327pt.
+ [35 <./pages/developpement/images/usecase/module-3-1-2-gestion-des-commandes-e
+t-reservations.png> <./pages/developpement/images/usecase/module-3-2-2-expediti
+on-et-livraison-des-commandes.png>]
+<pages/developpement/images/usecase/module-4-1-2-enregistrement-des-ventes.png,
+ id=463, 1204.5pt x 912.40875pt>
+File: pages/developpement/images/usecase/module-4-1-2-enregistrement-des-ventes
+.png Graphic file (type png)
+<use pages/developpement/images/usecase/module-4-1-2-enregistrement-des-ventes.
+png>
+Package pdftex.def Info: pages/developpement/images/usecase/module-4-1-2-enregi
+strement-des-ventes.png  used on input line 646.
+(pdftex.def)             Requested size: 413.16367pt x 312.97147pt.
+<pages/developpement/images/usecase/module-4-2-2-distribution-gratuite-ou-subve
+ntionnee.png, id=464, 1604.99625pt x 1091.07625pt>
+File: pages/developpement/images/usecase/module-4-2-2-distribution-gratuite-ou-
+subventionnee.png Graphic file (type png)
+<use pages/developpement/images/usecase/module-4-2-2-distribution-gratuite-ou-s
+ubventionnee.png>
+Package pdftex.def Info: pages/developpement/images/usecase/module-4-2-2-distri
+bution-gratuite-ou-subventionnee.png  used on input line 656.
+(pdftex.def)             Requested size: 459.51036pt x 312.37508pt.
+ [36 <./pages/developpement/images/usecase/module-4-1-2-enregistrement-des-vent
+es.png>]
+<pages/developpement/images/usecase/module-5-consultation-des-produits-lots-et-
+historiques.png, id=473, 1632.0975pt x 876.27374pt>
+File: pages/developpement/images/usecase/module-5-consultation-des-produits-lot
+s-et-historiques.png Graphic file (type png)
+<use pages/developpement/images/usecase/module-5-consultation-des-produits-lots
+-et-historiques.png>
+Package pdftex.def Info: pages/developpement/images/usecase/module-5-consultati
+on-des-produits-lots-et-historiques.png  used on input line 668.
+(pdftex.def)             Requested size: 459.49947pt x 246.70543pt.
+
+[37 <./pages/developpement/images/usecase/module-4-2-2-distribution-gratuite-ou
+-subventionnee.png>]
+<pages/developpement/images/usecase/module-6-tableau-de-bord-kpi-et-cartographi
+e.png, id=481, 1137.24875pt x 1763.58875pt>
+File: pages/developpement/images/usecase/module-6-tableau-de-bord-kpi-et-cartog
+raphie.png Graphic file (type png)
+<use pages/developpement/images/usecase/module-6-tableau-de-bord-kpi-et-cartogr
+aphie.png>
+Package pdftex.def Info: pages/developpement/images/usecase/module-6-tableau-de
+-bord-kpi-et-cartographie.png  used on input line 680.
+(pdftex.def)             Requested size: 201.81534pt x 312.9652pt.
+ [38 <./pages/developpement/images/usecase/module-5-consultation-des-produits-l
+ots-et-historiques.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 8}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.796 ...ion des donnÃ©es et diagramme de classes}
+l.690 ...ion des donnÃ©es et diagramme de classes}
                                                   
-<pages/developpement/images/vue-d-ensemble-des-modules.png, id=467, 1349.04pt x
+<pages/developpement/images/vue-d-ensemble-des-modules.png, id=488, 1349.04pt x
  419.5675pt>
 File: pages/developpement/images/vue-d-ensemble-des-modules.png Graphic file (t
 ype png)
 <use pages/developpement/images/vue-d-ensemble-des-modules.png>
 Package pdftex.def Info: pages/developpement/images/vue-d-ensemble-des-modules.
-png  used on input line 804.
+png  used on input line 698.
 (pdftex.def)             Requested size: 459.5115pt x 142.91354pt.
- [36]
-<pages/developpement/images/module-identite-et-acces.png, id=475, 1104.125pt x 
+ [39 <./pages/developpement/images/usecase/module-6-tableau-de-bord-kpi-et-cart
+ographie.png>]
+<pages/developpement/images/module-identite-et-acces.png, id=495, 1104.125pt x 
 799.98875pt>
 File: pages/developpement/images/module-identite-et-acces.png Graphic file (typ
 e png)
 <use pages/developpement/images/module-identite-et-acces.png>
 Package pdftex.def Info: pages/developpement/images/module-identite-et-acces.pn
-g  used on input line 816.
+g  used on input line 710.
 (pdftex.def)             Requested size: 431.97168pt x 312.98311pt.
- [37 <./pages/developpement/images/vue-d-ensemble-des-modules.png>]
-<pages/developpement/images/module-organisations.png, id=482, 1197.47375pt x 62
+ [40 <./pages/developpement/images/vue-d-ensemble-des-modules.png>]
+<pages/developpement/images/module-organisations.png, id=502, 1197.47375pt x 62
 8.3475pt>
 File: pages/developpement/images/module-organisations.png Graphic file (type pn
 g)
 <use pages/developpement/images/module-organisations.png>
 Package pdftex.def Info: pages/developpement/images/module-organisations.png  u
-sed on input line 828.
+sed on input line 722.
 (pdftex.def)             Requested size: 459.50311pt x 241.11395pt.
- [38 <./pages/developpement/images/module-identite-et-acces.png>]
-<pages/developpement/images/module-abonnements.png, id=489, 956.57375pt x 750.8
+ [41 <./pages/developpement/images/module-identite-et-acces.png>]
+<pages/developpement/images/module-abonnements.png, id=509, 956.57375pt x 750.8
 05pt>
 File: pages/developpement/images/module-abonnements.png Graphic file (type png)
 
 <use pages/developpement/images/module-abonnements.png>
 Package pdftex.def Info: pages/developpement/images/module-abonnements.png  use
-d on input line 840.
+d on input line 734.
 (pdftex.def)             Requested size: 398.76602pt x 312.9874pt.
- [39 <./pages/developpement/images/module-organisations.png>]
-<pages/developpement/images/module-produits-lots-et-codes-qr.png, id=496, 713.6
+ [42 <./pages/developpement/images/module-organisations.png>]
+<pages/developpement/images/module-produits-lots-et-codes-qr.png, id=517, 713.6
 6624pt x 1351.0475pt>
 File: pages/developpement/images/module-produits-lots-et-codes-qr.png Graphic f
 ile (type png)
 <use pages/developpement/images/module-produits-lots-et-codes-qr.png>
 Package pdftex.def Info: pages/developpement/images/module-produits-lots-et-cod
-es-qr.png  used on input line 852.
+es-qr.png  used on input line 746.
 (pdftex.def)             Requested size: 165.32675pt x 312.98146pt.
- [40 <./pages/developpement/images/module-abonnements.png>]
+ [43 <./pages/developpement/images/module-abonnements.png>]
 <pages/developpement/images/module-entrepots-et-controle-d-inventaire.png, id=5
-03, 1326.9575pt x 1154.3125pt>
+24, 1326.9575pt x 1154.3125pt>
 File: pages/developpement/images/module-entrepots-et-controle-d-inventaire.png 
 Graphic file (type png)
 <use pages/developpement/images/module-entrepots-et-controle-d-inventaire.png>
 Package pdftex.def Info: pages/developpement/images/module-entrepots-et-control
-e-d-inventaire.png  used on input line 864.
+e-d-inventaire.png  used on input line 758.
 (pdftex.def)             Requested size: 359.78165pt x 312.97192pt.
- [41 <./pages/developpement/images/module-produits-lots-et-codes-qr.png>]
-<pages/developpement/images/module-commandes-et-expeditions.png, id=510, 834.11
+[44 <./pages/developpement/images/module-produits-lots-et-codes-qr.png>]
+<pages/developpement/images/module-commandes-et-expeditions.png, id=531, 834.11
 626pt x 816.04875pt>
 File: pages/developpement/images/module-commandes-et-expeditions.png Graphic fi
 le (type png)
 <use pages/developpement/images/module-commandes-et-expeditions.png>
 Package pdftex.def Info: pages/developpement/images/module-commandes-et-expedit
-ions.png  used on input line 876.
+ions.png  used on input line 770.
 (pdftex.def)             Requested size: 319.90755pt x 312.97813pt.
- [42 <./pages/developpement/images/module-entrepots-et-controle-d-inventaire.pn
-g>]
-<pages/developpement/images/module-transferts-entre-entrepots.png, id=518, 456.
+
+[45 <./pages/developpement/images/module-entrepots-et-controle-d-inventaire.png
+>]
+<pages/developpement/images/module-transferts-entre-entrepots.png, id=538, 456.
 70625pt x 841.1425pt>
 File: pages/developpement/images/module-transferts-entre-entrepots.png Graphic 
 file (type png)
 <use pages/developpement/images/module-transferts-entre-entrepots.png>
 Package pdftex.def Info: pages/developpement/images/module-transferts-entre-ent
-repots.png  used on input line 888.
+repots.png  used on input line 782.
 (pdftex.def)             Requested size: 169.93338pt x 312.97623pt.
- [43 <./pages/developpement/images/module-commandes-et-expeditions.png>]
+ [46 <./pages/developpement/images/module-commandes-et-expeditions.png>]
 <pages/developpement/images/module-distribution-beneficiaires-et-projets.png, i
-d=525, 1540.75626pt x 1252.68pt>
+d=545, 1540.75626pt x 1252.68pt>
 File: pages/developpement/images/module-distribution-beneficiaires-et-projets.p
 ng Graphic file (type png)
 <use pages/developpement/images/module-distribution-beneficiaires-et-projets.pn
 g>
 Package pdftex.def Info: pages/developpement/images/module-distribution-benefic
-iaires-et-projets.png  used on input line 900.
+iaires-et-projets.png  used on input line 794.
 (pdftex.def)             Requested size: 384.95302pt x 312.97809pt.
- [44 <./pages/developpement/images/module-transferts-entre-entrepots.png>]
-<pages/developpement/images/module-alertes-et-anomalies.png, id=532, 1737.49126
+
+[47 <./pages/developpement/images/module-transferts-entre-entrepots.png>]
+<pages/developpement/images/module-alertes-et-anomalies.png, id=552, 1737.49126
 pt x 592.2125pt>
 File: pages/developpement/images/module-alertes-et-anomalies.png Graphic file (
 type png)
 <use pages/developpement/images/module-alertes-et-anomalies.png>
 Package pdftex.def Info: pages/developpement/images/module-alertes-et-anomalies
-.png  used on input line 912.
+.png  used on input line 806.
 (pdftex.def)             Requested size: 459.50508pt x 156.61928pt.
- [45 <./pages/developpement/images/module-distribution-beneficiaires-et-projets
-.png> <./pages/developpement/images/module-alertes-et-anomalies.png>]
-<pages/developpement/images/module-audit.png, id=541, 192.72pt x 388.45125pt>
+
+[48 <./pages/developpement/images/module-distribution-beneficiaires-et-projets.
+png> <./pages/developpement/images/module-alertes-et-anomalies.png>]
+<pages/developpement/images/module-audit.png, id=562, 192.72pt x 388.45125pt>
 File: pages/developpement/images/module-audit.png Graphic file (type png)
 <use pages/developpement/images/module-audit.png>
 Package pdftex.def Info: pages/developpement/images/module-audit.png  used on i
-nput line 924.
+nput line 818.
 (pdftex.def)             Requested size: 155.28188pt x 312.99007pt.
 <pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png, id=
-542, 940.51375pt x 609.27625pt>
+563, 940.51375pt x 609.27625pt>
 File: pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png
  Graphic file (type png)
 <use pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png>
 
 Package pdftex.def Info: pages/developpement/images/module-ventes-retours-et-re
-buts-conceptuel.png  used on input line 936.
+buts-conceptuel.png  used on input line 830.
 (pdftex.def)             Requested size: 459.50677pt x 297.67407pt.
- [46 <./pages/developpement/images/module-audit.png>]
+ [49 <./pages/developpement/images/module-audit.png>]
 <pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.png, i
-d=549, 682.55pt x 726.715pt>
+d=570, 682.55pt x 726.715pt>
 File: pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.p
 ng Graphic file (type png)
 <use pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.pn
 g>
 Package pdftex.def Info: pages/developpement/images/module-garanties-et-suivi-d
--usage-conceptuel.png  used on input line 948.
+-usage-conceptuel.png  used on input line 842.
 (pdftex.def)             Requested size: 293.95944pt x 312.98035pt.
- [47 <./pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.p
+ [50 <./pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.p
 ng>]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 9}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.958 ...e validation et de gestion des anomalies}
-                                                   [48 <./pages/developpement/i
-mages/module-garanties-et-suivi-d-usage-conceptuel.png>] [49] [50]
+l.852 ...e validation et de gestion des anomalies}
+                                                   [51 <./pages/developpement/i
+mages/module-garanties-et-suivi-d-usage-conceptuel.png>] [52] [53]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1078 ...rÃ©sentation des outils et technologies}
+l.972 ...prÃ©sentation des outils et technologies}
                                                   
-Underfull \hbox (badness 10000) in paragraph at lines 1089--1089
+Underfull \hbox (badness 10000) in paragraph at lines 983--983
 []|\T1/cmr/m/n/12 Dolibarr (API
  []
 
 
-Underfull \hbox (badness 1728) in paragraph at lines 1091--1091
+Underfull \hbox (badness 1728) in paragraph at lines 985--985
 []|\T1/cmr/m/n/12 Node.js (Ex-press /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1099--1099
+Underfull \hbox (badness 10000) in paragraph at lines 993--993
 []|\T1/cmr/m/n/12 React Na-tive (ou
  []
 
 
-Underfull \hbox (badness 3396) in paragraph at lines 1099--1100
+Underfull \hbox (badness 3396) in paragraph at lines 993--994
 []|\T1/cmr/m/n/12 Interfaces Res-pon-sable Stock et Agent
  []
 
-[51]
+[54]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 2}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1117 ...l'application et architecture technique}
+l.1011 ...l'application et architecture technique}
                                                   
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 3}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1157 ...ction{Catalogue et conformitÃ© produits}
+l.1051 ...ction{Catalogue et conformitÃ© produits}
                                                   
-Overfull \hbox (42.43544pt too wide) in paragraph at lines 1162--1165
+Overfull \hbox (42.43544pt too wide) in paragraph at lines 1056--1059
 \T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Créa-tion des tables \T
 1/cmtt/m/n/12 LotImport \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 id \T1/cmr/m/n/12 UUID,
  \T1/cmtt/m/n/12 nom_fichier\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 empreinte_fichier
  []
 
 
-Overfull \hbox (101.54735pt too wide) in paragraph at lines 1162--1165
+Overfull \hbox (101.54735pt too wide) in paragraph at lines 1056--1059
 \T1/cmr/m/n/12 SHA-256, \T1/cmtt/m/n/12 nombre_lignes\T1/cmr/m/n/12 , \T1/cmtt/
 m/n/12 statut\T1/cmr/m/n/12 ), \T1/cmtt/m/n/12 LotProduit \T1/cmr/m/n/12 (\T1/c
 mtt/m/n/12 code_lot\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 id_entreprise_ref\T1/cmr/m/
@@ -2124,7 +2184,7 @@ n/12 , \T1/cmtt/m/n/12 signature_caracteristiques\T1/cmr/m/n/12 )
  []
 
 
-Underfull \hbox (badness 1424) in paragraph at lines 1162--1165
+Underfull \hbox (badness 1424) in paragraph at lines 1056--1059
 \T1/cmr/m/n/12 et \T1/cmtt/m/n/12 Produit \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 numer
 o_serie \T1/cmr/m/n/12 unique, \T1/cmtt/m/n/12 reference_lot\T1/cmr/m/n/12 , \T
 1/cmtt/m/n/12 categorie\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 modele\T1/cmr/m/n/12 , 
@@ -2132,7 +2192,7 @@ o_serie \T1/cmr/m/n/12 unique, \T1/cmtt/m/n/12 reference_lot\T1/cmr/m/n/12 , \T
  []
 
 
-Underfull \hbox (badness 5417) in paragraph at lines 1162--1165
+Underfull \hbox (badness 5417) in paragraph at lines 1056--1059
 \T1/cmtt/m/n/12 materiau\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 prix_indicatif\T1/cmr/
 m/n/12 , \T1/cmtt/m/n/12 masse\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 rendement\T1/cmr
 /m/n/12 , \T1/cmtt/m/n/12 economie_combustible\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 
@@ -2140,46 +2200,46 @@ dimensions\T1/cmr/m/n/12 ,
  []
 
 
-Underfull \hbox (badness 1152) in paragraph at lines 1162--1165
+Underfull \hbox (badness 1152) in paragraph at lines 1056--1059
 \T1/cmtt/m/n/12 statut_conformite\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 statut_stock\
 T1/cmr/m/n/12 , \T1/cmtt/m/n/12 unites_en_transit\T1/cmr/m/n/12 ), avec clés ét
 ran-gères \T1/cmtt/m/n/12 1->* \T1/cmr/m/n/12 et
  []
 
-[52]
-Overfull \hbox (77.86852pt too wide) in paragraph at lines 1177--1180
+[55]
+Overfull \hbox (77.86852pt too wide) in paragraph at lines 1071--1074
 \T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Gé-né-ra-teur au for-ma
 t ins-ti-tu-tion-nel \T1/cmtt/m/n/12 PHS-{ANNEE}-{CODE_ENTREPRISE}-{SEQ_NUM}\T1
 /cmr/m/n/12 ,
  []
 
 
-Underfull \hbox (badness 1107) in paragraph at lines 1177--1180
+Underfull \hbox (badness 1107) in paragraph at lines 1071--1074
 \T1/cmr/m/n/12 cal-cul de si-gna-ture tech-nique (ca-té-go-rie, mo-dèle, com-bu
 s-tible, di-men-sions) et mé-thode
  []
 
-[53]
+[56]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 4}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1195 ...ection{Gestion des stocks et mouvements}
-                                                   [54]
-Overfull \hbox (4.26317pt too wide) in paragraph at lines 1220--1223
+l.1089 ...ection{Gestion des stocks et mouvements}
+                                                   [57]
+Overfull \hbox (4.26317pt too wide) in paragraph at lines 1114--1117
 \T1/cmr/m/n/12 GPS vs en-tre-pôt), for-mu-laire de conclu-sion et end-point \T1
 /cmtt/m/n/12 POST /api/v1/inventory/:id/resolve
  []
 
 
-Overfull \hbox (76.78123pt too wide) in paragraph at lines 1225--1228
+Overfull \hbox (76.78123pt too wide) in paragraph at lines 1119--1122
 \T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Créa-tion de la table \
 T1/cmtt/m/n/12 Transfert \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 entrepot_source_id\T1/
 cmr/m/n/12 , \T1/cmtt/m/n/12 entrepot_destination_id\T1/cmr/m/n/12 ,
  []
 
 
-Overfull \hbox (44.83585pt too wide) in paragraph at lines 1225--1228
+Overfull \hbox (44.83585pt too wide) in paragraph at lines 1119--1122
 \T1/cmtt/m/n/12 statut \T1/cmr/m/n/12 : \T1/cmtt/m/n/12 initie\T1/cmr/m/n/12 , 
 \T1/cmtt/m/n/12 en_transit\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 reception_brouillon\
 T1/cmr/m/n/12 , \T1/cmtt/m/n/12 valide\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 bloque\T
@@ -2187,24 +2247,24 @@ T1/cmr/m/n/12 , \T1/cmtt/m/n/12 valide\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 bloque\T
 e_expediee\T1/cmr/m/n/12 ,
  []
 
-[55] [56]
+[58] [59]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 5}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1263 \subsection{Identification et QR codes}
+l.1157 \subsection{Identification et QR codes}
                                               
 LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <12> not available
-(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 1272.
- [57]
-Overfull \hbox (0.13892pt too wide) in paragraph at lines 1278--1281
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 1166.
+ [60]
+Overfull \hbox (0.13892pt too wide) in paragraph at lines 1172--1175
 \T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 Classe \T1/cmtt/m/n/12 
 FicheProduitDolibarr \T1/cmr/m/n/12 et mé-thode \T1/cmtt/m/n/12 envoyerFichePro
 duit()
  []
 
-[58]
-Underfull \hbox (badness 2653) in paragraph at lines 1313--1316
+[61]
+Underfull \hbox (badness 2653) in paragraph at lines 1207--1210
 \T1/cmr/bx/n/12 Réalisation tech-nique : \T1/cmr/m/n/12 End-point \T1/cmtt/m/n/
 12 GET /api/v1/products/search?q={query}\T1/cmr/m/n/12 , barre
  []
@@ -2214,97 +2274,97 @@ pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 6}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1321 ...es, affectation et distribution terrain}
-                                                   [59]
-Underfull \hbox (badness 2035) in paragraph at lines 1327--1328
+l.1215 ...es, affectation et distribution terrain}
+                                                   [62]
+Underfull \hbox (badness 2035) in paragraph at lines 1221--1222
 []\T1/cmr/bx/n/12 Tâche 2.1 -- Mo-dé-li-sa-tion Com-mande et Ex-pé-di-tion : \T
 1/cmr/m/n/12 tables \T1/cmtt/m/n/12 Commande
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1327--1328
+Underfull \hbox (badness 10000) in paragraph at lines 1221--1222
 \T1/cmr/m/n/12 (sta-tuts \T1/cmtt/m/n/12 1 = Validée\T1/cmr/m/n/12 , \T1/cmtt/m
 /n/12 2 = Expédition en cours\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 3 = Délivrée\T1/c
 mr/m/n/12 ), \T1/cmtt/m/n/12 Expedition
  []
 
 
-Overfull \hbox (72.72374pt too wide) in paragraph at lines 1328--1329
+Overfull \hbox (72.72374pt too wide) in paragraph at lines 1222--1223
 []\T1/cmr/bx/n/12 Tâche 2.2 -- Connec-teur Do-li-barr com-mande va-li-dée : \T1
 /cmr/m/n/12 mé-thode \T1/cmtt/m/n/12 enregistrerCommandeValidee()
  []
 
 
-Overfull \hbox (22.7096pt too wide) in paragraph at lines 1329--1330
+Overfull \hbox (22.7096pt too wide) in paragraph at lines 1223--1224
 []\T1/cmr/bx/n/12 Tâche 2.3 -- In-ter-face Web Su-per-ad-min Com-mande : \T1/cm
 r/m/n/12 page \T1/cmtt/m/n/12 OrdersManagementPage.tsx
  []
 
 
-Underfull \hbox (badness 1735) in paragraph at lines 1329--1330
+Underfull \hbox (badness 1735) in paragraph at lines 1223--1224
 \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 /admin/commandes\T1/cmr/m/n/12 ) avec ca-nal \T
 1/cmtt/m/n/12 commande\T1/cmr/m/n/12 , ré-ca-pi-tu-la-tif des uni-tés ré-ser-vé
 es, ex-
  []
 
 
-Overfull \hbox (1.71788pt too wide) in paragraph at lines 1329--1330
+Overfull \hbox (1.71788pt too wide) in paragraph at lines 1223--1224
 \T1/cmr/m/n/12 port/impression du bon de com-mande et ap-pel \T1/cmtt/m/n/12 PO
 ST /api/v1/commandes/synchroniser\T1/cmr/m/n/12 . 
  []
 
 
-Overfull \hbox (118.86815pt too wide) in paragraph at lines 1330--1331
+Overfull \hbox (118.86815pt too wide) in paragraph at lines 1224--1225
 []\T1/cmr/bx/n/12 Tâche 2.4 -- Mo-bile Dé-but d'ex-pé-di-tion (Agent PHAOS) : \
 T1/cmr/m/n/12 écran \T1/cmtt/m/n/12 CommandeExpeditionDepartScreen.tsx
  []
 
 
-Underfull \hbox (badness 1442) in paragraph at lines 1330--1331
+Underfull \hbox (badness 1442) in paragraph at lines 1224--1225
 \T1/cmr/m/n/12 ré-servé au pro-fil \T1/cmtt/m/n/12 PHAOS\T1/cmr/m/n/12 , im-po-
 sant pho-tos du char-ge-ment et GPS cer-ti-fié (\T1/cmtt/m/n/12 POST
  []
 
 
-Underfull \hbox (badness 1424) in paragraph at lines 1332--1333
+Underfull \hbox (badness 1424) in paragraph at lines 1226--1227
 []\T1/cmr/bx/n/12 Tâche 2.6 -- Mo-bile Dé-cla-ra-tion de li-vrai-son (Agent PHA
 OS) : \T1/cmr/m/n/12 écran
  []
 
 
-Overfull \hbox (89.3626pt too wide) in paragraph at lines 1334--1335
+Overfull \hbox (89.3626pt too wide) in paragraph at lines 1228--1229
 []\T1/cmr/bx/n/12 Tâche 2.8 -- In-ter-face Web rap-pro-che-ment BL vs Brouillon
  : \T1/cmr/m/n/12 page \T1/cmtt/m/n/12 OrdersReconciliationPage.tsx
  []
 
 
-Overfull \hbox (97.09322pt too wide) in paragraph at lines 1334--1335
+Overfull \hbox (97.09322pt too wide) in paragraph at lines 1228--1229
 \T1/cmr/m/n/12 com-pa-rant BL Do-li-barr et brouillon PHAOS ; le clic sur \T1/c
 mr/m/it/12 Va-li-der \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 POST /api/v1/expeditions/:
 id/valider\T1/cmr/m/n/12 )
  []
 
 
-Overfull \hbox (67.0473pt too wide) in paragraph at lines 1335--1336
+Overfull \hbox (67.0473pt too wide) in paragraph at lines 1229--1230
 []\T1/cmr/bx/n/12 Tâche 2.9 -- Dé-tec-tion des écarts et alerte : \T1/cmr/m/n/1
 2 end-point \T1/cmtt/m/n/12 POST /api/v1/expeditions/:id/anomalie
  []
 
 
-Overfull \hbox (105.03244pt too wide) in paragraph at lines 1336--1337
+Overfull \hbox (105.03244pt too wide) in paragraph at lines 1230--1231
 []\T1/cmr/bx/n/12 Tâche 2.10 -- Ar-bi-trage Su-per-ad-min (Trai-ter ou Blo-quer
 ) : \T1/cmtt/m/n/12 POST /api/v1/expeditions/:id/traiter
  []
 
 
-Overfull \hbox (35.27768pt too wide) in paragraph at lines 1336--1337
+Overfull \hbox (35.27768pt too wide) in paragraph at lines 1230--1231
 \T1/cmr/m/n/12 (ré-gu-la-ri-sa-tion stock Do-li-barr et clô-ture \T1/cmtt/m/n/1
 2 resolue\T1/cmr/m/n/12 ) ou \T1/cmtt/m/n/12 POST /api/v1/expeditions/:id/bloqu
 er
  []
 
-[60]
-Overfull \hbox (10.07094pt too wide) in paragraph at lines 1342--1343
+[63]
+Overfull \hbox (10.07094pt too wide) in paragraph at lines 1236--1237
 []\T1/cmr/bx/n/12 Tâche 3.2 -- For-mu-laire Mo-bile Vente (Re-ven-deur) : \T1/c
 mr/m/n/12 écran \T1/cmtt/m/n/12 VenteTerrainScreen.tsx
  []
@@ -2314,58 +2374,58 @@ pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 7}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1361 ...tion{Localisation et historique complet}
-                                                   [61]
+l.1255 ...tion{Localisation et historique complet}
+                                                   [64]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 8}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1389 \subsection{Garantie, SAV et incidents}
+l.1283 \subsection{Garantie, SAV et incidents}
                                               
-Overfull \hbox (5.14465pt too wide) in paragraph at lines 1391--1392
+Overfull \hbox (5.14465pt too wide) in paragraph at lines 1285--1286
 []\T1/cmr/m/n/12 Ce pôle re-groupe l'en-semble du cycle après-vente : ges-tion 
 des re-tours en stock (\T1/cmr/m/it/12 001_tasks.md,
  []
 
-[62]
-Overfull \hbox (34.17477pt too wide) in paragraph at lines 1397--1398
+[65]
+Overfull \hbox (34.17477pt too wide) in paragraph at lines 1291--1292
 []\T1/cmr/bx/n/12 Tâche 4.3 -- Re-cal-cul de stock et re-mise en ser-vice : \T1
 /cmr/m/n/12 end-point \T1/cmtt/m/n/12 POST /api/v1/sav/retours
  []
 
 
-Overfull \hbox (5.50984pt too wide) in paragraph at lines 1402--1403
+Overfull \hbox (5.50984pt too wide) in paragraph at lines 1296--1297
 \T1/cmtt/m/n/12 origine_mouvement\T1/cmr/m/n/12 , \T1/cmtt/m/n/12 motif \T1/cmr
 /m/n/12 tech-nique obli-ga-toire, GPS, \T1/cmtt/m/n/12 entrepot_id\T1/cmr/m/n/1
 2 ) liée à \T1/cmtt/m/n/12 PiecePreuve\T1/cmr/m/n/12 . 
  []
 
 
-Overfull \hbox (51.72882pt too wide) in paragraph at lines 1410--1411
+Overfull \hbox (51.72882pt too wide) in paragraph at lines 1304--1305
 []\T1/cmr/bx/n/12 Tâche 6.2 -- Dé-clen-che-ment au-to-ma-tique à la re-mise : \
 T1/cmr/m/n/12 lis-te-ners \T1/cmtt/m/n/12 @OnEvent('vente.validee')
  []
 
 
-Overfull \hbox (19.03426pt too wide) in paragraph at lines 1411--1412
+Overfull \hbox (19.03426pt too wide) in paragraph at lines 1305--1306
 []\T1/cmr/bx/n/12 Tâche 6.3 -- In-ter-face Web sec-tion GA-RAN-TIE : \T1/cmr/m/
 n/12 page \T1/cmtt/m/n/12 WarrantySupervisionPage.tsx
  []
 
-[63]
-Overfull \hbox (17.46504pt too wide) in paragraph at lines 1414--1415
+[66]
+Overfull \hbox (17.46504pt too wide) in paragraph at lines 1308--1309
 []\T1/cmr/bx/n/12 Tâche 6.6 -- Mo-teur ba-ckend Suivi d'usage : \T1/cmr/m/n/12 
 end-point \T1/cmtt/m/n/12 POST /api/v1/sav/suivi-usage
  []
 
 
-Underfull \hbox (badness 1484) in paragraph at lines 1415--1416
+Underfull \hbox (badness 1484) in paragraph at lines 1309--1310
 []\T1/cmr/bx/n/12 Tâche 6.7 -- Ar-bi-trage SAV Su-per-ad-min (*Re-tour vs *Re-b
 ut) : \T1/cmr/m/n/12 page
  []
 
 
-Underfull \hbox (badness 1303) in paragraph at lines 1415--1416
+Underfull \hbox (badness 1303) in paragraph at lines 1309--1310
 \T1/cmtt/m/n/12 SavArbitrationPage.tsx \T1/cmr/m/n/12 (\T1/cmtt/m/n/12 /admin/s
 av/arbitrage\T1/cmr/m/n/12 ) per-met-tant au Su-per-ad-min de
  []
@@ -2375,263 +2435,262 @@ pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 9}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1422 ...estion des accÃ¨s et interopÃ©rabilitÃ©}
+l.1316 ...estion des accÃ¨s et interopÃ©rabilitÃ©}
                                                   
-Overfull \hbox (42.2145pt too wide) in paragraph at lines 1430--1431
+Overfull \hbox (42.2145pt too wide) in paragraph at lines 1324--1325
 []\T1/cmr/bx/n/12 Tâche 1.3 -- Gé-né-ra-tion de mots de passe et ha-chage bcryp
 t : \T1/cmtt/m/n/12 PasswordGeneratorService
  []
 
-[64]
-Overfull \hbox (38.81851pt too wide) in paragraph at lines 1440--1441
+[67]
+Overfull \hbox (38.81851pt too wide) in paragraph at lines 1334--1335
 \T1/cmr/m/n/12 points Su-per-ad-min \T1/cmtt/m/n/12 GET /api/v1/abonnements \T1
 /cmr/m/n/12 et \T1/cmtt/m/n/12 POST /api/v1/abonnements/:id/reactiver\T1/cmr/m/
 n/12 . 
  []
 
-[65]
+[68]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1462 ...iques, fonctionnels et organisationnels}
+l.1356 ...iques, fonctionnels et organisationnels}
                                                   
-Underfull \hbox (badness 10000) in paragraph at lines 1468--1468
+Underfull \hbox (badness 10000) in paragraph at lines 1362--1362
 []|\T1/cmr/bx/n/12 Impact /
  []
 
 
-Overfull \hbox (1.63469pt too wide) in alignment at lines 1466--1470
+Overfull \hbox (1.63469pt too wide) in alignment at lines 1360--1364
  [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1472--1472
+Underfull \hbox (badness 10000) in paragraph at lines 1366--1366
 []|\T1/cmr/bx/n/12 Impact /
  []
 
 
-Overfull \hbox (1.63469pt too wide) in alignment at lines 1470--1474
+Overfull \hbox (1.63469pt too wide) in alignment at lines 1364--1368
  [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 4403) in paragraph at lines 1475--1475
+Underfull \hbox (badness 4403) in paragraph at lines 1369--1369
 []|\T1/cmr/m/n/12 Indisponibilité ou la-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1475--1475
+Underfull \hbox (badness 10000) in paragraph at lines 1369--1369
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 3354) in paragraph at lines 1475--1476
+Underfull \hbox (badness 3354) in paragraph at lines 1369--1370
 []|\T1/cmr/m/n/12 Timeouts maî-tri-sés, re-lances (\T1/cmr/m/it/12 re-try\T1/cm
 r/m/n/12 )
  []
 
 
-Underfull \hbox (badness 3396) in paragraph at lines 1477--1477
+Underfull \hbox (badness 3396) in paragraph at lines 1371--1371
 []|\T1/cmr/m/n/12 Échec ou im-pré-ci-sion
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1477--1477
+Underfull \hbox (badness 10000) in paragraph at lines 1371--1371
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 2990) in paragraph at lines 1479--1479
+Underfull \hbox (badness 2990) in paragraph at lines 1373--1373
 []|\T1/cmr/m/n/12 Fuite de don-nées ou
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1479--1479
+Underfull \hbox (badness 10000) in paragraph at lines 1373--1373
 []|\T1/cmr/m/n/12 Critique /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1481--1481
+Underfull \hbox (badness 10000) in paragraph at lines 1375--1375
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1481--1482
+Underfull \hbox (badness 10000) in paragraph at lines 1375--1376
 []|\T1/cmr/m/n/12 Indexation des co-lonnes cri-tiques
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1483
+Underfull \hbox (badness 10000) in paragraph at lines 1377--1377
 []|\T1/cmr/m/n/12 Mélange des don-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1483
+Underfull \hbox (badness 10000) in paragraph at lines 1377--1377
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 1975) in paragraph at lines 1483--1484
+Underfull \hbox (badness 1975) in paragraph at lines 1377--1378
 \T1/cmr/m/n/12 ter-rain ex-clu-si-ve-ment dans PHAOS ;
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1485--1485
+Underfull \hbox (badness 10000) in paragraph at lines 1379--1379
 []|\T1/cmr/m/n/12 Double comp-ta-bi-li-sa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1485--1485
+Underfull \hbox (badness 10000) in paragraph at lines 1379--1379
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1487--1487
+Underfull \hbox (badness 10000) in paragraph at lines 1381--1381
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+Underfull \hbox (badness 10000) in paragraph at lines 1383--1383
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 3977) in paragraph at lines 1491--1491
+Underfull \hbox (badness 3977) in paragraph at lines 1385--1385
 []|\T1/cmr/m/n/12 Erreurs de sai-sie ou
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1491--1491
+Underfull \hbox (badness 10000) in paragraph at lines 1385--1385
 \T1/cmr/m/n/12 preuves man-quantes
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1491--1491
+Underfull \hbox (badness 10000) in paragraph at lines 1385--1385
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1491--1492
+Underfull \hbox (badness 10000) in paragraph at lines 1385--1386
 []|\T1/cmr/m/n/12 Champs obli-ga-toires, cap-ture
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1491--1492
+Underfull \hbox (badness 10000) in paragraph at lines 1385--1386
 \T1/cmr/m/n/12 photo/GPS im-po-sée, listes dé-rou-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1493--1493
+Underfull \hbox (badness 10000) in paragraph at lines 1387--1387
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1495--1495
+Underfull \hbox (badness 10000) in paragraph at lines 1389--1389
 []|\T1/cmr/m/n/12 Ambiguïté liée au
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1495--1495
+Underfull \hbox (badness 10000) in paragraph at lines 1389--1389
 []|\T1/cmr/m/n/12 Élevé /
  []
 
 
-Underfull \hbox (badness 1668) in paragraph at lines 1497--1497
+Underfull \hbox (badness 1668) in paragraph at lines 1391--1391
 []|\T1/cmr/m/n/12 Goulot d'étran-gle-ment
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1497--1497
+Underfull \hbox (badness 10000) in paragraph at lines 1391--1391
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 3690) in paragraph at lines 1497--1498
+Underfull \hbox (badness 3690) in paragraph at lines 1391--1392
 []|\T1/cmr/m/n/12 Alertes prio-ri-sées par code cou-leur
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1499--1499
+Underfull \hbox (badness 10000) in paragraph at lines 1393--1393
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1501--1501
+Underfull \hbox (badness 10000) in paragraph at lines 1395--1395
 []|\T1/cmr/m/n/12 Moyen /
  []
 
 
-Underfull \hbox (badness 1314) in paragraph at lines 1501--1502
+Underfull \hbox (badness 1314) in paragraph at lines 1395--1396
 []|\T1/cmr/m/n/12 Documentation des fron-tières et ali-
  []
 
 
-Overfull \hbox (1.63469pt too wide) in alignment at lines 1474--1504
+Overfull \hbox (1.63469pt too wide) in alignment at lines 1368--1398
  [] [] [] [] 
  []
 
-pages/developpement/developpement.tex:1504: ignored error: Infinite glue shrink
-age found in box being split [66]
+ignored error: Infinite glue shrinkage found in box being split [69]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 2}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1510 ... estimation des ressources nÃ©cessaires}
+l.1404 ... estimation des ressources nÃ©cessaires}
                                                   
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 3}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1518 ...ction{Limites de la solution rÃ©alisÃ©e}
+l.1412 ...ction{Limites de la solution rÃ©alisÃ©e}
                                                   
-Underfull \hbox (badness 1264) in paragraph at lines 1529--1529
+Underfull \hbox (badness 1264) in paragraph at lines 1423--1423
 \T1/cmr/m/n/12 ti-vité et aux API ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1531--1531
+Underfull \hbox (badness 10000) in paragraph at lines 1425--1425
 []|\T1/cmr/m/n/12 Séparation stricte
  []
 
 
-Underfull \hbox (badness 1946) in paragraph at lines 1533--1534
+Underfull \hbox (badness 1946) in paragraph at lines 1427--1428
 \T1/cmr/m/it/12 Piste : \T1/cmr/m/n/12 du-rées confi-gu-rables par contrat,
  []
 
 
-Overfull \hbox (12.08066pt too wide) in paragraph at lines 1537--1537
+Overfull \hbox (12.08066pt too wide) in paragraph at lines 1431--1431
 []|\T1/cmr/m/n/12 Organisationnelle| 
  []
 
-[67]
+[70]
 pdfTeX warning (ext4): destination with the same identifier (name{subsection.0.
 4}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1549 ...olution et amÃ©liorations envisageables}
+l.1443 ...olution et amÃ©liorations envisageables}
                                                   
-Underfull \hbox (badness 1895) in paragraph at lines 1557--1558
+Underfull \hbox (badness 1895) in paragraph at lines 1451--1452
 []\T1/cmr/m/it/12 File d'at-tente hors ligne et re-prise sur er-reur : \T1/cmr/
 m/n/12 suivi d'état (\T1/cmtt/m/n/12 en attente\T1/cmr/m/n/12 ,
  []
 
-[68] [69]) (main.aux)
+[71] [72]) (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 93AF81C4057B472E7737358E34511509;12888.
+(rerunfilecheck)             Checksum: E63DF55D0CC06D583019CCF580A1281B;12192.
  ) 
 Here is how much of TeX's memory you used:
- 33472 strings out of 467870
- 671447 string characters out of 5430855
- 1127856 words of memory out of 5000000
- 61598 multiletter control sequences out of 15000+600000
+ 33380 strings out of 467870
+ 674493 string characters out of 5430855
+ 1127853 words of memory out of 5000000
+ 61497 multiletter control sequences out of 15000+600000
  643844 words of font info for 73 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 86i,12n,131p,998b,1505s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 86i,12n,131p,1012b,1505s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ec
 tt0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
 pi600\ecrm0600.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
@@ -2655,9 +2714,9 @@ ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><E:/installs
 /miktex/fonts/type1/public/amsfonts/cm/cmmi12.pfb><E:/installs/miktex/fonts/typ
 e1/public/amsfonts/cm/cmr12.pfb><E:/installs/miktex/fonts/type1/public/amsfonts
 /cm/cmsy10.pfb><E:/installs/miktex/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
-Output written on main.pdf (70 pages, 1561564 bytes).
+Output written on main.pdf (73 pages, 2179754 bytes).
 PDF statistics:
- 1541 PDF objects out of 1728 (max. 8388607)
- 199 named destinations out of 1000 (max. 500000)
- 624 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1558 PDF objects out of 1728 (max. 8388607)
+ 210 named destinations out of 1000 (max. 500000)
+ 629 words of extra memory for PDF output out of 10000 (max. 10000000)
 
