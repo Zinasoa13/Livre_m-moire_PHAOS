@@ -61,25 +61,7 @@ Le modèle opérationnel de PHAOS TRACE repose sur une séparation claire des re
 
 Cette architecture multi-entreprises et multi-modules garantit une gestion décentralisée et un cloisonnement strict des données par organisation. Par exemple, le traitement physique du SAV est assuré par l'entreprise, tandis que PHAOS TRACE permet de l'enregistrer, de le suivre et de le visualiser.
 
-\subsubsection*{2. Architecture modulaire COOKTRACE}
-
-La plateforme PHAOS TRACE s'articule autour d'un socle commun et du module métier \textbf{COOKTRACE} :
-
-\begin{itemize}[label=\textbullet]
-    \item \textbf{TRACE CORE :} administration, gestion des abonnements, droits d'accès et journal d'audit ;
-    \item \textbf{COOKTRACE :} module dédié à la cuisson propre (\textit{Clean Cooking}), assurant la traçabilité des foyers améliorés et des \textit{Fatana}, le suivi des ventes et des usages.
-\end{itemize}
-
-En particulier, le module \textbf{COOKTRACE} permet de tracer les foyers améliorés selon trois modalités complémentaires aboutissant à une fiche validée avec des données complètes et traçables :
-\begin{enumerate}
-    \item \textbf{QR code :} identifiant unitaire, scan sur terrain, vente et preuve — utilisé pour la vente unitaire de foyers améliorés ou de \textit{Fatana}, l'authentification du produit (lutte contre la fraude), le suivi d'usage chez le bénéficiaire et le contrôle terrain (photos, GPS) ;
-    \item \textbf{Enregistrement manuel :} modèle, lot, quantité, vendeur et bénéficiaire — adapté aux \textit{Fatana} sans QR code, à la gestion de stock par lot, aux distributeurs simples ou aux contextes à faible connectivité ;
-    \item \textbf{Import Excel :} fichier historique, mapping, contrôle et reprise dans CookTrace depuis des registres existants.
-\end{enumerate}
-
-Dans le processus de vente d'un foyer amélioré (\textit{Production $\rightarrow$ Stock $\rightarrow$ Vente / distribution $\rightarrow$ Livraison $\rightarrow$ Vérification $\rightarrow$ Usage suivi}), le scan seul ne prouve pas la vente : il doit obligatoirement être complété par des données contextuelles et des preuves numériques.
-
-\subsubsection*{3. Chaîne de valeur de PHAOS TRACE}
+\subsubsection*{2. Chaîne de valeur de PHAOS TRACE}
 
 La chaîne de valeur de PHAOS TRACE structure le parcours de la donnée depuis l'initialisation des référentiels jusqu'à l'aide à la décision stratégique, en cinq étapes séquentielles illustrées ci-dessous.
 
@@ -115,7 +97,7 @@ La chaîne de valeur de PHAOS TRACE structure le parcours de la donnée depuis l
 
 \textbf{Interprétation générale :} Ce schéma met en évidence la progression continue de la donnée au sein de PHAOS TRACE, depuis son initialisation jusqu'à son exploitation décisionnelle. Les cinq étapes forment une chaîne de valeur fermée : le \textit{référencement} pose le socle d'identité des acteurs et des équipements, l'\textit{enregistrement} capture chaque événement opérationnel, la \textit{vérification} garantit la fiabilité par des preuves numériques (photos, GPS), le \textit{calcul} transforme ces données brutes en indicateurs et alertes, et l'\textit{exploitation} restitue des tableaux de bord et cartographies exploitables. Le socle \textit{TRACE CORE} irrigue directement le module métier \textit{COOKTRACE}, assurant une gouvernance homogène des droits et de l'audit.
 
-\subsubsection*{4. Vision métier}
+\subsubsection*{3. Vision métier}
 
 L'objectif premier des programmes accompagnés est de réduire la déforestation en favorisant l'adoption de solutions durables (telles que les équipements de cuisson propre) auprès d'un plus grand nombre de ménages et de régions. Toutefois, les entreprises et porteurs de projets manquent de visibilité sur l'écoulement réel de leurs produits sur le terrain :
 
@@ -573,7 +555,7 @@ L'architecture générale repose sur une approche \textbf{modulaire, découplée
 
 \subsection{Modélisation des cas d'utilisation}
 
-Les diagrammes de cas d'utilisation suivants modélisent les \textbf{6 modules essentiels} formant la chaîne complète de valeur de PHAOS TRACE : \textit{identifier (QR) $\rightarrow$ stocker / transférer $\rightarrow$ acheminer (commandes / livraisons) $\rightarrow$ céder (ventes / distributions) $\rightarrow$ tracer (consultation / historique) $\rightarrow$ piloter (KPI / carte)}. Dans chaque diagramme, les acteurs humains figurent à gauche, la frontière du système PHAOS TRACE encadre les cas d'utilisation au centre, et les systèmes externes (Dolibarr API) sont positionnés à droite.
+Les diagrammes de cas d'utilisation suivants modélisent les \textbf{4 modules essentiels} du noyau central de PHAOS TRACE formant la chaîne complète de valeur : \textit{identifier (QR) $\rightarrow$ enregistrer les mouvements (logistiques et sortie finale) $\rightarrow$ tracer (consultation / historique) $\rightarrow$ piloter (KPI / carte)}. Dans chaque diagramme, les acteurs humains figurent à gauche, la frontière du système PHAOS TRACE encadre les cas d'utilisation au centre, et Dolibarr API est positionné à droite.
 
 \subsubsection*{1. Module 1 : Génération et activation des QR codes}
 
@@ -581,107 +563,63 @@ Assure l'identification unique de chaque produit : génération, contrôle des d
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/usecase/module-1-generation-et-activation-des-qr-codes.png}
+    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{pages/developpement/images/usecase_v2/module-1-generation-et-activation-des-qr-codes.png}
     \caption{\textit{Cas d'utilisation -- Module 1 : Génération et activation des QR codes}}
 \end{figure}
 
 \textbf{Interprétation générale :} Ce diagramme montre le cycle complet de création et de mise en service des identifiants QR par le Superadmin. La génération et le stockage du QR code déclenchent systématiquement une vérification anti-doublon ; en cas de collision, le QR est bloqué avec émission d'alerte et peut être régénéré unitairement. Lors de l'activation en masse, seule la fiche descriptive du produit (sans QR code) est synchronisée avec Dolibarr API.
 
-\subsubsection*{2. Module 2 : Gestion des stocks, inventaire et transferts entre entrepôts}
+\subsubsection*{2. Module 2 : Enregistrement des mouvements de produit}
 
-Garantit la fiabilité des quantités (entrées, sorties, unités en transit, preuves, géolocalisation) et l'arbitrage des écarts et anomalies avant la mise à jour définitive des stocks. Ce module regroupe l'inventaire initial / contrôle d'inventaire (2.1) et les transferts entre entrepôts (2.2).
+Centralise l'ensemble des flux physiques de produits avec preuves terrain (photos, GPS, horodatage), contrôle des écarts/anomalies, mise à jour des stocks et synchronisation avec Dolibarr. Ce module se décline en deux volets : les mouvements logistiques et de contrôle (2.1) et les mouvements de sortie finale (2.2).
 
-\paragraph{2.1 Inventaire initial et contrôle d'inventaire}
+\paragraph{2.1 Mouvements logistiques et contrôle}
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/usecase/module-2-1-2-inventaire-initial-et-controle-d-inventaire.png}
-    \caption{\textit{Cas d'utilisation -- Module 2 (1/2) : Inventaire initial et contrôle d'inventaire}}
-\end{figure}
-
-\textbf{Interprétation générale :} Ce diagramme illustre la chaîne de validation d'une réception en entrepôt : le Responsable produits / stock effectue le comptage physique, sélectionne l'entrepôt et soumet l'inventaire avec photos et GPS automatiques. Le système contrôle les champs et calcule le score de risque (Vert, Orange ou Rouge), tandis que le Superadmin arbitre les anomalies éventuelles avant la synchronisation du stock entrant avec Dolibarr API.
-
-\paragraph{2.2 Transferts entre entrepôts}
+Regroupe l'inventaire initial / réception, les transferts entre entrepôts ainsi que la gestion, l'expédition et la livraison des commandes.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/usecase/module-2-2-2-transferts-entre-entrepots.png}
-    \caption{\textit{Cas d'utilisation -- Module 2 (2/2) : Transferts entre entrepôts}}
+    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistiques-et-controle-inventaire-transferts-livraison.png}
+    \caption{\textit{Cas d'utilisation -- Module 2 (1/2) : Mouvements logistiques et contrôle}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce diagramme formalise les mouvements inter-dépôts avec suivi des unités en transit et mise en brouillon à la réception. La comparaison entre quantités expédiées et réceptionnées permet au Superadmin soit de valider le transfert (mise à jour des stocks source et destination), soit de traiter l'écart ou de bloquer l'opération.
+\textbf{Interprétation générale :} Ce diagramme unifie l'ensemble des flux logistiques amont et inter-dépôts : réception d'inventaire, transferts entre entrepôts, commandes réservées et livraisons. Chaque opération terrain impose des preuves (photos, GPS) et passe par un contrôle automatique (scoring de risque ou mise en brouillon) permettant au Superadmin de valider la mise à jour des stocks ou d'arbitrer les anomalies avant synchronisation avec Dolibarr API.
 
-\subsubsection*{3. Module 3 : Gestion, expédition et livraison des commandes}
+\paragraph{2.2 Mouvements de sortie finale}
 
-Couvre la récupération / synchronisation des commandes validées depuis Dolibarr, la réservation des produits, l'exécution de l'expédition et de la livraison avec preuves terrain (GPS, photos, horodatage) et l'arbitrage des écarts de livraison.
-
-\paragraph{3.1 Gestion des commandes et réservations}
+Regroupe l'enregistrement des ventes et des distributions (gratuites ou subventionnées) vers les clients ou ménages bénéficiaires.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/usecase/module-3-1-2-gestion-des-commandes-et-reservations.png}
-    \caption{\textit{Cas d'utilisation -- Module 3 (1/2) : Gestion des commandes et réservations}}
+    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie-finale-ventes-et-distributions.png}
+    \caption{\textit{Cas d'utilisation -- Module 2 (2/2) : Mouvements de sortie finale (ventes et distributions)}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce diagramme détaille la prise en charge d'une commande validée depuis Dolibarr API par le Superadmin, entraînant la récupération du bon de commande et la réservation immédiate des produits et de leurs codes QR associés afin d'éviter toute double affectation.
+\textbf{Interprétation générale :} Ce diagramme met en évidence les deux canaux de cession finale vers le client ou le ménage bénéficiaire : la vente terrain (par l'Agent Revendeur, avec facturation et synchronisation Dolibarr) et la distribution gratuite ou subventionnée (par l'Agent Distributeur). Dans les deux cas, le système impose la capture GPS et les preuves terrain avant de décrémenter le stock et de mettre à jour le statut du QR code (\texttt{vendu} ou \texttt{distribué}).
 
-\paragraph{3.2 Expédition et livraison des commandes}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/usecase/module-3-2-2-expedition-et-livraison-des-commandes.png}
-    \caption{\textit{Cas d'utilisation -- Module 3 (2/2) : Expédition et livraison des commandes}}
-\end{figure}
-
-\textbf{Interprétation générale :} Ce cas d'utilisation décrit l'exécution terrain du transport par l'Agent terrain PHAOS (départ d'expédition puis livraison avec photos et GPS), la génération du bon de livraison dans Dolibarr et la mise en brouillon de la déduction de stock, soumise au rapprochement et à l'arbitrage final du Superadmin.
-
-\subsubsection*{4. Module 4 : Enregistrement des ventes et distribution (gratuite ou subventionnée)}
-
-Capture les deux grands canaux de sortie finale vers les clients ou ménages bénéficiaires, avec validation, preuves, coordonnées GPS, mise à jour des stocks et des statuts, et synchronisation avec Dolibarr. Aucun suivi de recouvrement n'est prévu pour les ventes ; le prix n'est saisi que pour une distribution subventionnée.
-
-\paragraph{4.1 Enregistrement des ventes}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/usecase/module-4-1-2-enregistrement-des-ventes.png}
-    \caption{\textit{Cas d'utilisation -- Module 4 (1/2) : Enregistrement des ventes}}
-\end{figure}
-
-\textbf{Interprétation générale :} Ce diagramme montre l'enregistrement d'une vente terrain par l'Agent Revendeur avec preuves photographiques, géolocalisation GPS et paiement immédiat. La validation déclenche automatiquement le passage du produit/QR au statut \texttt{vendu}, la décrémentation du stock, la génération de la facture payée et la mise à jour de la fiche produit dans Dolibarr API.
-
-\paragraph{4.2 Distribution gratuite ou subventionnée}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/usecase/module-4-2-2-distribution-gratuite-ou-subventionnee.png}
-    \caption{\textit{Cas d'utilisation -- Module 4 (2/2) : Distribution gratuite ou subventionnée}}
-\end{figure}
-
-\textbf{Interprétation générale :} Ce cas d'utilisation met en évidence la gestion unifiée des distributions gratuites et subventionnées par l'Agent Distributeur. Le système impose la sélection du bénéficiaire, la capture GPS et les preuves terrain avant de décrémenter le stock et de basculer le produit et son QR code à l'état \texttt{distribué}.
-
-\subsubsection*{5. Module 5 : Consultation des produits, lots et historiques}
+\subsubsection*{3. Module 3 : Consultation des produits, lots et historiques}
 
 Permet de retrouver rapidement un produit ou un lot (par saisie ou scan QR) pour consulter sa fiche, son statut, son historique de mouvements, son stock, son QR et sa localisation / cartographie. Le système vérifie les données locales et Dolibarr.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/usecase/module-5-consultation-des-produits-lots-et-historiques.png}
-    \caption{\textit{Cas d'utilisation -- Module 5 : Consultation des produits, lots et historiques}}
+    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{pages/developpement/images/usecase_v2/module-3-consultation-des-produits-lots-et-historiques.png}
+    \caption{\textit{Cas d'utilisation -- Module 3 : Consultation des produits, lots et historiques}}
 \end{figure}
 
 \textbf{Interprétation générale :} Ce diagramme illustre l'accès multi-acteurs (Superadmin, Responsable d'entreprise, Responsable stock, Agent terrain) à la fiche complète d'un équipement. Après recherche textuelle ou scan QR, PHAOS TRACE interroge Dolibarr API pour enrichir les données locales et restitue la frise chronologique des mouvements ainsi que la localisation géographique.
 
-\subsubsection*{6. Module 6 : Tableau de bord, KPI et cartographie}
+\subsubsection*{4. Module 4 : Tableau de bord, KPI et cartographie}
 
 Consolide les indicateurs clés, mouvements, anomalies, stocks, ventes, distributions et zones géographiques pour le Superadmin, les responsables d'entreprise, les bailleurs et les ministères. Offre la vision globale nécessaire au pilotage du projet.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/usecase/module-6-tableau-de-bord-kpi-et-cartographie.png}
-    \caption{\textit{Cas d'utilisation -- Module 6 : Tableau de bord, KPI et cartographie}}
+    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{pages/developpement/images/usecase_v2/module-4-tableau-de-bord-kpi-et-cartographie.png}
+    \caption{\textit{Cas d'utilisation -- Module 4 : Tableau de bord, KPI et cartographie}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce dernier diagramme synthétise les fonctionnalités de pilotage et d'aide à la décision. Selon le profil connecté (Superadmin, Responsable d'entreprise, Bailleur ou Ministère), le système agrège les indicateurs de performance (KPI), les volumes de stocks/ventes/distributions, les alertes et la cartographie interactive des opérations sur le territoire.
+\textbf{Interprétation générale :} Ce dernier diagramme synthétise les fonctionnalités de pilotage et d'aide à la décision. Selon le profil connecté (Superadmin, Responsable d'entreprise, Bailleur ou Ministère), le système agrège les indicateurs de performance (KPI), les volumes de stocks, ventes et distributions, les alertes ainsi que la cartographie interactive des opérations sur le territoire.
 
 % ==========================================
 % II.8 MODÉLISATION DES DONNÉES ET DIAGRAMME DE CLASSES
