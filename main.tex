@@ -1,70 +1,16 @@
-
 \documentclass[12pt,a4paper]{article}
 
 % ==========================================
-% PACKAGES
+% PRÉAMBULE (packages, réglages, styles)
 % ==========================================
 
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage[french]{babel}
-\usepackage[a4paper, margin=2cm]{geometry}
-
-\usepackage{graphicx}
-\usepackage{xcolor}
-\usepackage{tikz}
-\usetikzlibrary{arrows.meta, shapes.geometric, positioning, fit, backgrounds, calc}
-\usepackage[most]{tcolorbox}
-\usepackage{setspace}
-\usepackage{titlesec}
-\usepackage{enumitem}
-\usepackage{float}
-\usepackage{hyperref}
-\usepackage{array}
-\usepackage{longtable}
-\usepackage{cellspace}
-\usepackage{subcaption}
-\usepackage{placeins}
+\input{preamble}
 
 % ==========================================
-% CONFIGURATION GÉNÉRALE
+% PAGINATION (pages liminaires / corps)
 % ==========================================
 
-\onehalfspacing
-\emergencystretch=2em
-
-\hypersetup{
-    colorlinks=true,
-    linkcolor=black,
-    urlcolor=blue,
-    pdftitle={Mémoire de projet - PHAOS TRACE},
-    pdfauthor={Zinasoa Fiderana Andriamanoro}
-}
-
-% ==========================================
-% CONFIGURATION DES TITRES
-% ==========================================
-
-% Grandes sections : centrées
-\titleformat{\section}
-    {\normalfont\bfseries\centering\MakeUppercase}
-    {\thesection}
-    {1em}
-    {}
-
-% Sous-sections : alignées à gauche
-\titleformat{\subsection}
-    {\normalfont\bfseries}
-    {\thesubsection}
-    {1em}
-    {}
-
-% Sous-sous-sections : alignées à gauche
-\titleformat{\subsubsection}
-    {\normalfont\bfseries}
-    {\thesubsubsection}
-    {1em}
-    {}
+\input{pagination}
 
 % ==========================================
 % DOCUMENT
@@ -81,20 +27,26 @@
 \mbox{}
 \newpage
 
+% Début des pages liminaires : i, ii, iii...
+\paginationliminaire
+
 % Remerciements
 \input{pages/remerciements/remerciements}
 
 \clearpage
-\phantomsection\addcontentsline{toc}{chapter}{Liste des tableaux}
+\phantomsection\addcontentsline{toc}{section}{Liste des tableaux}
 \listoftables
 
 \clearpage
-\phantomsection\addcontentsline{toc}{chapter}{Liste des figures}
+\phantomsection\addcontentsline{toc}{section}{Liste des figures}
 \listoffigures
 
 \clearpage
 \setcounter{tocdepth}{1}
 \tableofcontents
+
+% Début du corps du mémoire : 1, 2, 3...
+\paginationcorps
 
 % Introduction générale
 \input{pages/introduction/Introduction}
@@ -104,5 +56,9 @@
 
 % Développement du projet
 \input{pages/developpement/developpement}
+
+% ================= FIN DU MÉMOIRE =================
+\setcounter{tocdepth}{3}
+\tableofcontents
 
 \end{document}

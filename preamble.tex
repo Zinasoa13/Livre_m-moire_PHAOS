@@ -1,0 +1,136 @@
+% ==========================================
+% PRÉAMBULE DU MÉMOIRE - PHAOS TRACE
+% ==========================================
+% Ce fichier contient uniquement le préambule (packages, réglages,
+% styles). Il est chargé par main.tex juste après \documentclass.
+% ==========================================
+
+% ==========================================
+% PACKAGES
+% ==========================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[a4paper, margin=2cm]{geometry}
+
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, shapes.geometric, positioning, fit, backgrounds, calc}
+\usepackage[most]{tcolorbox}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{cellspace}
+\usepackage{subcaption}
+\usepackage{placeins}
+
+% ==========================================
+% CONFIGURATION GÉNÉRALE
+% ==========================================
+
+\onehalfspacing
+\emergencystretch=2em
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdftitle={Mémoire de projet - PHAOS TRACE},
+    pdfauthor={Zinasoa Fiderana Andriamanoro}
+}
+
+% ==========================================
+% CONFIGURATION DES TITRES
+% ==========================================
+
+% Grandes sections : centrées
+\titleformat{\section}
+    {\normalfont\bfseries\centering\MakeUppercase}
+    {\thesection}
+    {1em}
+    {}
+
+% Sous-sections : alignées à gauche
+\titleformat{\subsection}
+    {\normalfont\bfseries}
+    {\thesubsection}
+    {1em}
+    {}
+
+% Sous-sous-sections : alignées à gauche
+\titleformat{\subsubsection}
+    {\normalfont\bfseries}
+    {\thesubsubsection}
+    {1em}
+    {}
+
+% ==========================================
+% TABLE DES MATIÈRES DÉTAILLÉE EN FIN DE MÉMOIRE
+% ==========================================
+% BUG CORRIGÉ :
+%   Le second \tableofcontents (fin de document) relisait \jobname.toc
+%   alors que pdfTeX garde ce fichier ouvert en écriture pendant toute la
+%   compilation. Comme le tampon d'écriture n'est pas encore vidé sur le
+%   disque, la relecture renvoyait un fichier vide : la table des matières
+%   finale s'affichait donc sans aucune entrée.
+%
+% SOLUTION :
+%   - au début du document, le \jobname.toc de la compilation PRÉCÉDENTE
+%     (donc complet) est recopié ligne par ligne dans \jobname.endtoc ;
+%   - le premier \tableofcontents garde son comportement normal
+%     (sommaire allégé, tocdepth = 1) ;
+%   - le second \tableofcontents affiche cette copie complète
+%     (tocdepth = 3) sur une nouvelle page.
+%
+% Comme pour tout sommaire LaTeX, il faut compiler DEUX FOIS pour que la
+% table des matières finale soit complète.
+
+\makeatletter
+
+\newread\phaos@tocin
+\newwrite\phaos@tocout
+
+% Copie brute (sans expansion) du .toc de la compilation précédente
+\AtBeginDocument{%
+  \IfFileExists{\jobname.toc}{%
+    \immediate\openin\phaos@tocin=\jobname.toc\relax
+    \immediate\openout\phaos@tocout=\jobname.endtoc\relax
+    \begingroup
+      \endlinechar\m@ne
+      \loop
+        \readline\phaos@tocin to\phaos@tocline
+        \unless\ifeof\phaos@tocin
+          \immediate\write\phaos@tocout{\unexpanded\expandafter{\phaos@tocline}}%
+      \repeat
+    \endgroup
+    \immediate\closein\phaos@tocin
+    \immediate\closeout\phaos@tocout
+  }{}%
+}
+
+% Le premier appel reste standard, les suivants utilisent la copie
+\newif\ifphaos@firsttoc
+\phaos@firsttoctrue
+
+\let\phaos@tableofcontents\tableofcontents
+\renewcommand{\tableofcontents}{%
+  \ifphaos@firsttoc
+    \phaos@firsttocfalse
+    \renewcommand{\contentsname}{\phaos@sommairename}%
+    \phaos@tableofcontents
+  \else
+    \clearpage
+    \phantomsection
+    \renewcommand{\contentsname}{\phaos@tablematieresname}%
+    \section*{\contentsname}%
+    \@starttoc{endtoc}%
+  \fi
+}
+
+\makeatother

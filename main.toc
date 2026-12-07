@@ -1,65 +1,65 @@
 \babel@toc {french}{}\relax 
-\contentsline {section}{REMERCIEMENTS}{2}{Doc-Start}%
-\contentsline {chapter}{Liste des tableaux}{3}{section*.1}%
-\contentsline {chapter}{Liste des figures}{4}{section*.2}%
-\contentsline {section}{INTRODUCTION}{6}{section*.3}%
-\contentsline {section}{PRÉSENTATION DE L'INSI}{8}{section*.3}%
-\contentsline {subsection}{\numberline {II.1}Informations d'ordre général}{8}{subsection.0.1}%
-\contentsline {subsection}{\numberline {II.2}Missions et historique}{8}{subsection.0.2}%
-\contentsline {subsection}{\numberline {II.3}Organigramme de l'INSI}{8}{subsection.0.3}%
-\contentsline {subsection}{\numberline {II.4}Domaines de spécialisation}{10}{subsection.0.4}%
-\contentsline {subsection}{\numberline {II.5}Architecture des formations pédagogiques}{11}{subsection.0.5}%
-\contentsline {subsection}{\numberline {II.6}Relations de l'INSI avec les entreprises et les organismes}{12}{subsection.0.6}%
-\contentsline {subsection}{\numberline {II.7}Partenariats au niveau international}{13}{subsection.0.7}%
-\contentsline {subsection}{\numberline {II.8}Parcours professionnels des diplômés}{14}{subsection.0.8}%
-\contentsline {subsection}{\numberline {II.9}Ressources humaines}{15}{subsection.0.9}%
-\contentsline {section}{I. CONTEXTE GÉNÉRAL DU PROJET}{16}{subsection.0.9}%
-\contentsline {subsection}{\numberline {I.1}Présentation de l'entreprise d'accueil : PHAOS}{16}{subsection.0.1}%
-\contentsline {subsection}{\numberline {I.2}Présentation de PHAOS TRACE et identification du projet}{16}{subsection.0.2}%
-\contentsline {subsection}{\numberline {I.3}Contexte et problématique métier}{18}{subsection.0.3}%
-\contentsline {subsection}{\numberline {I.4}Objectifs et résultats attendus du projet}{18}{subsection.0.4}%
-\contentsline {subsection}{\numberline {I.5}Périmètre fonctionnel et limites du projet}{20}{subsection.0.5}%
-\contentsline {subsection}{\numberline {I.6}Méthodologie de conduite du projet}{21}{subsection.0.6}%
-\contentsline {section}{II. ANALYSE ET CONCEPTION}{23}{table.caption.8}%
-\contentsline {subsection}{\numberline {II.1}Analyse du système actuel et des pratiques de suivi des équipements}{23}{subsection.0.1}%
-\contentsline {subsection}{\numberline {II.2}Étude de l'existant et des solutions de traçabilité}{24}{subsection.0.2}%
-\contentsline {subsection}{\numberline {II.3}Expression des besoins fonctionnels et non fonctionnels}{27}{subsection.0.3}%
-\contentsline {subsection}{\numberline {II.4}Identification des acteurs, des rôles et des droits d'accès}{28}{subsection.0.4}%
-\contentsline {subsection}{\numberline {II.5}Analyse des processus métier et des flux de données}{29}{subsection.0.5}%
-\contentsline {subsection}{\numberline {II.6}Conception de l'architecture générale du système}{30}{subsection.0.6}%
-\contentsline {subsection}{\numberline {II.7}Modélisation des cas d'utilisation}{31}{subsection.0.7}%
-\contentsline {paragraph}{2.1 Mouvements logistiques et contrôle}{32}{paragraph*.15}%
-\contentsline {paragraph}{2.2 Mouvements de sortie finale}{33}{paragraph*.17}%
-\contentsline {subsection}{\numberline {II.8}Modélisation des données et diagramme de classes}{37}{subsection.0.8}%
-\contentsline {subsection}{\numberline {II.9}Conception des mécanismes de contrôle, de validation et de gestion des anomalies}{48}{subsection.0.9}%
-\contentsline {section}{III. RÉALISATION}{51}{figure.caption.36}%
-\contentsline {subsection}{\numberline {III.1}Choix et présentation des outils et technologies}{51}{subsection.0.1}%
-\contentsline {paragraph}{TypeScript}{51}{paragraph*.37}%
-\contentsline {paragraph}{JavaScript}{51}{paragraph*.39}%
-\contentsline {paragraph}{NestJS}{52}{paragraph*.41}%
-\contentsline {paragraph}{React}{52}{paragraph*.43}%
-\contentsline {paragraph}{Vite}{53}{paragraph*.45}%
-\contentsline {paragraph}{React Native avec Expo}{53}{paragraph*.47}%
-\contentsline {paragraph}{Zustand}{54}{paragraph*.49}%
-\contentsline {paragraph}{TypeORM}{54}{paragraph*.51}%
-\contentsline {paragraph}{Socket.IO}{55}{paragraph*.53}%
-\contentsline {paragraph}{PostgreSQL avec PostGIS}{55}{paragraph*.55}%
-\contentsline {paragraph}{Redis}{56}{paragraph*.57}%
-\contentsline {paragraph}{Docker et Docker Compose}{56}{paragraph*.59}%
-\contentsline {paragraph}{pnpm}{57}{paragraph*.61}%
-\contentsline {paragraph}{Jest}{57}{paragraph*.63}%
-\contentsline {paragraph}{Dolibarr}{58}{paragraph*.65}%
-\contentsline {paragraph}{MariaDB}{58}{paragraph*.67}%
-\contentsline {subsection}{\numberline {III.2}Structure générale de l'application et architecture technique}{58}{subsection.0.2}%
-\contentsline {subsection}{\numberline {III.3}Catalogue et conformité produits}{59}{subsection.0.3}%
-\contentsline {subsection}{\numberline {III.4}Gestion des stocks et mouvements}{59}{subsection.0.4}%
-\contentsline {subsection}{\numberline {III.5}Identification et QR codes}{60}{subsection.0.5}%
-\contentsline {subsection}{\numberline {III.6}Ventes, affectation et distribution terrain}{60}{subsection.0.6}%
-\contentsline {subsection}{\numberline {III.7}Localisation et historique complet}{60}{subsection.0.7}%
-\contentsline {subsection}{\numberline {III.8}Garantie, SAV et incidents}{60}{subsection.0.8}%
-\contentsline {subsection}{\numberline {III.9}Tableaux de bord, reporting, gestion des accès et interopérabilité}{60}{subsection.0.9}%
-\contentsline {section}{IV. ÉVALUATION DU PROJET ET PERSPECTIVES}{62}{subsection.0.9}%
-\contentsline {subsection}{\numberline {IV.1}Étude des risques techniques, fonctionnels et organisationnels}{62}{subsection.0.1}%
-\contentsline {subsection}{\numberline {IV.2}Coût de mise en œuvre et estimation des ressources nécessaires}{63}{subsection.0.2}%
-\contentsline {subsection}{\numberline {IV.3}Limites de la solution réalisée}{63}{subsection.0.3}%
-\contentsline {subsection}{\numberline {IV.4}Perspectives d'évolution et améliorations envisageables}{64}{subsection.0.4}%
+\contentsline {section}{REMERCIEMENTS}{i}{Doc-Start}%
+\contentsline {section}{Liste des tableaux}{ii}{section*.1}%
+\contentsline {section}{Liste des figures}{iii}{section*.2}%
+\contentsline {section}{INTRODUCTION}{1}{section*.2}%
+\contentsline {section}{PRÉSENTATION DE L'INSI}{3}{section*.2}%
+\contentsline {subsection}{\numberline {II.1}Informations d'ordre général}{3}{subsection.0.1}%
+\contentsline {subsection}{\numberline {II.2}Missions et historique}{3}{subsection.0.2}%
+\contentsline {subsection}{\numberline {II.3}Organigramme de l'INSI}{3}{subsection.0.3}%
+\contentsline {subsection}{\numberline {II.4}Domaines de spécialisation}{5}{subsection.0.4}%
+\contentsline {subsection}{\numberline {II.5}Architecture des formations pédagogiques}{6}{subsection.0.5}%
+\contentsline {subsection}{\numberline {II.6}Relations de l'INSI avec les entreprises et les organismes}{7}{subsection.0.6}%
+\contentsline {subsection}{\numberline {II.7}Partenariats au niveau international}{8}{subsection.0.7}%
+\contentsline {subsection}{\numberline {II.8}Parcours professionnels des diplômés}{9}{subsection.0.8}%
+\contentsline {subsection}{\numberline {II.9}Ressources humaines}{10}{subsection.0.9}%
+\contentsline {section}{I. CONTEXTE GÉNÉRAL DU PROJET}{11}{subsection.0.9}%
+\contentsline {subsection}{\numberline {I.1}Présentation de l'entreprise d'accueil : PHAOS}{11}{subsection.0.1}%
+\contentsline {subsection}{\numberline {I.2}Présentation de PHAOS TRACE et identification du projet}{11}{subsection.0.2}%
+\contentsline {subsection}{\numberline {I.3}Contexte et problématique métier}{13}{subsection.0.3}%
+\contentsline {subsection}{\numberline {I.4}Objectifs et résultats attendus du projet}{13}{subsection.0.4}%
+\contentsline {subsection}{\numberline {I.5}Périmètre fonctionnel et limites du projet}{15}{subsection.0.5}%
+\contentsline {subsection}{\numberline {I.6}Méthodologie de conduite du projet}{16}{subsection.0.6}%
+\contentsline {section}{II. ANALYSE ET CONCEPTION}{18}{table.caption.7}%
+\contentsline {subsection}{\numberline {II.1}Analyse du système actuel et des pratiques de suivi des équipements}{18}{subsection.0.1}%
+\contentsline {subsection}{\numberline {II.2}Étude de l'existant et des solutions de traçabilité}{19}{subsection.0.2}%
+\contentsline {subsection}{\numberline {II.3}Expression des besoins fonctionnels et non fonctionnels}{22}{subsection.0.3}%
+\contentsline {subsection}{\numberline {II.4}Identification des acteurs, des rôles et des droits d'accès}{23}{subsection.0.4}%
+\contentsline {subsection}{\numberline {II.5}Analyse des processus métier et des flux de données}{24}{subsection.0.5}%
+\contentsline {subsection}{\numberline {II.6}Conception de l'architecture générale du système}{25}{subsection.0.6}%
+\contentsline {subsection}{\numberline {II.7}Modélisation des cas d'utilisation}{26}{subsection.0.7}%
+\contentsline {paragraph}{2.1 Mouvements logistiques et contrôle}{27}{paragraph*.14}%
+\contentsline {paragraph}{2.2 Mouvements de sortie finale}{28}{paragraph*.16}%
+\contentsline {subsection}{\numberline {II.8}Modélisation des données et diagramme de classes}{32}{subsection.0.8}%
+\contentsline {subsection}{\numberline {II.9}Conception des mécanismes de contrôle, de validation et de gestion des anomalies}{43}{subsection.0.9}%
+\contentsline {section}{III. RÉALISATION}{46}{figure.caption.35}%
+\contentsline {subsection}{\numberline {III.1}Choix et présentation des outils et technologies}{46}{subsection.0.1}%
+\contentsline {paragraph}{TypeScript}{46}{paragraph*.36}%
+\contentsline {paragraph}{JavaScript}{46}{paragraph*.38}%
+\contentsline {paragraph}{NestJS}{47}{paragraph*.40}%
+\contentsline {paragraph}{React}{47}{paragraph*.42}%
+\contentsline {paragraph}{Vite}{48}{paragraph*.44}%
+\contentsline {paragraph}{React Native avec Expo}{48}{paragraph*.46}%
+\contentsline {paragraph}{Zustand}{49}{paragraph*.48}%
+\contentsline {paragraph}{TypeORM}{49}{paragraph*.50}%
+\contentsline {paragraph}{Socket.IO}{50}{paragraph*.52}%
+\contentsline {paragraph}{PostgreSQL avec PostGIS}{50}{paragraph*.54}%
+\contentsline {paragraph}{Redis}{51}{paragraph*.56}%
+\contentsline {paragraph}{Docker et Docker Compose}{51}{paragraph*.58}%
+\contentsline {paragraph}{pnpm}{52}{paragraph*.60}%
+\contentsline {paragraph}{Jest}{52}{paragraph*.62}%
+\contentsline {paragraph}{Dolibarr}{53}{paragraph*.64}%
+\contentsline {paragraph}{MariaDB}{53}{paragraph*.66}%
+\contentsline {subsection}{\numberline {III.2}Structure générale de l'application et architecture technique}{53}{subsection.0.2}%
+\contentsline {subsection}{\numberline {III.3}Catalogue et conformité produits}{54}{subsection.0.3}%
+\contentsline {subsection}{\numberline {III.4}Gestion des stocks et mouvements}{54}{subsection.0.4}%
+\contentsline {subsection}{\numberline {III.5}Identification et QR codes}{55}{subsection.0.5}%
+\contentsline {subsection}{\numberline {III.6}Ventes, affectation et distribution terrain}{55}{subsection.0.6}%
+\contentsline {subsection}{\numberline {III.7}Localisation et historique complet}{55}{subsection.0.7}%
+\contentsline {subsection}{\numberline {III.8}Garantie, SAV et incidents}{55}{subsection.0.8}%
+\contentsline {subsection}{\numberline {III.9}Tableaux de bord, reporting, gestion des accès et interopérabilité}{55}{subsection.0.9}%
+\contentsline {section}{IV. ÉVALUATION DU PROJET ET PERSPECTIVES}{57}{subsection.0.9}%
+\contentsline {subsection}{\numberline {IV.1}Étude des risques techniques, fonctionnels et organisationnels}{57}{subsection.0.1}%
+\contentsline {subsection}{\numberline {IV.2}Coût de mise en œuvre et estimation des ressources nécessaires}{58}{subsection.0.2}%
+\contentsline {subsection}{\numberline {IV.3}Limites de la solution réalisée}{58}{subsection.0.3}%
+\contentsline {subsection}{\numberline {IV.4}Perspectives d'évolution et améliorations envisageables}{59}{subsection.0.4}%

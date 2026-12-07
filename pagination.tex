@@ -1,0 +1,42 @@
+% ==========================================
+% PAGINATION DU MÉMOIRE
+% ==========================================
+% Ce fichier centralise la numérotation et les titres des sommaires :
+%   1. pages liminaires (remerciements, liste des tableaux,
+%      liste des figures, sommaire) : i, ii, iii, ...
+%   2. corps du mémoire (introduction -> fin) : 1, 2, 3, ...
+%   3. la première table des matières s'intitule « SOMMAIRE »,
+%      celle de fin de document reste « TABLE DES MATIÈRES ».
+% ==========================================
+
+\makeatletter
+
+% ------------------------------------------
+% TITRES DES DEUX TABLES DES MATIÈRES
+% ------------------------------------------
+
+% Première table des matières (début du document)
+\newcommand{\phaos@sommairename}{SOMMAIRE}
+
+% Seconde table des matières (fin du document)
+\newcommand{\phaos@tablematieresname}{TABLE DES MATIÈRES}
+
+% ------------------------------------------
+% NUMÉROTATION DES PAGES
+% ------------------------------------------
+
+% Pages liminaires : chiffres romains (i, ii, iii...)
+% À placer juste avant les remerciements.
+\newcommand{\paginationliminaire}{%
+  \clearpage
+  \pagenumbering{roman}%
+}
+
+% Corps du mémoire : chiffres arabes (1, 2, 3...)
+% À placer juste avant l'introduction générale.
+\newcommand{\paginationcorps}{%
+  \clearpage
+  \pagenumbering{arabic}%
+}
+
+\makeatother
