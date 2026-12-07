@@ -156,7 +156,7 @@ D'après la cartographie de la vision métier de PHAOS TRACE, le projet poursuit
 \begin{table}[H]
     \centering
     \renewcommand{\arraystretch}{1.4}
-    \begin{tabular}{|p{0.28\textwidth}|p{0.62\textwidth}|}
+    \begin{tabular}{|L{0.28\textwidth}|L{0.62\textwidth}|}
         \hline
         \textbf{Domaine} & \textbf{Résultat attendu} \\
         \hline
@@ -227,7 +227,7 @@ La conduite du projet s'est appuyée sur une démarche itérative et incrémenta
 \begin{table}[H]
     \centering
     \renewcommand{\arraystretch}{1.4}
-    \begin{tabular}{|p{0.12\textwidth}|p{0.52\textwidth}|p{0.26\textwidth}|}
+    \begin{tabular}{|L{0.12\textwidth}|L{0.52\textwidth}|L{0.26\textwidth}|}
         \hline
         \textbf{Période} & \textbf{Travaux réalisés} & \textbf{Jalon} \\
         \hline
@@ -276,7 +276,7 @@ Le recueil d'informations a combiné des entretiens avec les responsables d'atel
 \begin{table}[H]
     \centering
     \renewcommand{\arraystretch}{1.4}
-    \begin{tabular}{|p{0.35\textwidth}|p{0.55\textwidth}|}
+    \begin{tabular}{|L{0.35\textwidth}|L{0.55\textwidth}|}
         \hline
         \textbf{Forces constatées} & \textbf{Faiblesses et goulots d'étranglement} \\
         \hline
@@ -303,7 +303,7 @@ L'étude comparative porte sur trois solutions ERP majeures : \textbf{Odoo}, \te
 \begin{table}[H]
     \centering
     \renewcommand{\arraystretch}{1.35}
-    \begin{tabular}{|p{0.22\textwidth}|p{0.36\textwidth}|p{0.32\textwidth}|}
+    \begin{tabular}{|L{0.22\textwidth}|L{0.36\textwidth}|L{0.32\textwidth}|}
         \hline
         \textbf{Étape} & \textbf{Fonction de PHAOS TRACE} & \textbf{Rôle de Dolibarr} \\
         \hline
@@ -327,7 +327,7 @@ Dans le suivi des équipements techniques et la gestion des stocks sur le terrai
 
 {\footnotesize
 \renewcommand{\arraystretch}{1.3}
-\begin{longtable}{|p{0.14\textwidth}|p{0.18\textwidth}|p{0.18\textwidth}|p{0.19\textwidth}|p{0.21\textwidth}|}
+\begin{longtable}{|L{0.15\textwidth}|L{0.16\textwidth}|L{0.17\textwidth}|L{0.18\textwidth}|L{0.19\textwidth}|}
     \hline
     \textbf{Critère} & \textbf{Registres papier / Cahiers} & \textbf{Tableurs manuels (Excel)} & \textbf{ERP seul (Dolibarr)} & \textbf{PHAOS TRACE + Dolibarr} \\
     \hline
@@ -340,7 +340,7 @@ Dans le suivi des équipements techniques et la gestion des stocks sur le terrai
     \hline
     \textbf{Saisie sur le terrain et preuves} & Écriture manuelle sur carnet ; photos et justificatifs séparés ou absents. & Saisie différée au bureau ; pièces jointes éparpillées dans des dossiers. & Saisie surtout orientée back-office / gestion commerciale ; peu adaptée aux preuves photo + GPS mobile. & Application mobile dédiée (inventaire, expédition, livraison, transfert, vente, distribution, retour, rebut, suivi d'usage) avec photos/preuves, horodatage et géolocalisation GPS automatique. \\
     \hline
-    \textbf{Fiabilité et calcul des stocks} & Calculs mentaux ou manuels ; ratures fréquentes, oublis d'entrées/sorties, erreurs de report. & Formules cassées ou écrasées par plusieurs utilisateurs ; pas de verrouillage transactionnel. & Gestion des stocks liée aux commandes, livraisons et factures \textbf{Dolibarr}, mais sans suivi fin des mouvements terrain ni brouillons d'arbitrage dédiés. & Double pilotage : \textbf{Dolibarr} gère les stocks liés aux commandes/livraisons/factures, et \textbf{PHAOS TRACE} gère les stocks terrain, unités en transit, brouillons de déduction, entrées/sorties (retour/rebut) et ajustements après validation. \\
+    \textbf{Fiabilité et calcul des stocks} & Calculs mentaux ou manuels ; ratures fréquentes, oublis d'entrées/sorties, erreurs de report. & Formules cassées ou écrasées par plusieurs utilisateurs ; pas de verrouillage transactionnel. & Gestion des stocks liée aux commandes, livraisons et factures \textbf{Dolibarr}, mais sans suivi fin des mouvements terrain ni brouillons d'arbitrage dédiés. & Double pilotage : \textbf{Dolibarr} gère les stocks liés aux commandes/\allowbreak livraisons/\allowbreak factures, et \textbf{PHAOS TRACE} gère les stocks terrain, unités en transit, brouillons de déduction, entrées/sorties (retour/rebut) et ajustements après validation. \\
     \hline
     \textbf{Détection et gestion des anomalies} & Écarts remarqués tardivement ou pas du tout ; aucun statut formalisé ni historique de résolution. & Tri ou coloration manuelle ; aucune alerte automatique ni blocage systématique. & Contrôles ERP classiques, sans scoring de risque terrain ni workflow d'arbitrage unifié sur les écarts de réception/transfert. & Contrôle automatique avec scoring de risque (conforme / mineur / majeur), blocage immédiat (\texttt{bloqué}), alertes critiques, régénération de QR en doublon et historique horodaté après traitement. \\
     \hline
@@ -374,7 +374,7 @@ Dans le suivi des équipements techniques et la gestion des stocks sur le terrai
 L'association de \textbf{PHAOS TRACE} et de \textbf{Dolibarr} surpasse les registres et outils isolés en répartissant clairement les responsabilités :
 
 \begin{enumerate}
-    \item \textbf{Dolibarr} reste la référence administrative et commerciale : gestion des Tiers (\texttt{Responsable entreprise}, \texttt{Bailleur}, \texttt{Ministère}), fiches descriptives produits (sans QR code), bons de commande, bons de livraison, factures et mouvements de stock associés.
+    \item \textbf{Dolibarr} reste la référence administrative et commerciale : gestion des Tiers (\texttt{Respon\-sable entreprise}, \texttt{Bailleur}, \texttt{Ministère}), fiches descriptives produits (sans QR code), bons de commande, bons de livraison, factures et mouvements de stock associés.
     \item \textbf{PHAOS TRACE} apporte la rigueur terrain et la traçabilité : gestion des QR codes, des numéros de série et de lots, des agents terrain indépendants (sans organisation), des abonnements et garanties (1 mois), des preuves photo/GPS, des brouillons de stock, du contrôle automatique avec scoring de risque et du suivi d'usage SAV.
 \end{enumerate}
 
@@ -421,7 +421,7 @@ D'après la cartographie consolidée de PHAOS TRACE et les spécifications des b
 \begin{table}[H]
     \centering
     \renewcommand{\arraystretch}{1.35}
-    \begin{tabular}{|p{0.25\textwidth}|p{0.20\textwidth}|p{0.45\textwidth}|}
+    \begin{tabular}{|L{0.25\textwidth}|L{0.20\textwidth}|L{0.45\textwidth}|}
         \hline
         \textbf{Acteur / Rôle} & \textbf{Support / Rattachement} & \textbf{Responsabilités et droits d'accès} \\
         \hline
@@ -462,7 +462,7 @@ Le fonctionnement opérationnel s'articule autour de quatre processus métier co
 \begin{table}[H]
     \centering
     \renewcommand{\arraystretch}{1.35}
-    \begin{tabular}{|p{0.18\textwidth}|p{0.18\textwidth}|p{0.18\textwidth}|p{0.36\textwidth}|}
+    \begin{tabular}{|L{0.18\textwidth}|L{0.18\textwidth}|L{0.18\textwidth}|L{0.35\textwidth}|}
         \hline
         \textbf{Flux} & \textbf{Source} & \textbf{Destination} & \textbf{Nature des données et déclencheur} \\
         \hline
@@ -919,13 +919,13 @@ Les principaux critères de sélection sont la robustesse, la sécurité, l'inte
 
 \begin{figure}[H]
     \centering
-    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/svgviewer-png-output.png}
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/typescript.png}
     \caption{\textit{Logo de TypeScript (source : \url{https://www.typescriptlang.org/})}}
 \end{figure}
 
 \textbf{Description :} TypeScript est un langage typé basé sur JavaScript. Il ajoute au JavaScript la vérification statique des types, l'autocomplétion et les outils de refactorisation nécessaires aux applications de grande taille.
 
-\textbf{Importance pour PHAOS TRACE :} TypeScript est utilisé dans les trois applications du projet : l'API, l'application web et l'application mobile. Le paquet \texttt{apps/packages/shared-types} permet également de partager certains types entre les différents composants. Cette approche améliore la cohérence des échanges entre le frontend, le backend et l'application terrain, tout en réduisant les erreurs liées aux données mal structurées.
+\textbf{Importance pour PHAOS TRACE :} TypeScript est utilisé dans les trois applications du projet : l'API, l'application web et l'application mobile. Le paquet \texttt{apps/\allowbreak packages/\allowbreak shared-types} permet également de partager certains types entre les différents composants. Cette approche améliore la cohérence des échanges entre le frontend, le backend et l'application terrain, tout en réduisant les erreurs liées aux données mal structurées.
 
 \textbf{Critères de sélection :}
 \begin{itemize}[label=\textbullet]
@@ -1361,7 +1361,7 @@ Ce volet sécurise l'accès à la plateforme et consolide le pilotage décisionn
 
 La mise en œuvre du PHAOS TRACE interfacé avec Dolibarr API expose le projet à plusieurs risques techniques, fonctionnels et organisationnels, pour lesquels des mesures préventives et correctives ont été intégrées dès la conception.
 
-\begin{longtable}{|p{0.10\textwidth}|p{0.25\textwidth}|p{0.13\textwidth}|p{0.42\textwidth}|}
+\begin{longtable}{|L{0.09\textwidth}|L{0.24\textwidth}|L{0.13\textwidth}|L{0.42\textwidth}|}
     \hline
     \textbf{ID} & \textbf{Risque identifié} & \textbf{Impact / Prob.} & \textbf{Mesures de prévention et d'atténuation} \\
     \hline
@@ -1420,7 +1420,7 @@ Bien que la solution couvre l'ensemble du cycle de vie des équipements, certain
 \begin{table}[H]
     \centering
     \renewcommand{\arraystretch}{1.35}
-    \begin{tabular}{|p{0.16\textwidth}|p{0.26\textwidth}|p{0.48\textwidth}|}
+    \begin{tabular}{|L{0.19\textwidth}|L{0.26\textwidth}|L{0.45\textwidth}|}
         \hline
         \textbf{Catégorie} & \textbf{Limite constatée} & \textbf{Description et piste d'évolution} \\
         \hline
@@ -1452,7 +1452,7 @@ Plusieurs axes d'évolution sont envisagés pour renforcer l'automatisation et l
     \item \textbf{Intégration avec PHAOS FIELD et envoi automatique vers PHAOS TRACE :}
     \begin{itemize}[label=\textbullet]
         \item \textit{Synchronisation automatique des collectes terrain :} transmission directe des données saisies sur PHAOS FIELD (ménages, bénéficiaires, suivis, photos, GPS) sans ressaisie manuelle ;
-        \item \textit{File d'attente hors ligne et reprise sur erreur :} suivi d'état (\texttt{en attente}, \texttt{synchronisé}, \texttt{en erreur}) et mécanisme de réessai automatique en zone blanche ;
+        \item \textit{File d'attente hors ligne et reprise sur erreur :} suivi d'état (\texttt{en attente}, \texttt{synchro\-nisé}, \texttt{en erreur}) et mécanisme de réessai automatique en zone blanche ;
         \item \textit{Mapping et validation à la réception :} contrats d'échange (webhooks/endpoints) avec contrôle de schéma, dédoublonnage et journalisation.
     \end{itemize}
     \item \textbf{Supervision, alertes et tableaux de bord temps réel :} ajout d'indicateurs avancés (taux d'écoulement par lot/modèle, alertes de seuil de stock bas, détection d'anomalies de conformité).

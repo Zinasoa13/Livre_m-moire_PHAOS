@@ -24,11 +24,17 @@
 \usepackage{enumitem}
 \usepackage{float}
 \usepackage{hyperref}
+\usepackage{bookmark}
 \usepackage{array}
 \usepackage{longtable}
 \usepackage{cellspace}
 \usepackage{subcaption}
 \usepackage{placeins}
+\usepackage[protrusion=true,expansion=false]{microtype}
+
+% Colonnes de tableaux alignées à gauche : évite les avertissements
+% "Underfull \hbox" provoqués par la justification dans les colonnes étroites.
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 
 % ==========================================
 % CONFIGURATION GÉNÉRALE
@@ -41,9 +47,21 @@
     colorlinks=true,
     linkcolor=black,
     urlcolor=blue,
+    pageanchor=false,
     pdftitle={Mémoire de projet - PHAOS TRACE},
     pdfauthor={Zinasoa Fiderana Andriamanoro}
 }
+
+% Ancres hyperref uniques : les titres de parties sont étoilés (\section*)
+% et deux parties réutilisent la même numérotation de sous-sections (II.1...).
+% Un compteur dédié garantit donc des identifiants de destination uniques,
+% sans modifier la numérotation affichée.
+\makeatletter
+\newcounter{phaos@anchor}
+\renewcommand{\theHsubsection}{\the\c@phaos@anchor}
+\let\phaos@subsection\subsection
+\renewcommand{\subsection}{\stepcounter{phaos@anchor}\phaos@subsection}
+\makeatother
 
 % ==========================================
 % CONFIGURATION DES TITRES
