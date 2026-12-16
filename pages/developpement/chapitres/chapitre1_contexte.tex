@@ -175,7 +175,7 @@ PHAOS TRACE est ainsi à la fois un outil au service des clients du cabinet et u
 Le modèle opérationnel de PHAOS TRACE repose sur une séparation claire des responsabilités entre la plateforme mère et les entreprises clientes :
 
 \begin{itemize}[label=\textbullet]
-    \item \textbf{Ce que l'entreprise cliente gère :} chaque entreprise reste pleinement responsable de ses propres opérations métier (produits, stocks, ventes, clients/bénéficiaires, livraisons/distributions, garantie et service après-vente).
+    \item \textbf{Ce que l'entreprise cliente gère :} chaque entreprise reste pleinement responsable de ses propres opérations métier (produits, stocks, ventes, clients/bénéficiaires, distributions, garantie et service après-vente).
     \item \textbf{Ce que PHAOS fournit :} PHAOS assure la conception de la plateforme, l'administration technique, le paramétrage et les évolutions, l'hébergement et la sécurité, la mise à disposition des tableaux de bord, la supervision autorisée ainsi que l'accompagnement. PHAOS ne gère pas les opérations à la place des entreprises.
 \end{itemize}
 
@@ -236,7 +236,7 @@ L'objectif premier des programmes accompagnés est de réduire la déforestation
 
 \subsection{Contexte et problématique métier}
 
-Dans les programmes de cuisson propre à Madagascar, la chaîne de distribution implique de multiples intermédiaires (fabricants, entrepôts, distributeurs, revendeurs, agents terrain) opérant souvent dans des zones rurales à connectivité limitée. L'absence d'identification unitaire et la persistance de supports papier fragmentés engendrent des angles morts critiques : impossibilité de vérifier la remise effective au bénéficiaire final, écarts de stock non détectés lors des transferts, difficulté de justification auprès des bailleurs de fonds et suivi lacunaire du service après-vente.
+Dans les programmes de cuisson propre à Madagascar, la chaîne de distribution implique de multiples intermédiaires (fabricants, entrepôts, distributeurs, revendeurs, agents terrain) opérant souvent dans des zones rurales à connectivité limitée. L'absence d'identification unitaire et la persistance de supports papier fragmentés engendrent des angles morts critiques : impossibilité de vérifier la remise effective au bénéficiaire final, écarts de stock non détectés lors des ventes et des distributions, difficulté de justification auprès des bailleurs de fonds et suivi lacunaire du service après-vente.
 
 La problématique métier consiste donc à doter PHAOS et ses entreprises clientes d'un dispositif numérique unifié permettant de suivre chaque équipement individuellement de sa fabrication jusqu'à son usage final, de fiabiliser les preuves de terrain (géolocalisation, photographies), de contrôler automatiquement les anomalies et d'interfacer ces flux avec l'ERP de gestion commerciale (Dolibarr).
 
@@ -255,7 +255,7 @@ D'après la cartographie de la vision métier de PHAOS TRACE, le projet poursuit
     \item \textbf{Visibilité sur le terrain :} répondre avec précision aux questions opérationnelles clés (\textit{Où ? Qui ? À qui ? Statut ? État ? Combien ?}) ;
     \item \textbf{Développement du marché :} identifier les zones porteuses et les réseaux de distribution actifs ;
     \item \textbf{Vision environnementale :} mesurer l'adoption réelle des équipements pour appuyer la réduction de la déforestation et le suivi d'impact ;
-    \item \textbf{Aide à la décision :} fournir des tableaux de bord, analyses temporelles, cartographies et rapports consolidés.
+    \item \textbf{Aide à la décision et pilotage des programmes :} fournir des tableaux de bord, analyses temporelles, cartographies et rapports consolidés, et suivre l'avancement des projets de distribution (régions couvertes, quotas de foyers, fenêtre de distribution).
 \end{itemize}
 
 \subsubsection*{2. Résultats attendus}
@@ -263,14 +263,14 @@ D'après la cartographie de la vision métier de PHAOS TRACE, le projet poursuit
 À l'issue de la mise en œuvre de la plateforme PHAOS TRACE, les huit résultats suivants sont attendus :
 
 \begin{enumerate}
-    \item \textbf{Centralisation des données et des opérations :} regrouper sur une plateforme unique les informations relatives aux produits, stocks, commandes, transferts, distributions et bénéficiaires.
+    \item \textbf{Centralisation des données et des opérations :} regrouper sur une plateforme unique les informations relatives aux produits, lots, QR codes, stocks, ventes, distributions, bénéficiaires et opérations de service après-vente.
     \item \textbf{Traçabilité des équipements :} suivre chaque équipement depuis son référencement jusqu'à sa distribution au bénéficiaire final via QR code ou numéro de série.
-    \item \textbf{Amélioration du suivi des stocks et des mouvements :} offrir une visibilité complète sur les entrées, sorties, transferts et réceptions entre entrepôts et points de distribution.
+    \item \textbf{Amélioration du suivi des stocks et des mouvements :} offrir une visibilité complète sur les entrées en stock (import, activation des QR codes), les sorties (ventes, distributions) et les réintégrations (retours, rebuts), par entrepôt.
     \item \textbf{Fiabilisation des opérations de terrain :} collecter des données vérifiables grâce à la géolocalisation GPS, aux photographies, aux signatures électroniques et aux pièces justificatives.
-    \item \textbf{Renforcement du contrôle et de la détection des anomalies :} identifier rapidement les incohérences, doublons, écarts de stock et anomalies de transfert ou de distribution.
+    \item \textbf{Renforcement du contrôle et de la détection des anomalies :} identifier rapidement les incohérences, doublons de QR codes, anomalies d'import, anomalies de vente ou de distribution et incidents d'usage.
     \item \textbf{Amélioration de la continuité des activités :} permettre la collecte hors ligne avec synchronisation différée au retour de la connexion.
     \item \textbf{Amélioration du pilotage et de la prise de décision :} fournir des tableaux de bord, indicateurs et rapports fondés sur des données fiables.
-    \item \textbf{Renforcement du suivi des bénéficiaires et de l'impact des programmes :} faciliter la consultation de l'historique des équipements et l'évaluation des programmes de cuisson propre.
+    \item \textbf{Renforcement du suivi des bénéficiaires et de l'impact des programmes :} faciliter la consultation de l'historique des équipements, le suivi de l'usage chez les ménages bénéficiaires (garantie, suivi d'usage) et l'évaluation des programmes de cuisson propre.
 \end{enumerate}
 
 \begin{table}[H]
@@ -284,17 +284,17 @@ D'après la cartographie de la vision métier de PHAOS TRACE, le projet poursuit
         \hline
         Traçabilité & Historique consultable des équipements \\
         \hline
-        Gestion des stocks & Mouvements mieux contrôlés \\
+        Gestion des stocks & Stocks par entrepôt et sorties mieux contrôlés \\
         \hline
         Collecte terrain & Preuves numériques fiables \\
         \hline
-        Contrôle & Anomalies et incohérences détectables \\
+        Contrôle & Doublons, anomalies de mouvements et incidents d'usage détectables \\
         \hline
         Mobilité & Collecte hors ligne et synchronisation \\
         \hline
         Reporting & Tableaux de bord et rapports exploitables \\
         \hline
-        Impact & Meilleur suivi des bénéficiaires et des programmes \\
+        Impact & Meilleur suivi des bénéficiaires, de l'usage et des quotas des programmes \\
         \hline
     \end{tabular}
     \caption{\textit{Synthèse des résultats attendus de la plateforme PHAOS TRACE}}
@@ -318,23 +318,22 @@ Ce fonctionnement s'articule directement avec la chaîne de valeur grâce au \te
     \item \textbf{Calculs} (ratios, performances, indicateurs) et \textbf{Exploitation} (tableaux de bord, cartes, reporting) $\rightarrow$ \textit{Gate 4 : résultats consolidés}.
 \end{enumerate}
 
-Ainsi se matérialise la chaîne TRACE : \textit{Référentiel $\rightarrow$ Événement $\rightarrow$ Preuve $\rightarrow$ Contrôle $\rightarrow$ Indicateur $\rightarrow$ Décision}. Le périmètre fonctionnel couvre neuf modules principaux :
+Ainsi se matérialise la chaîne TRACE : \textit{Référentiel $\rightarrow$ Événement $\rightarrow$ Preuve $\rightarrow$ Contrôle $\rightarrow$ Indicateur $\rightarrow$ Décision}. Le périmètre fonctionnel couvre huit modules principaux :
 
 \begin{enumerate}
     \item \textbf{Gestion des utilisateurs et des accès :} comptes, authentification sécurisée, rôles, permissions et contrôle d'accès par abonnement ;
     \item \textbf{Gestion du catalogue et des équipements :} référencement, caractéristiques techniques, identifiants uniques, QR codes et historique de traçabilité ;
-    \item \textbf{Gestion des stocks et des entrepôts :} stocks disponibles, entrées/sorties, entrepôts, mouvements et détection d'écarts ;
-    \item \textbf{Gestion des commandes et des expéditions :} suivi des commandes, préparation, expéditions, synchronisation avec Dolibarr et justificatifs ;
-    \item \textbf{Gestion des transferts :} initiation inter-dépôts, suivi de transit, réception en brouillon, preuves, gestion des écarts et validation ;
-    \item \textbf{Gestion des distributions et des bénéficiaires :} enregistrement des distributions (gratuites/subventionnées), identification des ménages, association des équipements et preuves ;
-    \item \textbf{Collecte des données et preuves sur le terrain :} coordonnées GPS automatiques, photographies, signatures, pièces justificatives, mode hors ligne et synchronisation ;
-    \item \textbf{Contrôle et gestion des anomalies :} détection des doublons QR, écarts de quantité, incohérences géographiques, alertes et historique des contrôles ;
+    \item \textbf{Gestion des stocks et des entrepôts :} stocks disponibles par entrepôt, affectation des produits aux entrepôts, sorties et réintégrations liées aux ventes, distributions, retours et rebuts, avec refus de tout ajustement conduisant à un stock négatif ;
+    \item \textbf{Gestion des ventes, des distributions et des bénéficiaires :} ventes par les revendeurs et agents, enregistrement des distributions (gratuites/subventionnées), identification des ménages, association des équipements, et pilotage des projets (régions, quotas de foyers, fenêtre de distribution avec compte à rebours) ;
+    \item \textbf{Service après-vente (SAV) :} retours (réintégration en stock), rebuts (blocage définitif du QR code), remplacements, garantie d'un mois et suivi d'usage chez les ménages bénéficiaires ;
+    \item \textbf{Collecte des données et preuves sur le terrain :} coordonnées GPS automatiques, photographies, pièces justificatives, mode hors ligne et synchronisation ;
+    \item \textbf{Contrôle et gestion des anomalies :} détection des doublons de QR codes, des anomalies d'import et de mouvements, alertes colorées et historique des contrôles ;
     \item \textbf{Tableaux de bord, indicateurs et reporting :} indicateurs opérationnels, suivi des flux, cartographie géographique, statistiques bénéficiaires et rapports d'aide à la décision.
 \end{enumerate}
 
 \subsubsection*{2. Limites du périmètre}
 
-Dans le cadre de cette première phase, le périmètre se concentre prioritairement sur les flux du module \textbf{COOKTRACE} et sur l'interconnexion avec Dolibarr pour les opérations commerciales. Les fonctions purement comptables, la paie, ainsi que la gestion financière interne des entreprises partenaires restent hors périmètre et demeurent sous la responsabilité de leurs outils dédiés.
+Dans le cadre de cette première phase, le périmètre se concentre prioritairement sur les flux du module \textbf{COOKTRACE} et sur l'interconnexion avec Dolibarr pour les opérations commerciales. Les fonctions purement comptables, la paie, ainsi que la gestion financière interne des entreprises partenaires restent hors périmètre et demeurent sous la responsabilité de leurs outils dédiés. De même, la gestion logistique amont (commandes, expéditions, livraisons, transferts entre entrepôts et contrôles d'inventaire) a été volontairement retirée de la plateforme : elle relève des outils de gestion des entreprises et de l'ERP, PHAOS TRACE se concentrant sur les flux actifs d'activation, de vente, de distribution et de service après-vente.
 
 % ==========================================
 % I.6 MÉTHODOLOGIE DE CONDUITE DU PROJET
@@ -357,13 +356,15 @@ La conduite du projet s'est appuyée sur une démarche itérative et incrémenta
         \hline
         S5--S6 & Catalogue/stock/vente de base + identifiant/QR ou première intégration API. & Flux initial fonctionnel. \\
         \hline
-        S7--S8 & Traçabilité distribution/localisation + premier test utilisateur. & MVP TRACE testé. \\
+        S7--S8 & Traçabilité vente/distribution/localisation + premier test utilisateur. & MVP TRACE testé. \\
         \hline
-        S9--S10 & SAV/garantie, dashboards, intégration FIELD/API, sécurité et corrections. & MVP stabilisé. \\
+        S9--S10 & SAV/garantie, dashboards, planification et quotas par région, intégration FIELD/API, sécurité et corrections. & MVP stabilisé. \\
         \hline
         S11--S12 & Pilote, documentation, formation, sauvegarde et roadmap suivante. & Version consolidée + transfert. \\
         \hline
     \end{tabular}
     \caption{\textit{Feuille de route du projet sur 3 mois (source : Annexe D PHAOS TRACE)}}
 \end{table}
+
+Au fil des itérations, le périmètre a été recentré sur les fonctionnalités à plus forte valeur pour les programmes de cuisson propre. Les flux logistiques de commande, d'expédition, de livraison, de transfert entre entrepôts et de contrôle d'inventaire ont été retirés de la plateforme (code, base de données, interfaces Web et mobile) à l'issue d'un audit de nettoyage, tandis que les entrepôts et l'affectation des produits à leur entrepôt ont été conservés. Les itérations suivantes ont enrichi les flux actifs : activation des QR codes, ventes par les revendeurs et agents, distributions aux ménages, SAV (retours, rebuts, remplacements, garantie et suivi d'usage), projets multi-régions avec quotas de foyers, planification de la distribution avec compte à rebours (Vert / Orange / Rouge) et rapport unifié selon la vue Entreprise ou Ministère.
 

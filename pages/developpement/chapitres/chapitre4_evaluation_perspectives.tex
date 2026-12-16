@@ -37,13 +37,13 @@ La mise en œuvre du PHAOS TRACE interfacé avec Dolibarr API expose le projet �
     \hline
     RT-05 & Mélange des données entre Dolibarr et PHAOS & Élevé / Faible & Séparation stricte : QR codes et preuves terrain exclusivement dans PHAOS ; Tiers et fiches sans QR dans Dolibarr. \\
     \hline
-    RF-01 & Double comptabilisation ou décrémentation prématurée du stock & Élevé / Moyenne & Mise en \textbf{brouillon} des quantités à déduire jusqu'à vérification et validation du Superadmin. \\
+    RF-01 & Import erroné ou stock incohérent (valeur négative) & Élevé / Moyenne & Mise en \textbf{brouillon} des imports jusqu'à vérification et validation du Superadmin, et refus de tout ajustement conduisant à un stock négatif. \\
     \hline
     RF-02 & Doublons de QR codes ou de numéros de série & Élevé / Moyenne & Génération normée, contrôle automatique et blocage immédiat (\texttt{bloqué}) avec alerte rouge et régénération ciblée. \\
     \hline
     RF-03 & Opérations sur produit rebuté/bloqué ou abonnement expiré & Élevé / Moyenne & Verrouillage automatique au Rebut, blocage des flux en anomalie et verrouillage de l'interface client à expiration. \\
     \hline
-    RF-04 & Erreurs de saisie ou preuves manquantes sur mobile & Moyen / Élevée & Champs obligatoires, capture photo/GPS imposée, listes déroulantes structurées et scoring de risque. \\
+    RF-04 & Erreurs de saisie ou preuves manquantes sur mobile & Moyen / Élevée & Champs obligatoires, capture photo/GPS imposée, listes déroulantes structurées et alertes classées par gravité. \\
     \hline
     RF-05 & Perte de lisibilité dans le suivi des garanties et anomalies & Moyen / Moyenne & Calcul automatique du pourcentage restant (1 mois) et historique horodaté lors du traitement (\texttt{réglé}). \\
     \hline

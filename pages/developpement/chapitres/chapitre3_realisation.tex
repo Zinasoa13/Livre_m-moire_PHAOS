@@ -74,7 +74,7 @@ Les principaux critères de sélection sont la robustesse, la sécurité, l'inte
 
 \textbf{Description :} NestJS est un framework Node.js basé sur TypeScript. Il structure les applications serveur autour de modules, de contrôleurs, de services, d'injection de dépendances et de composants tels que les gardes, filtres et intercepteurs.
 
-\textbf{Importance pour PHAOS TRACE :} NestJS constitue le socle de l'API. Il organise les modules métier relatifs aux produits, lots, stocks, entrepôts, inventaires, distributions, transferts, expéditions, QR codes, alertes, utilisateurs, abonnements et intégration Dolibarr. Cette architecture facilite l'évolution d'une plateforme comportant de nombreux domaines fonctionnels.
+\textbf{Importance pour PHAOS TRACE :} NestJS constitue le socle de l'API. Il organise les modules métier relatifs aux produits, lots, stocks, entrepôts, ventes, distributions, service après-vente, QR codes, alertes, utilisateurs, abonnements et intégration Dolibarr. Cette architecture facilite l'évolution d'une plateforme comportant de nombreux domaines fonctionnels.
 
 \textbf{Critères de sélection :}
 \begin{itemize}[label=\textbullet]
@@ -94,7 +94,7 @@ Les principaux critères de sélection sont la robustesse, la sécurité, l'inte
 
 \textbf{Description :} React est une bibliothèque JavaScript permettant de construire des interfaces utilisateur à partir de composants réutilisables et de l'état applicatif.
 
-\textbf{Importance pour PHAOS TRACE :} React est utilisé pour l'application web destinée aux tableaux de bord, aux imports, aux rapports, aux inventaires, aux stocks, aux produits, aux projets, aux utilisateurs et aux rapprochements. Les composants React rendent les écrans interactifs et favorisent la réutilisation des éléments d'interface.
+\textbf{Importance pour PHAOS TRACE :} React est utilisé pour l'application web destinée aux tableaux de bord, aux imports, aux rapports, aux stocks, aux produits, aux projets, aux utilisateurs et aux rapprochements. Les composants React rendent les écrans interactifs et favorisent la réutilisation des éléments d'interface.
 
 \textbf{Critères de sélection :}
 \begin{itemize}[label=\textbullet]
@@ -136,7 +136,7 @@ Les principaux critères de sélection sont la robustesse, la sécurité, l'inte
 
 \textbf{Description :} React Native permet de développer des applications mobiles avec React et JavaScript. Expo ajoute des outils, des API natives et un environnement simplifié pour créer, tester et déployer les applications.
 
-\textbf{Importance pour PHAOS TRACE :} Cette technologie alimente l'application mobile utilisée sur le terrain. Elle prend en charge les fonctions de lecture de QR codes, les inventaires, les transferts, les distributions, les expéditions, la géolocalisation, les photographies et le stockage local hors ligne.
+\textbf{Importance pour PHAOS TRACE :} Cette technologie alimente l'application mobile utilisée sur le terrain. Elle prend en charge les fonctions de lecture de QR codes, les ventes, les distributions, le service après-vente, la géolocalisation, les photographies et le stockage local hors ligne.
 
 \textbf{Critères de sélection :}
 \begin{itemize}[label=\textbullet]
@@ -176,7 +176,7 @@ Les principaux critères de sélection sont la robustesse, la sécurité, l'inte
 
 \textbf{Description :} TypeORM est un ORM TypeScript qui permet de modéliser les données, d'exécuter des requêtes, de gérer les relations et de produire des migrations pour une base relationnelle.
 
-\textbf{Importance pour PHAOS TRACE :} TypeORM constitue la couche de persistance de l'API avec PostgreSQL. Les entités représentent les produits, lots, stocks, entrepôts, utilisateurs, organisations, transferts et autres objets métier. Les migrations rendent les évolutions du schéma de base de données reproductibles.
+\textbf{Importance pour PHAOS TRACE :} TypeORM constitue la couche de persistance de l'API avec PostgreSQL. Les entités représentent les produits, lots, stocks, entrepôts, utilisateurs, organisations, ventes, distributions et autres objets métier. Les migrations rendent les évolutions du schéma de base de données reproductibles.
 
 \textbf{Critères de sélection :}
 \begin{itemize}[label=\textbullet]
@@ -220,7 +220,7 @@ Les principaux critères de sélection sont la robustesse, la sécurité, l'inte
 
 \textbf{Description :} PostgreSQL est un système de gestion de base de données relationnelle open-source conforme aux transactions ACID. PostGIS est son extension spécialisée dans les données géographiques.
 
-\textbf{Importance pour PHAOS TRACE :} PostgreSQL sert de stockage principal aux produits, lots, stocks, entrepôts, inventaires, distributions, expéditions, transferts, QR codes et informations utilisateurs. PostGIS apporte les capacités nécessaires à la représentation et à l'analyse des données géospatiales utilisées par les cartes et les localisations.
+\textbf{Importance pour PHAOS TRACE :} PostgreSQL sert de stockage principal aux produits, lots, stocks, entrepôts, ventes, distributions, retours, rebuts, QR codes et informations utilisateurs. PostGIS apporte les capacités nécessaires à la représentation et à l'analyse des données géospatiales utilisées par les cartes et les localisations.
 
 \textbf{Critères de sélection :}
 \begin{itemize}[label=\textbullet]
@@ -320,7 +320,7 @@ Les principaux critères de sélection sont la robustesse, la sécurité, l'inte
     \caption{\textit{Logo de Dolibarr ERP/CRM (source : \url{https://www.dolibarr.org/})}}
 \end{figure}
 
-\textbf{Description :} Dolibarr est une solution open-source de gestion ERP/CRM destinée aux produits, tiers, entrepôts, stocks, commandes et activités commerciales.
+\textbf{Description :} Dolibarr est une solution open-source de gestion ERP/CRM destinée aux produits, tiers, entrepôts, stocks, ventes et activités commerciales.
 
 \textbf{Importance pour PHAOS TRACE :} Dolibarr est intégré à l'API pour synchroniser les produits, les tiers et certaines opérations commerciales. Son utilisation évite de recréer les fonctions de gestion ERP déjà nécessaires aux organisations et permet à PHAOS TRACE de se concentrer sur la traçabilité opérationnelle.
 
@@ -375,11 +375,11 @@ L'architecture technique s'organise autour d'un backend central fédérant les i
         \node[grp, below=0.6cm of mob] (be) {
             \textbf{Backend PHAOS TRACE (API REST \& Métier)}\\[3pt]
             Auth, RBAC \& Abonnements (JWT + bcrypt) \quad|\quad Produits, Lots, Séries \& QR Codes\\
-            Inventaire, Contrôle Auto \& Scoring Risque \quad|\quad Mouvements (Vente, Distri, Transfert, SAV) \quad|\quad Alertes \& Brouillons
+            Contrôle Auto \& Gravité \quad|\quad Mouvements (Vente, Distribution, SAV) \quad|\quad Alertes \& Brouillons d'import
         };
 
         \node[nd, below=0.65cm of be, xshift=-4.3cm, text width=5.0cm, fill=gray!8] (db) {\textbf{Base de Données PostgreSQL}\\Utilisateurs, Abonnements, QR Codes,\\Stocks, Mouvements, Preuves, Alertes};
-        \node[nd, below=0.65cm of be, xshift=1.8cm, text width=4.6cm, fill=orange!6] (dl) {\textbf{Dolibarr API REST}\\Tiers, Fiches Produits sans QR,\\Commandes, BL, Factures, Stocks};
+        \node[nd, below=0.65cm of be, xshift=1.8cm, text width=4.6cm, fill=orange!6] (dl) {\textbf{Dolibarr API REST}\\Tiers, Fiches Produits sans QR,\\Factures de vente, Stocks};
         \node[nd, right=0.4cm of dl, text width=3.0cm, fill=orange!6] (ext) {\textbf{APIs Externes}\\Générateur QR Code\\Géolocalisation GPS};
 
         \draw[arr] (mob) -- node[right, font=\tiny]{HTTPS / JSON} (be);
@@ -390,7 +390,7 @@ L'architecture technique s'organise autour d'un backend central fédérant les i
     \caption{\textit{Architecture technique globale de PHAOS TRACE et ses interfaces}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce diagramme d'architecture technique met en lumière le rôle central du backend REST de PHAOS TRACE comme point d'orchestration unique entre les interfaces Web/Mobile, la base PostgreSQL, Dolibarr API et les services externes (génération de QR codes et géolocalisation GPS). Toute requête entrante est soumise à la vérification du jeton JWT, du rôle RBAC et de la validité de l'abonnement mensuel. Les QR codes (\texttt{image} et \texttt{code}) demeurent strictement cloisonnés dans la base PHAOS, tandis que les quantités reçues lors des transferts ou livraisons transitent par un état de brouillon avant validation finale par le Superadmin.
+\textbf{Interprétation générale :} Ce diagramme d'architecture technique met en lumière le rôle central du backend REST de PHAOS TRACE comme point d'orchestration unique entre les interfaces Web/Mobile, la base PostgreSQL, Dolibarr API et les services externes (génération de QR codes et géolocalisation GPS). Toute requête entrante est soumise à la vérification du jeton JWT, du rôle RBAC et de la validité de l'abonnement mensuel. Les QR codes (\texttt{image} et \texttt{code}) demeurent strictement cloisonnés dans la base PHAOS, tandis que les imports de produits transitent par un état de brouillon avant validation finale par le Superadmin.
 
 % ==========================================
 % III.3 TABLEAUX DE BORD, REPORTING, ACCÈS ET INTEROPÉRABILITÉ
