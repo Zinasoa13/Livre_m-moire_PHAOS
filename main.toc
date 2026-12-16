@@ -17,45 +17,45 @@
 \contentsline {subsection}{\numberline {II.11}Assurance qualité, plan stratégique 2027--2030 et contacts}{8}{subsection.11}%
 \contentsline {section}{I. CONTEXTE GÉNÉRAL DU PROJET}{10}{table.caption.10}%
 \contentsline {subsection}{\numberline {I.1}Présentation de l'entreprise d'accueil : PHAOS}{10}{subsection.12}%
-\contentsline {subsection}{\numberline {I.2}Présentation de PHAOS TRACE et identification du projet}{10}{subsection.13}%
-\contentsline {subsection}{\numberline {I.3}Contexte et problématique métier}{12}{subsection.14}%
-\contentsline {subsection}{\numberline {I.4}Objectifs et résultats attendus du projet}{12}{subsection.15}%
-\contentsline {subsection}{\numberline {I.5}Périmètre fonctionnel et limites du projet}{14}{subsection.16}%
-\contentsline {subsection}{\numberline {I.6}Méthodologie de conduite du projet}{15}{subsection.17}%
-\contentsline {section}{II. ANALYSE ET CONCEPTION}{17}{table.caption.13}%
-\contentsline {subsection}{\numberline {II.1}Analyse du système actuel et des pratiques de suivi des équipements}{17}{subsection.18}%
-\contentsline {subsection}{\numberline {II.2}Étude de l'existant et des solutions de traçabilité}{18}{subsection.19}%
-\contentsline {subsection}{\numberline {II.3}Expression des besoins fonctionnels et non fonctionnels}{21}{subsection.20}%
-\contentsline {subsection}{\numberline {II.4}Identification des acteurs, des rôles et des droits d'accès}{23}{subsection.21}%
-\contentsline {subsection}{\numberline {II.5}Analyse des processus métier et des flux de données}{24}{subsection.22}%
-\contentsline {subsection}{\numberline {II.6}Conception de l'architecture générale du système}{26}{subsection.23}%
-\contentsline {subsection}{\numberline {II.7}Modélisation des cas d'utilisation}{26}{subsection.24}%
-\contentsline {paragraph}{2.1 Mouvements logistiques et contrôle}{27}{paragraph*.20}%
-\contentsline {paragraph}{2.2 Mouvements de sortie finale}{28}{paragraph*.22}%
-\contentsline {subsection}{\numberline {II.8}Modélisation des données et diagramme de classes}{32}{subsection.25}%
-\contentsline {subsection}{\numberline {II.9}Conception des mécanismes de contrôle, de validation et de gestion des anomalies}{43}{subsection.26}%
-\contentsline {section}{III. RÉALISATION}{46}{figure.caption.41}%
-\contentsline {subsection}{\numberline {III.1}Choix et présentation des outils et technologies}{46}{subsection.27}%
-\contentsline {paragraph}{TypeScript}{46}{paragraph*.42}%
-\contentsline {paragraph}{JavaScript}{46}{paragraph*.44}%
-\contentsline {paragraph}{NestJS}{47}{paragraph*.46}%
-\contentsline {paragraph}{React}{47}{paragraph*.48}%
-\contentsline {paragraph}{Vite}{48}{paragraph*.50}%
-\contentsline {paragraph}{React Native avec Expo}{48}{paragraph*.52}%
-\contentsline {paragraph}{Zustand}{49}{paragraph*.54}%
-\contentsline {paragraph}{TypeORM}{49}{paragraph*.56}%
-\contentsline {paragraph}{Socket.IO}{50}{paragraph*.58}%
-\contentsline {paragraph}{PostgreSQL avec PostGIS}{50}{paragraph*.60}%
-\contentsline {paragraph}{Redis}{51}{paragraph*.62}%
-\contentsline {paragraph}{Docker et Docker Compose}{51}{paragraph*.64}%
-\contentsline {paragraph}{pnpm}{52}{paragraph*.66}%
-\contentsline {paragraph}{Jest}{52}{paragraph*.68}%
-\contentsline {paragraph}{Dolibarr}{53}{paragraph*.70}%
-\contentsline {paragraph}{MariaDB}{53}{paragraph*.72}%
-\contentsline {subsection}{\numberline {III.2}Structure générale de l'application et architecture technique}{53}{subsection.28}%
-\contentsline {subsection}{\numberline {III.3}Tableaux de bord, reporting, gestion des accès et interopérabilité}{54}{subsection.29}%
-\contentsline {section}{IV. ÉVALUATION DU PROJET ET PERSPECTIVES}{55}{subsection.29}%
-\contentsline {subsection}{\numberline {IV.1}Étude des risques techniques, fonctionnels et organisationnels}{55}{subsection.30}%
-\contentsline {subsection}{\numberline {IV.2}Coût de mise en œuvre et estimation des ressources nécessaires}{56}{subsection.31}%
-\contentsline {subsection}{\numberline {IV.3}Limites de la solution réalisée}{56}{subsection.32}%
-\contentsline {subsection}{\numberline {IV.4}Perspectives d'évolution et améliorations envisageables}{57}{subsection.33}%
+\contentsline {subsection}{\numberline {I.2}Présentation de PHAOS TRACE et identification du projet}{14}{subsection.13}%
+\contentsline {subsection}{\numberline {I.3}Contexte et problématique métier}{15}{subsection.14}%
+\contentsline {subsection}{\numberline {I.4}Objectifs et résultats attendus du projet}{16}{subsection.15}%
+\contentsline {subsection}{\numberline {I.5}Périmètre fonctionnel et limites du projet}{17}{subsection.16}%
+\contentsline {subsection}{\numberline {I.6}Méthodologie de conduite du projet}{18}{subsection.17}%
+\contentsline {section}{II. ANALYSE ET CONCEPTION}{20}{table.caption.17}%
+\contentsline {subsection}{\numberline {II.1}Analyse du système actuel et des pratiques de suivi des équipements}{20}{subsection.18}%
+\contentsline {subsection}{\numberline {II.2}Étude de l'existant et des solutions de traçabilité}{21}{subsection.19}%
+\contentsline {subsection}{\numberline {II.3}Expression des besoins fonctionnels et non fonctionnels}{24}{subsection.20}%
+\contentsline {subsection}{\numberline {II.4}Identification des acteurs, des rôles et des droits d'accès}{26}{subsection.21}%
+\contentsline {subsection}{\numberline {II.5}Analyse des processus métier et des flux de données}{27}{subsection.22}%
+\contentsline {subsection}{\numberline {II.6}Conception de l'architecture générale du système}{29}{subsection.23}%
+\contentsline {subsection}{\numberline {II.7}Modélisation des cas d'utilisation}{29}{subsection.24}%
+\contentsline {paragraph}{2.1 Mouvements logistiques et contrôle}{30}{paragraph*.24}%
+\contentsline {paragraph}{2.2 Mouvements de sortie finale}{31}{paragraph*.26}%
+\contentsline {subsection}{\numberline {II.8}Modélisation des données et diagramme de classes}{35}{subsection.25}%
+\contentsline {subsection}{\numberline {II.9}Conception des mécanismes de contrôle, de validation et de gestion des anomalies}{46}{subsection.26}%
+\contentsline {section}{III. RÉALISATION}{49}{figure.caption.45}%
+\contentsline {subsection}{\numberline {III.1}Choix et présentation des outils et technologies}{49}{subsection.27}%
+\contentsline {paragraph}{TypeScript}{49}{paragraph*.46}%
+\contentsline {paragraph}{JavaScript}{49}{paragraph*.48}%
+\contentsline {paragraph}{NestJS}{50}{paragraph*.50}%
+\contentsline {paragraph}{React}{50}{paragraph*.52}%
+\contentsline {paragraph}{Vite}{51}{paragraph*.54}%
+\contentsline {paragraph}{React Native avec Expo}{51}{paragraph*.56}%
+\contentsline {paragraph}{Zustand}{52}{paragraph*.58}%
+\contentsline {paragraph}{TypeORM}{52}{paragraph*.60}%
+\contentsline {paragraph}{Socket.IO}{53}{paragraph*.62}%
+\contentsline {paragraph}{PostgreSQL avec PostGIS}{53}{paragraph*.64}%
+\contentsline {paragraph}{Redis}{54}{paragraph*.66}%
+\contentsline {paragraph}{Docker et Docker Compose}{54}{paragraph*.68}%
+\contentsline {paragraph}{pnpm}{55}{paragraph*.70}%
+\contentsline {paragraph}{Jest}{55}{paragraph*.72}%
+\contentsline {paragraph}{Dolibarr}{56}{paragraph*.74}%
+\contentsline {paragraph}{MariaDB}{56}{paragraph*.76}%
+\contentsline {subsection}{\numberline {III.2}Structure générale de l'application et architecture technique}{56}{subsection.28}%
+\contentsline {subsection}{\numberline {III.3}Tableaux de bord, reporting, gestion des accès et interopérabilité}{57}{subsection.29}%
+\contentsline {section}{IV. ÉVALUATION DU PROJET ET PERSPECTIVES}{58}{subsection.29}%
+\contentsline {subsection}{\numberline {IV.1}Étude des risques techniques, fonctionnels et organisationnels}{58}{subsection.30}%
+\contentsline {subsection}{\numberline {IV.2}Coût de mise en œuvre et estimation des ressources nécessaires}{59}{subsection.31}%
+\contentsline {subsection}{\numberline {IV.3}Limites de la solution réalisée}{59}{subsection.32}%
+\contentsline {subsection}{\numberline {IV.4}Perspectives d'évolution et améliorations envisageables}{60}{subsection.33}%

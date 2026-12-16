@@ -1,0 +1,402 @@
+% ==========================================
+% PARTIE III : RÉALISATION
+% ==========================================
+
+\newpage
+
+\section*{III. RÉALISATION}
+\addcontentsline{toc}{section}{III. RÉALISATION}
+
+\setcounter{subsection}{0}
+\renewcommand{\thesubsection}{III.\arabic{subsection}}
+
+% ==========================================
+% III.1 CHOIX ET PRÉSENTATION DES OUTILS ET TECHNOLOGIES
+% ==========================================
+
+\subsection{Choix et présentation des outils et technologies}
+
+La plateforme PHAOS TRACE est une solution complète de traçabilité des produits, organisée autour d'une API centrale, d'une application web, d'une application mobile et de plusieurs services complémentaires. Les technologies suivantes ont été retenues pour assurer la cohérence du projet, la maintenabilité du code, le fonctionnement sur le terrain et la performance des traitements métier.
+
+Les principaux critères de sélection sont la robustesse, la sécurité, l'interopérabilité, la scalabilité, la disponibilité hors ligne, le coût des licences, la qualité de la documentation et la taille de la communauté.
+
+\subsubsection*{1. Langages de programmation}
+
+\paragraph{TypeScript}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/typescript.png}
+    \caption{\textit{Logo de TypeScript (source : \url{https://www.typescriptlang.org/})}}
+\end{figure}
+
+\textbf{Description :} TypeScript est un langage typé basé sur JavaScript. Il ajoute au JavaScript la vérification statique des types, l'autocomplétion et les outils de refactorisation nécessaires aux applications de grande taille.
+
+\textbf{Importance pour PHAOS TRACE :} TypeScript est utilisé dans les trois applications du projet : l'API, l'application web et l'application mobile. Le paquet \texttt{apps/\allowbreak packages/\allowbreak shared-types} permet également de partager certains types entre les différents composants. Cette approche améliore la cohérence des échanges entre le frontend, le backend et l'application terrain, tout en réduisant les erreurs liées aux données mal structurées.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Détection précoce des erreurs pendant la compilation ;
+    \item Interopérabilité avec les API, JSON et les bibliothèques JavaScript ;
+    \item Maintien d'une base technologique commune pour tout le monorepo ;
+    \item Écosystème npm vaste, open-source et fortement documenté.
+\end{itemize}
+
+\paragraph{JavaScript}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/javascript.png}
+    \caption{\textit{Logo de JavaScript (source : \url{https://developer.mozilla.org/fr/docs/Web/JavaScript})}}
+\end{figure}
+
+\textbf{Description :} JavaScript est le langage d'exécution standard des applications web et de nombreuses applications Node.js. Dans PHAOS TRACE, il constitue avec TypeScript la base technique des interfaces React et des services exécutés côté serveur.
+
+\textbf{Importance pour PHAOS TRACE :} JavaScript permet à Node.js d'exécuter l'API NestJS, de compiler les applications web avec Vite et de produire les scripts de développement, de test et de migration. Son interopérabilité est essentielle pour intégrer les bibliothèques, les API REST et les services tiers.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Exécution compatible avec les navigateurs modernes et Node.js ;
+    \item Forte disponibilité de bibliothèques spécialisées ;
+    \item Communauté importante et coût de licence nul ;
+    \item Bonne intégration avec les outils modernes de développement.
+\end{itemize}
+
+\subsubsection*{2. Frameworks et bibliothèques principales}
+
+\paragraph{NestJS}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/icons8-nestjs-logo-48.png}
+    \caption{\textit{Logo de NestJS (source : \url{https://nestjs.com/})}}
+\end{figure}
+
+\textbf{Description :} NestJS est un framework Node.js basé sur TypeScript. Il structure les applications serveur autour de modules, de contrôleurs, de services, d'injection de dépendances et de composants tels que les gardes, filtres et intercepteurs.
+
+\textbf{Importance pour PHAOS TRACE :} NestJS constitue le socle de l'API. Il organise les modules métier relatifs aux produits, lots, stocks, entrepôts, inventaires, distributions, transferts, expéditions, QR codes, alertes, utilisateurs, abonnements et intégration Dolibarr. Cette architecture facilite l'évolution d'une plateforme comportant de nombreux domaines fonctionnels.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Architecture modulaire adaptée aux applications métier complexes ;
+    \item Bonne prise en charge de TypeScript, des tests et de l'injection de dépendances ;
+    \item Support de l'authentification, des WebSockets, des tâches planifiées et des modules externes ;
+    \item Séparation claire des responsabilités et maintenance simplifiée.
+\end{itemize}
+
+\paragraph{React}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/react.png}
+    \caption{\textit{Logo de React (source : \url{https://react.dev/})}}
+\end{figure}
+
+\textbf{Description :} React est une bibliothèque JavaScript permettant de construire des interfaces utilisateur à partir de composants réutilisables et de l'état applicatif.
+
+\textbf{Importance pour PHAOS TRACE :} React est utilisé pour l'application web destinée aux tableaux de bord, aux imports, aux rapports, aux inventaires, aux stocks, aux produits, aux projets, aux utilisateurs et aux rapprochements. Les composants React rendent les écrans interactifs et favorisent la réutilisation des éléments d'interface.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Composants réutilisables et maintenables ;
+    \item Écosystème riche pour les formulaires, les cartes, les graphiques et les états ;
+    \item Excellente compatibilité avec TypeScript ;
+    \item Communauté mondiale et documentation abondante.
+\end{itemize}
+
+\paragraph{Vite}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/vite.png}
+    \caption{\textit{Logo de Vite (source : \url{https://vite.dev/})}}
+\end{figure}
+
+\textbf{Description :} Vite est un outil moderne de développement et de compilation des applications web. Il fournit un serveur de développement rapide, le remplacement à chaud des modules et une compilation optimisée pour la production.
+
+\textbf{Importance pour PHAOS TRACE :} Vite sert à lancer et construire l'application web React. Il accélère le cycle de développement et réduit les délais de compilation, tout en produisant des ressources optimisées pour le navigateur.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Démarrage rapide et retour immédiat pendant le développement ;
+    \item Build de production optimisé ;
+    \item Bonne intégration avec React et TypeScript ;
+    \item Configuration simple et adaptée aux projets modernes.
+\end{itemize}
+
+\paragraph{React Native avec Expo}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/react_native.png}
+    \hspace{1cm}
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/expo.png}
+    \caption{\textit{Logos de React Native et Expo (sources : \url{https://reactnative.dev/} et \url{https://expo.dev/})}}
+\end{figure}
+
+\textbf{Description :} React Native permet de développer des applications mobiles avec React et JavaScript. Expo ajoute des outils, des API natives et un environnement simplifié pour créer, tester et déployer les applications.
+
+\textbf{Importance pour PHAOS TRACE :} Cette technologie alimente l'application mobile utilisée sur le terrain. Elle prend en charge les fonctions de lecture de QR codes, les inventaires, les transferts, les distributions, les expéditions, la géolocalisation, les photographies et le stockage local hors ligne.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Partage de compétences avec l'application web React ;
+    \item Accès simplifié aux fonctionnalités natives nécessaires au terrain ;
+    \item Possibilité de couvrir Android, iOS et le web depuis un socle proche ;
+    \item Écosystème actif et mises à jour rapides.
+\end{itemize}
+
+\paragraph{Zustand}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/zustand.png}
+    \caption{\textit{Logo de Zustand (source : \url{https://zustand-demo.pmnd.rs/})}}
+\end{figure}
+
+\textbf{Description :} Zustand est une bibliothèque légère de gestion d'état pour React et React Native.
+
+\textbf{Importance pour PHAOS TRACE :} Elle est utilisée sur le web et sur le mobile pour gérer notamment l'état de connexion et d'autres données applicatives accessibles à plusieurs écrans. Elle évite l'ajout de mécanismes trop lourds tout en maintenant une logique d'état centralisée et prévisible.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item API simple avec peu de code répétitif ;
+    \item Compatibilité avec React et React Native ;
+    \item Faible empreinte de dépendance ;
+    \item Mise à jour réactive des composants consommateurs.
+\end{itemize}
+
+\paragraph{TypeORM}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/typeorm_dark.png}
+    \caption{\textit{Logo de TypeORM (source : \url{https://typeorm.io/})}}
+\end{figure}
+
+\textbf{Description :} TypeORM est un ORM TypeScript qui permet de modéliser les données, d'exécuter des requêtes, de gérer les relations et de produire des migrations pour une base relationnelle.
+
+\textbf{Importance pour PHAOS TRACE :} TypeORM constitue la couche de persistance de l'API avec PostgreSQL. Les entités représentent les produits, lots, stocks, entrepôts, utilisateurs, organisations, transferts et autres objets métier. Les migrations rendent les évolutions du schéma de base de données reproductibles.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Types TypeScript cohérents avec les entités de NestJS ;
+    \item Support des relations, transactions et migrations ;
+    \item Compatibilité avec PostgreSQL ;
+    \item Centralisation des changements de schéma.
+\end{itemize}
+
+\paragraph{Socket.IO}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/socketio.png}
+    \caption{\textit{Logo de Socket.IO (source : \url{https://socket.io/})}}
+\end{figure}
+
+\textbf{Description :} Socket.IO est une bibliothèque de communication bidirectionnelle en temps réel entre un serveur et des clients web ou mobiles.
+
+\textbf{Importance pour PHAOS TRACE :} Le backend expose des fonctionnalités WebSocket pour transmettre des événements en temps réel, notamment les alertes liées aux QR codes. Sur le web, le client reçoit ces informations afin d'actualiser immédiatement les écrans concernés.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Communication temps réel avec reconnexion automatique ;
+    \item Compatibilité avec les navigateurs et les applications mobiles ;
+    \item Support des événements et des groupes de communication ;
+    \item Réduction du besoin de polling périodique.
+\end{itemize}
+
+\subsubsection*{3. Bases de données et services d'infrastructure}
+
+\paragraph{PostgreSQL avec PostGIS}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/postgresql.png}
+    \hspace{1cm}
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/postgis.png}
+    \caption{\textit{Logos de PostgreSQL et PostGIS (sources : \url{https://www.postgresql.org/} et \url{https://postgis.net/})}}
+\end{figure}
+
+\textbf{Description :} PostgreSQL est un système de gestion de base de données relationnelle open-source conforme aux transactions ACID. PostGIS est son extension spécialisée dans les données géographiques.
+
+\textbf{Importance pour PHAOS TRACE :} PostgreSQL sert de stockage principal aux produits, lots, stocks, entrepôts, inventaires, distributions, expéditions, transferts, QR codes et informations utilisateurs. PostGIS apporte les capacités nécessaires à la représentation et à l'analyse des données géospatiales utilisées par les cartes et les localisations.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Fiabilité transactionnelle et intégrité des données ;
+    \item Gestion avancée des relations et des types de données ;
+    \item Capacités géospatiales via PostGIS ;
+    \item Scalabilité, absence de licence et communauté mature.
+\end{itemize}
+
+\paragraph{Redis}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/redis.png}
+    \caption{\textit{Logo de Redis (source : \url{https://redis.io/})}}
+\end{figure}
+
+\textbf{Description :} Redis est un magasin de données en mémoire utilisé pour le cache, les files de traitement, les compteurs et certaines communications rapides entre composants.
+
+\textbf{Importance pour PHAOS TRACE :} Redis est intégré à l'infrastructure du projet pour accélérer les traitements qui bénéficient d'une mémoire rapide et pour prendre en charge les mécanismes asynchrones de l'API. Il permet notamment de réduire la charge sur PostgreSQL pour les opérations temporaires.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Temps d'accès très faible ;
+    \item Structures de données adaptées au cache et aux files ;
+    \item Forte capacité de montée en charge ;
+    \item Intégration simple avec Node.js et NestJS.
+\end{itemize}
+
+\paragraph{Docker et Docker Compose}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/docker.png}
+    \caption{\textit{Logo de Docker (source : \url{https://www.docker.com/})}}
+\end{figure}
+
+\textbf{Description :} Docker permet d'exécuter des applications dans des conteneurs isolés. Docker Compose coordonne plusieurs conteneurs à partir d'un fichier de configuration unique.
+
+\textbf{Importance pour PHAOS TRACE :} Docker Compose démarre PostgreSQL/PostGIS et Redis avec des configurations reproductibles. Il permet également de lancer séparément Dolibarr avec MariaDB. Cette séparation simplifie l'installation, les tests et l'environnement de développement.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Reproduction fiable de l'environnement ;
+    \item Isolation des bases de données et des services ;
+    \item Démarrage et arrêt rapides ;
+    \item Adaptation à plusieurs systèmes d'exploitation.
+\end{itemize}
+
+\subsubsection*{4. Gestionnaire de dépendances, tests et intégration ERP}
+
+\paragraph{pnpm}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/pnpm.png}
+    \caption{\textit{Logo de pnpm (source : \url{https://pnpm.io/})}}
+\end{figure}
+
+\textbf{Description :} pnpm est un gestionnaire de paquets orienté monorepo. Il utilise un stockage optimisé des dépendances et garantit des relations explicites entre les applications et les paquets.
+
+\textbf{Importance pour PHAOS TRACE :} Le dépôt est organisé en monorepo avec des workspaces pour \texttt{apps/*} et \texttt{packages/*}. pnpm permet d'installer les dépendances une seule fois, d'exécuter une commande sur une application précise et de partager le paquet \texttt{@phaos/shared-types}.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Gestion efficace de l'espace disque ;
+    \item Support natif des workspaces ;
+    \item Cohérence des dépendances internes ;
+    \item Exécution ciblée des scripts par application.
+\end{itemize}
+
+\paragraph{Jest}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/jest.png}
+    \caption{\textit{Logo de Jest (source : \url{https://jestjs.io/})}}
+\end{figure}
+
+\textbf{Description :} Jest est un environnement de test JavaScript et TypeScript proposant les assertions, les mocks, les tests unitaires, les tests d'intégration et les rapports de couverture.
+
+\textbf{Importance pour PHAOS TRACE :} Jest est utilisé sur l'API pour tester les services, contrôleurs, modules de sécurité, synchronisations Dolibarr et règles métier. Il est également employé pour les tests unitaires de l'application mobile, afin de vérifier les comportements critiques avant intégration.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Exécution rapide des tests unitaires ;
+    \item Intégration avec TypeScript et TypeORM ;
+    \item Fonctionnalités de mock adaptées aux dépendances externes ;
+    \item Rapport de couverture utilisable pour suivre la qualité.
+\end{itemize}
+
+\paragraph{Dolibarr}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/dolibarr.png}
+    \caption{\textit{Logo de Dolibarr ERP/CRM (source : \url{https://www.dolibarr.org/})}}
+\end{figure}
+
+\textbf{Description :} Dolibarr est une solution open-source de gestion ERP/CRM destinée aux produits, tiers, entrepôts, stocks, commandes et activités commerciales.
+
+\textbf{Importance pour PHAOS TRACE :} Dolibarr est intégré à l'API pour synchroniser les produits, les tiers et certaines opérations commerciales. Son utilisation évite de recréer les fonctions de gestion ERP déjà nécessaires aux organisations et permet à PHAOS TRACE de se concentrer sur la traçabilité opérationnelle.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Interopérabilité via API HTTP ;
+    \item Fonctionnalités ERP existantes et extensibles ;
+    \item Réduction du développement des fonctions commerciales ;
+    \item Solution open-source déployable localement avec Docker.
+\end{itemize}
+
+\paragraph{MariaDB}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=1.8cm,keepaspectratio]{pages/developpement/technologies/icons/mariadb.png}
+    \caption{\textit{Logo de MariaDB (source : \url{https://mariadb.org/})}}
+\end{figure}
+
+\textbf{Description :} MariaDB est un système de gestion de base de données relationnelle open-source compatible avec les environnements MySQL.
+
+\textbf{Importance pour PHAOS TRACE :} MariaDB sert de base de données au conteneur Dolibarr. Sa séparation avec PostgreSQL permet de conserver une infrastructure cohérente : PostgreSQL pour PHAOS TRACE et MariaDB pour les données propres à Dolibarr.
+
+\textbf{Critères de sélection :}
+\begin{itemize}[label=\textbullet]
+    \item Compatibilité avec Dolibarr ;
+    \item Robustesse, disponibilité et absence de licence ;
+    \item Déploiement simple avec Docker Compose ;
+    \item Isolation des données ERP et traçabilité.
+\end{itemize}
+
+% ==========================================
+% III.2 STRUCTURE GÉNÉRALE DE L'APPLICATION ET ARCHITECTURE TECHNIQUE
+% ==========================================
+
+\subsection{Structure générale de l'application et architecture technique}
+
+L'architecture technique s'organise autour d'un backend central fédérant les interfaces Web et Mobile, la base de données PostgreSQL, Dolibarr API et les services externes (QR code et GPS).
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=0.45cm,
+        grp/.style={rectangle, rounded corners=4pt, draw=blue!55!black, fill=blue!4, text width=14.2cm, align=center, inner sep=5pt, font=\scriptsize},
+        nd/.style={rectangle, rounded corners=3pt, draw=gray!70, fill=white, align=center, inner sep=3pt, font=\scriptsize},
+        arr/.style={<->, >=Stealth, thick, blue!55!black},
+        darr/.style={-{Stealth[length=2mm]}, dashed, orange!80!black}
+    ]
+        \node[grp] (web) {\textbf{Interfaces Web :} Dashboard Superadmin \quad|\quad Dashboards Clients (Entreprise / Bailleur / Ministère)};
+        \node[grp, below=0.3cm of web] (mob) {\textbf{Applications Mobiles :} App Responsable Stock \quad|\quad App Agent Terrain (Indépendant) \quad|\quad App Resp. Entreprise};
+
+        \node[grp, below=0.6cm of mob] (be) {
+            \textbf{Backend PHAOS TRACE (API REST \& Métier)}\\[3pt]
+            Auth, RBAC \& Abonnements (JWT + bcrypt) \quad|\quad Produits, Lots, Séries \& QR Codes\\
+            Inventaire, Contrôle Auto \& Scoring Risque \quad|\quad Mouvements (Vente, Distri, Transfert, SAV) \quad|\quad Alertes \& Brouillons
+        };
+
+        \node[nd, below=0.65cm of be, xshift=-4.3cm, text width=5.0cm, fill=gray!8] (db) {\textbf{Base de Données PostgreSQL}\\Utilisateurs, Abonnements, QR Codes,\\Stocks, Mouvements, Preuves, Alertes};
+        \node[nd, below=0.65cm of be, xshift=1.8cm, text width=4.6cm, fill=orange!6] (dl) {\textbf{Dolibarr API REST}\\Tiers, Fiches Produits sans QR,\\Commandes, BL, Factures, Stocks};
+        \node[nd, right=0.4cm of dl, text width=3.0cm, fill=orange!6] (ext) {\textbf{APIs Externes}\\Générateur QR Code\\Géolocalisation GPS};
+
+        \draw[arr] (mob) -- node[right, font=\tiny]{HTTPS / JSON} (be);
+        \draw[arr] (be) -- (db);
+        \draw[arr] (be) -- node[right, font=\tiny]{REST API} (dl);
+        \draw[darr] (be) -| (ext);
+    \end{tikzpicture}
+    \caption{\textit{Architecture technique globale de PHAOS TRACE et ses interfaces}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme d'architecture technique met en lumière le rôle central du backend REST de PHAOS TRACE comme point d'orchestration unique entre les interfaces Web/Mobile, la base PostgreSQL, Dolibarr API et les services externes (génération de QR codes et géolocalisation GPS). Toute requête entrante est soumise à la vérification du jeton JWT, du rôle RBAC et de la validité de l'abonnement mensuel. Les QR codes (\texttt{image} et \texttt{code}) demeurent strictement cloisonnés dans la base PHAOS, tandis que les quantités reçues lors des transferts ou livraisons transitent par un état de brouillon avant validation finale par le Superadmin.
+
+% ==========================================
+% III.3 TABLEAUX DE BORD, REPORTING, ACCÈS ET INTEROPÉRABILITÉ
+% ==========================================
+
+\subsection{Tableaux de bord, reporting, gestion des accès et interopérabilité}
+
+Ce volet sécurise l'accès à la plateforme et consolide le pilotage décisionnel. La gestion des utilisateurs repose sur la synchronisation des tiers vers Dolibarr, la génération de mots de passe hachés par bcrypt, l'authentification JWT et le contrôle d'accès par rôle. Les comptes clients bénéficient d'abonnements mensuels avec calcul du pourcentage restant, verrouillage automatique à expiration et réactivation en un clic. Enfin, des tableaux de bord dédiés aux bailleurs, ministères et entreprises, couplés à la cartographie des points de vente, préparent l'intégration directe des collectes terrain PHAOS FIELD.
+
