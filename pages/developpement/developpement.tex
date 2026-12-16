@@ -1286,55 +1286,7 @@ L'architecture technique s'organise autour d'un backend central fédérant les i
 \textbf{Interprétation générale :} Ce diagramme d'architecture technique met en lumière le rôle central du backend REST de PHAOS TRACE comme point d'orchestration unique entre les interfaces Web/Mobile, la base PostgreSQL, Dolibarr API et les services externes (génération de QR codes et géolocalisation GPS). Toute requête entrante est soumise à la vérification du jeton JWT, du rôle RBAC et de la validité de l'abonnement mensuel. Les QR codes (\texttt{image} et \texttt{code}) demeurent strictement cloisonnés dans la base PHAOS, tandis que les quantités reçues lors des transferts ou livraisons transitent par un état de brouillon avant validation finale par le Superadmin.
 
 % ==========================================
-% III.3 FONCTIONNALITÉ 1 : CATALOGUE ET CONFORMITÉ PRODUITS
-% ==========================================
-
-\subsection{Catalogue et conformité produits}
-
-L'implémentation de ce module structure le référencement des équipements à travers la modélisation des lots d'importation et des fiches produits. Lors du téléversement de fichiers Excel, le système calcule une empreinte cryptographique SHA-256 pour prévenir les doubles imports, extrait et normalise les caractéristiques techniques, puis génère des numéros de série séquentiels et des codes de lot uniques. Un moteur de contrôle automatique vérifie les seuils de conformité thermique et dimensionnelle avant de proposer au Superadmin une interface web d'aperçu, d'édition en ligne et de sauvegarde locale.
-
-% ==========================================
-% III.4 FONCTIONNALITÉ 2 : GESTION DES STOCKS ET MOUVEMENTS
-% ==========================================
-
-\subsection{Gestion des stocks et mouvements}
-
-Ce module assure la traçabilité des entrepôts, des réceptions physiques et des transferts inter-dépôts. Sur mobile, le responsable stock soumet les inventaires avec photos obligatoires et géolocalisation GPS automatique, évalués par un algorithme de scoring de risque (distance de Haversine) générant des alertes en cas d'écart. Pour les transferts, les agents déclarent le départ (unités en transit) et la réception en état de brouillon. Le Superadmin rapproche ensuite les quantités et justificatifs sur le portail web afin de valider la mise à jour atomique des stocks, régulariser ou bloquer l'opération.
-
-% ==========================================
-% III.5 FONCTIONNALITÉ 3 : IDENTIFICATION ET QR CODES
-% ==========================================
-
-\subsection{Identification et QR codes}
-
-L'identification unitaire repose sur un service de génération de QR codes haute résolution (correction d'erreur élevée) persistés en base avec le statut initial \texttt{non-attribué} et exportables en planches PDF prêtes pour l'impression. Conformément à l'architecture, seules les fiches descriptives sans QR code sont synchronisées vers Dolibarr. Avant toute activation en masse, un moteur vérifie l'unicité intra-lot et inter-lots, bloque les doublons avec alerte rouge et permet leur régénération unitaire. L'identification rapide s'effectue par recherche textuelle ou scan caméra sur web et mobile.
-
-% ==========================================
-% III.6 FONCTIONNALITÉ 4 : VENTES, AFFECTATION ET DISTRIBUTION TERRAIN
-% ==========================================
-
-\subsection{Ventes, affectation et distribution terrain}
-
-Ce pôle couvre trois flux opérationnels complémentaires. Les commandes validées sont synchronisées avec Dolibarr pour réserver les produits, suivre l'expédition et la livraison mobile (photos, GPS), puis rapprocher le bon de livraison du brouillon système avant déduction du stock. Les ventes terrain des revendeurs génèrent automatiquement la facture payée dans Dolibarr et basculent le QR code à \texttt{vendu}. Enfin, les distributions gratuites ou subventionnées aux ménages bénéficiaires intègrent la capture GPS verrouillée, les preuves photographiques, la décrémentation atomique du stock ainsi qu'un cache local avec synchronisation hors ligne différée.
-
-% ==========================================
-% III.7 FONCTIONNALITÉ 5 : LOCALISATION ET HISTORIQUE COMPLET
-% ==========================================
-
-\subsection{Localisation et historique complet}
-
-Ce module garantit la restitution complète du cycle de vie de chaque équipement. La consultation unitaire fusionne les métadonnées commerciales récupérées de Dolibarr (avec mise en cache et mode dégradé) et les événements internes assemblés dans une frise chronologique détaillée incluant preuves et anomalies. Une cartographie interactive Leaflet/OpenStreetMap retrace les entrepôts, points de vente et lieux de distribution avec filtres dynamiques, tout en assurant un cloisonnement strict des données par organisation.
-
-% ==========================================
-% III.8 FONCTIONNALITÉ 6 : GARANTIE, SAV ET INCIDENTS
-% ==========================================
-
-\subsection{Garantie, SAV et incidents}
-
-Le service après-vente encadre les retours en stock, les mises au rebut et le suivi d'usage. Toute vente ou distribution active automatiquement une garantie d'un mois suivie en temps réel par jauge sur l'interface d'administration. Sur mobile, les agents enregistrent les retours (réintégration en stock), les rebuts (sortie définitive et blocage irréversible du QR code) ainsi que les visites de suivi d'usage auprès des ménages (sensibilisation, incidents et satisfaction). Le Superadmin arbitre ensuite chaque dossier SAV vers un retour ou un rebut audité.
-
-% ==========================================
-% III.9 FONCTIONNALITÉ 7 : TABLEAUX DE BORD, REPORTING, ACCÈS ET INTEROPÉRABILITÉ
+% III.3 TABLEAUX DE BORD, REPORTING, ACCÈS ET INTEROPÉRABILITÉ
 % ==========================================
 
 \subsection{Tableaux de bord, reporting, gestion des accès et interopérabilité}

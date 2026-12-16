@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.4)  7 DEC 2026 22:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.4)  16 DEC 2026 19:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -814,24 +814,54 @@ Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \backup@length=\skip59
 \ar@cellbox=\box88
 )
+(E:\installs\miktex\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen309
+\TX@old@table=\dimen310
+\TX@old@col=\dimen311
+\TX@target=\dimen312
+\TX@delta=\dimen313
+\TX@cols=\count362
+\TX@ftn=\toks48
+)
+(E:\installs\miktex\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen314
+\lightrulewidth=\dimen315
+\cmidrulewidth=\dimen316
+\belowrulesep=\dimen317
+\belowbottomsep=\dimen318
+\aboverulesep=\dimen319
+\abovetopsep=\dimen320
+\cmidrulesep=\dimen321
+\cmidrulekern=\dimen322
+\defaultaddspace=\dimen323
+\@cmidla=\count363
+\@cmidlb=\count364
+\@aboverulesep=\dimen324
+\@belowrulesep=\dimen325
+\@thisruleclass=\count365
+\@lastruleclass=\count366
+\@thisrulewidth=\dimen326
+)
 (E:\installs\miktex\tex/latex/tools\longtable.sty
 Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
 \LTleft=\skip60
 \LTright=\skip61
 \LTpre=\skip62
 \LTpost=\skip63
-\LTchunksize=\count362
-\LTcapwidth=\dimen309
+\LTchunksize=\count367
+\LTcapwidth=\dimen327
 \LT@head=\box89
 \LT@firsthead=\box90
 \LT@foot=\box91
 \LT@lastfoot=\box92
 \LT@gbox=\box93
-\LT@cols=\count363
-\LT@rows=\count364
-\c@LT@tables=\count365
-\c@LT@chunks=\count366
-\LT@p@ftn=\toks48
+\LT@cols=\count368
+\LT@rows=\count369
+\c@LT@tables=\count370
+\c@LT@chunks=\count371
+\LT@p@ftn=\toks49
 )
 (E:\installs\miktex\tex/latex/cellspace\cellspace.sty
 Package: cellspace 2026/01/24 v1.9.1a Spacing table cells (JN)
@@ -841,15 +871,15 @@ Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 )
 (E:\installs\miktex\tex/latex/tools\calc.sty
 Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
-\calc@Acount=\count367
-\calc@Bcount=\count368
-\calc@Adimen=\dimen310
-\calc@Bdimen=\dimen311
+\calc@Acount=\count372
+\calc@Bcount=\count373
+\calc@Adimen=\dimen328
+\calc@Bdimen=\dimen329
 \calc@Askip=\skip64
 \calc@Bskip=\skip65
 LaTeX Info: Redefining \setlength on input line 86.
 LaTeX Info: Redefining \addtolength on input line 87.
-\calc@Ccount=\count369
+\calc@Ccount=\count374
 \calc@Cskip=\skip66
 )
 (E:\installs\miktex\tex/latex/xkeyval\xkeyval.sty
@@ -857,16 +887,16 @@ Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
 
 (E:\installs\miktex\tex/generic/xkeyval\xkeyval.tex
 (E:\installs\miktex\tex/generic/xkeyval\xkvutils.tex
-\XKV@toks=\toks49
-\XKV@tempa@toks=\toks50
+\XKV@toks=\toks50
+\XKV@tempa@toks=\toks51
 )
-\XKV@depth=\count370
+\XKV@depth=\count375
 File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
 ))
-\cellspacetoplimit=\dimen312
-\cellspacebottomlimit=\dimen313
-\cellspace@firstht=\dimen314
-\cellspace@lastdp=\dimen315
+\cellspacetoplimit=\dimen330
+\cellspacebottomlimit=\dimen331
+\cellspace@firstht=\dimen332
+\cellspace@lastdp=\dimen333
 )
 (E:\installs\miktex\tex/latex/caption\subcaption.sty
 Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
@@ -876,19 +906,19 @@ Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
 (E:\installs\miktex\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen316
-\captionmargin=\dimen317
-\caption@leftmargin=\dimen318
-\caption@rightmargin=\dimen319
-\caption@width=\dimen320
-\caption@indent=\dimen321
-\caption@parindent=\dimen322
-\caption@hangindent=\dimen323
+\caption@tempdima=\dimen334
+\captionmargin=\dimen335
+\caption@leftmargin=\dimen336
+\caption@rightmargin=\dimen337
+\caption@width=\dimen338
+\caption@indent=\dimen339
+\caption@parindent=\dimen340
+\caption@hangindent=\dimen341
 Package caption Info: Standard document class detected.
 Package caption Info: french babel package is loaded.
 )
-\c@caption@flags=\count371
-\c@continuedfloat=\count372
+\c@caption@flags=\count376
+\c@continuedfloat=\count377
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
@@ -898,27 +928,27 @@ Package caption Info: longtable package is loaded.
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 ))
 Package caption Info: New subtype `subfigure' on input line 238.
-\c@subfigure=\count373
+\c@subfigure=\count378
 Package caption Info: New subtype `subtable' on input line 238.
-\c@subtable=\count374
+\c@subtable=\count379
 )
 (E:\installs\miktex\tex/latex/placeins\placeins.sty
 Package: placeins 2005/04/18  v 2.2
 )
 (E:\installs\miktex\tex/latex/microtype\microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
-\MT@toks=\toks51
+\MT@toks=\toks52
 \MT@tempbox=\box94
-\MT@count=\count375
+\MT@count=\count380
 LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
 LaTeX Info: Redefining \leftprotrusion on input line 1085.
-\MT@prot@toks=\toks52
+\MT@prot@toks=\toks53
 LaTeX Info: Redefining \rightprotrusion on input line 1104.
 LaTeX Info: Redefining \textls on input line 1449.
-\MT@outer@kern=\dimen324
+\MT@outer@kern=\dimen342
 LaTeX Info: Redefining \microtypecontext on input line 2053.
 LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
-\MT@listname@count=\count376
+\MT@listname@count=\count381
 
 (E:\installs\miktex\tex/latex/microtype\microtype-pdftex.def
 File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
@@ -934,9 +964,9 @@ File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
 )
 LaTeX Info: Redefining \microtypesetup on input line 3065.
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 53.
-Package hyperref Info: Option `pageanchor' set `false' on input line 53.
-\c@phaos@anchor=\count377
+Package hyperref Info: Option `colorlinks' set `true' on input line 55.
+Package hyperref Info: Option `pageanchor' set `false' on input line 55.
+\c@phaos@anchor=\count382
 \phaos@tocin=\read5
 \phaos@tocout=\write4
 ) (pagination.tex)
@@ -1009,17 +1039,17 @@ LaTeX Info: Redefining \degres on input line 19.
 
 (E:\installs\miktex\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count378
-\scratchdimen=\dimen325
+\scratchcounter=\count383
+\scratchdimen=\dimen343
 \scratchbox=\box95
-\nofMPsegments=\count379
-\nofMParguments=\count380
-\everyMPshowfont=\toks53
-\MPscratchCnt=\count381
-\MPscratchDim=\dimen326
-\MPnumerator=\count382
-\makeMPintoPDFobject=\count383
-\everyMPtoPDFconversion=\toks54
+\nofMPsegments=\count384
+\nofMParguments=\count385
+\everyMPshowfont=\toks54
+\MPscratchCnt=\count386
+\MPscratchDim=\dimen344
+\MPnumerator=\count387
+\makeMPintoPDFobject=\count388
+\everyMPtoPDFconversion=\toks55
 ) (E:\installs\miktex\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -1028,7 +1058,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 (E:\installs\miktex\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-\c@lstlisting=\count384
+\c@lstlisting=\count389
 Package hyperref Info: Link coloring ON on input line 19.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
@@ -1098,22 +1128,44 @@ ments.tex) [1
 
 ] [2])
 (pages/presentation_insi/PresentationINSI.tex
-<pages/presentation_insi/insi_organigramme.png, id=222, 770.88pt x 578.16pt>
-File: pages/presentation_insi/insi_organigramme.png Graphic file (type png)
-<use pages/presentation_insi/insi_organigramme.png>
-Package pdftex.def Info: pages/presentation_insi/insi_organigramme.png  used on
- input line 64.
-(pdftex.def)             Requested size: 455.23872pt x 341.42903pt.
- [3] [4 <./pages/presentation_insi/insi_organigramme.png>] [5] [6] [7] [8] [9] 
-[10])
-(pages/developpement/developpement.tex [11] [12] [13] [14] [15] [16] [17]
-[18] [19]
+<pages/presentation_insi/insi/organigramme_insi.jpeg, id=221, 1606.0pt x 877.27
+75pt>
+File: pages/presentation_insi/insi/organigramme_insi.jpeg Graphic file (type jp
+g)
+<use pages/presentation_insi/insi/organigramme_insi.jpeg>
+Package pdftex.def Info: pages/presentation_insi/insi/organigramme_insi.jpeg  u
+sed on input line 47.
+(pdftex.def)             Requested size: 459.50368pt x 251.00388pt.
+ [3] [4 <./pages/presentation_insi/insi/organigramme_insi.jpeg>] [5] [6]
+<pages/presentation_insi/insi/figure2.png, id=247, 581.7735pt x 249.66pt>
+File: pages/presentation_insi/insi/figure2.png Graphic file (type png)
+<use pages/presentation_insi/insi/figure2.png>
+Package pdftex.def Info: pages/presentation_insi/insi/figure2.png  used on inpu
+t line 170.
+(pdftex.def)             Requested size: 459.52501pt x 197.19876pt.
+<pages/presentation_insi/insi/figure3.png, id=248, 581.7735pt x 249.66pt>
+File: pages/presentation_insi/insi/figure3.png Graphic file (type png)
+<use pages/presentation_insi/insi/figure3.png>
+Package pdftex.def Info: pages/presentation_insi/insi/figure3.png  used on inpu
+t line 177.
+(pdftex.def)             Requested size: 459.52501pt x 197.19876pt.
+ [7 <./pages/presentation_insi/insi/figure2.png> <./pages/presentation_insi/ins
+i/figure3.png>]
+<pages/presentation_insi/insi/figure4.png, id=256, 581.7735pt x 249.66pt>
+File: pages/presentation_insi/insi/figure4.png Graphic file (type png)
+<use pages/presentation_insi/insi/figure4.png>
+Package pdftex.def Info: pages/presentation_insi/insi/figure4.png  used on inpu
+t line 196.
+(pdftex.def)             Requested size: 459.52501pt x 197.19876pt.
+ [8 <./pages/presentation_insi/insi/figure4.png>] [9]) (pages/developpement/dev
+eloppement.tex [10]
+[11] [12] [13] [14] [15] [16] [17] [18]
 pages/developpement/developpement.tex:354: ignored error: Infinite glue shrinka
-ge found in box being split [20]
+ge found in box being split [19]
 pages/developpement/developpement.tex:354: ignored error: Infinite glue shrinka
-ge found in box being split [21] [22] [23] [24] [25] [26] [27]
+ge found in box being split [20] [21] [22] [23] [24] [25] [26]
 <pages/developpement/images/usecase_v2/module-1-generation-et-activation-des-qr
--codes.png, id=363, 1747.52875pt x 732.7375pt>
+-codes.png, id=378, 1747.52875pt x 732.7375pt>
 File: pages/developpement/images/usecase_v2/module-1-generation-et-activation-d
 es-qr-codes.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-1-generation-et-activation-de
@@ -1122,7 +1174,7 @@ Package pdftex.def Info: pages/developpement/images/usecase_v2/module-1-generat
 ion-et-activation-des-qr-codes.png  used on input line 566.
 (pdftex.def)             Requested size: 483.67839pt x 202.80598pt.
 <pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistiques-et-c
-ontrole-inventaire-transferts-livraison.png, id=364, 2071.74pt x 2312.64pt>
+ontrole-inventaire-transferts-livraison.png, id=379, 2071.74pt x 2312.64pt>
 File: pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistiques
 -et-controle-inventaire-transferts-livraison.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistiques-
@@ -1131,10 +1183,10 @@ Package pdftex.def Info: pages/developpement/images/usecase_v2/module-2-1-2-mou
 vements-logistiques-et-controle-inventaire-transferts-livraison.png  used on in
 put line 582.
 (pdftex.def)             Requested size: 483.69775pt x 539.94168pt.
- [28 <./pages/developpement/images/usecase_v2/module-1-generation-et-activation
+ [27 <./pages/developpement/images/usecase_v2/module-1-generation-et-activation
 -des-qr-codes.png>]
 <pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie-finale
--ventes-et-distributions.png, id=370, 1741.50626pt x 1206.5075pt>
+-ventes-et-distributions.png, id=385, 1741.50626pt x 1206.5075pt>
 File: pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie-f
 inale-ventes-et-distributions.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie-fi
@@ -1142,10 +1194,10 @@ nale-ventes-et-distributions.png>
 Package pdftex.def Info: pages/developpement/images/usecase_v2/module-2-2-2-mou
 vements-de-sortie-finale-ventes-et-distributions.png  used on input line 594.
 (pdftex.def)             Requested size: 483.6856pt x 335.09515pt.
- [29 <./pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistiqu
+ [28 <./pages/developpement/images/usecase_v2/module-2-1-2-mouvements-logistiqu
 es-et-controle-inventaire-transferts-livraison.png>]
 <pages/developpement/images/usecase_v2/module-3-consultation-des-produits-lots-
-et-historiques.png, id=376, 1632.0975pt x 876.27374pt>
+et-historiques.png, id=391, 1632.0975pt x 876.27374pt>
 File: pages/developpement/images/usecase_v2/module-3-consultation-des-produits-
 lots-et-historiques.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-3-consultation-des-produits-l
@@ -1153,10 +1205,10 @@ ots-et-historiques.png>
 Package pdftex.def Info: pages/developpement/images/usecase_v2/module-3-consult
 ation-des-produits-lots-et-historiques.png  used on input line 606.
 (pdftex.def)             Requested size: 483.70593pt x 259.70189pt.
- [30 <./pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie
+ [29 <./pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie
 -finale-ventes-et-distributions.png>]
 <pages/developpement/images/usecase_v2/module-4-tableau-de-bord-kpi-et-cartogra
-phie.png, id=382, 1137.24875pt x 1763.58875pt>
+phie.png, id=396, 1137.24875pt x 1763.58875pt>
 File: pages/developpement/images/usecase_v2/module-4-tableau-de-bord-kpi-et-car
 tographie.png Graphic file (type png)
 <use pages/developpement/images/usecase_v2/module-4-tableau-de-bord-kpi-et-cart
@@ -1164,10 +1216,10 @@ ographie.png>
 Package pdftex.def Info: pages/developpement/images/usecase_v2/module-4-tableau
 -de-bord-kpi-et-cartographie.png  used on input line 618.
 (pdftex.def)             Requested size: 386.65947pt x 599.61224pt.
- [31 <./pages/developpement/images/usecase_v2/module-3-consultation-des-produit
-s-lots-et-historiques.png>] [32 <./pages/developpement/images/usecase_v2/module
+ [30 <./pages/developpement/images/usecase_v2/module-3-consultation-des-produit
+s-lots-et-historiques.png>] [31 <./pages/developpement/images/usecase_v2/module
 -4-tableau-de-bord-kpi-et-cartographie.png>]
-<pages/developpement/images/vue-d-ensemble-des-modules.png, id=391, 1349.04pt x
+<pages/developpement/images/vue-d-ensemble-des-modules.png, id=406, 1349.04pt x
  419.5675pt>
 File: pages/developpement/images/vue-d-ensemble-des-modules.png Graphic file (t
 ype png)
@@ -1175,7 +1227,7 @@ ype png)
 Package pdftex.def Info: pages/developpement/images/vue-d-ensemble-des-modules.
 png  used on input line 636.
 (pdftex.def)             Requested size: 459.5115pt x 142.91354pt.
-<pages/developpement/images/module-identite-et-acces.png, id=392, 1104.125pt x 
+<pages/developpement/images/module-identite-et-acces.png, id=407, 1104.125pt x 
 799.98875pt>
 File: pages/developpement/images/module-identite-et-acces.png Graphic file (typ
 e png)
@@ -1183,8 +1235,8 @@ e png)
 Package pdftex.def Info: pages/developpement/images/module-identite-et-acces.pn
 g  used on input line 648.
 (pdftex.def)             Requested size: 431.97168pt x 312.98311pt.
- [33 <./pages/developpement/images/vue-d-ensemble-des-modules.png>]
-<pages/developpement/images/module-organisations.png, id=398, 1197.47375pt x 62
+ [32 <./pages/developpement/images/vue-d-ensemble-des-modules.png>]
+<pages/developpement/images/module-organisations.png, id=413, 1197.47375pt x 62
 8.3475pt>
 File: pages/developpement/images/module-organisations.png Graphic file (type pn
 g)
@@ -1192,8 +1244,8 @@ g)
 Package pdftex.def Info: pages/developpement/images/module-organisations.png  u
 sed on input line 660.
 (pdftex.def)             Requested size: 459.50311pt x 241.11395pt.
- [34 <./pages/developpement/images/module-identite-et-acces.png>]
-<pages/developpement/images/module-abonnements.png, id=403, 956.57375pt x 750.8
+ [33 <./pages/developpement/images/module-identite-et-acces.png>]
+<pages/developpement/images/module-abonnements.png, id=418, 956.57375pt x 750.8
 05pt>
 File: pages/developpement/images/module-abonnements.png Graphic file (type png)
 
@@ -1201,8 +1253,8 @@ File: pages/developpement/images/module-abonnements.png Graphic file (type png)
 Package pdftex.def Info: pages/developpement/images/module-abonnements.png  use
 d on input line 672.
 (pdftex.def)             Requested size: 398.76602pt x 312.9874pt.
- [35 <./pages/developpement/images/module-organisations.png>]
-<pages/developpement/images/module-produits-lots-et-codes-qr.png, id=408, 713.6
+ [34 <./pages/developpement/images/module-organisations.png>]
+<pages/developpement/images/module-produits-lots-et-codes-qr.png, id=423, 713.6
 6624pt x 1351.0475pt>
 File: pages/developpement/images/module-produits-lots-et-codes-qr.png Graphic f
 ile (type png)
@@ -1210,9 +1262,9 @@ ile (type png)
 Package pdftex.def Info: pages/developpement/images/module-produits-lots-et-cod
 es-qr.png  used on input line 684.
 (pdftex.def)             Requested size: 165.32675pt x 312.98146pt.
- [36 <./pages/developpement/images/module-abonnements.png>]
+ [35 <./pages/developpement/images/module-abonnements.png>]
 <pages/developpement/images/module-entrepots-et-controle-d-inventaire.png, id=4
-14, 1326.9575pt x 1154.3125pt>
+28, 1326.9575pt x 1154.3125pt>
 File: pages/developpement/images/module-entrepots-et-controle-d-inventaire.png 
 Graphic file (type png)
 <use pages/developpement/images/module-entrepots-et-controle-d-inventaire.png>
@@ -1220,8 +1272,8 @@ Package pdftex.def Info: pages/developpement/images/module-entrepots-et-control
 e-d-inventaire.png  used on input line 696.
 (pdftex.def)             Requested size: 359.78165pt x 312.97192pt.
 
-[37 <./pages/developpement/images/module-produits-lots-et-codes-qr.png>]
-<pages/developpement/images/module-commandes-et-expeditions.png, id=419, 834.11
+[36 <./pages/developpement/images/module-produits-lots-et-codes-qr.png>]
+<pages/developpement/images/module-commandes-et-expeditions.png, id=434, 834.11
 626pt x 816.04875pt>
 File: pages/developpement/images/module-commandes-et-expeditions.png Graphic fi
 le (type png)
@@ -1230,9 +1282,9 @@ Package pdftex.def Info: pages/developpement/images/module-commandes-et-expedit
 ions.png  used on input line 708.
 (pdftex.def)             Requested size: 319.90755pt x 312.97813pt.
 
-[38 <./pages/developpement/images/module-entrepots-et-controle-d-inventaire.png
+[37 <./pages/developpement/images/module-entrepots-et-controle-d-inventaire.png
 >]
-<pages/developpement/images/module-transferts-entre-entrepots.png, id=424, 456.
+<pages/developpement/images/module-transferts-entre-entrepots.png, id=439, 456.
 70625pt x 841.1425pt>
 File: pages/developpement/images/module-transferts-entre-entrepots.png Graphic 
 file (type png)
@@ -1240,9 +1292,9 @@ file (type png)
 Package pdftex.def Info: pages/developpement/images/module-transferts-entre-ent
 repots.png  used on input line 720.
 (pdftex.def)             Requested size: 169.93338pt x 312.97623pt.
- [39 <./pages/developpement/images/module-commandes-et-expeditions.png>]
+ [38 <./pages/developpement/images/module-commandes-et-expeditions.png>]
 <pages/developpement/images/module-distribution-beneficiaires-et-projets.png, i
-d=429, 1540.75626pt x 1252.68pt>
+d=444, 1540.75626pt x 1252.68pt>
 File: pages/developpement/images/module-distribution-beneficiaires-et-projets.p
 ng Graphic file (type png)
 <use pages/developpement/images/module-distribution-beneficiaires-et-projets.pn
@@ -1251,8 +1303,8 @@ Package pdftex.def Info: pages/developpement/images/module-distribution-benefic
 iaires-et-projets.png  used on input line 732.
 (pdftex.def)             Requested size: 384.95302pt x 312.97809pt.
 
-[40 <./pages/developpement/images/module-transferts-entre-entrepots.png>]
-<pages/developpement/images/module-alertes-et-anomalies.png, id=434, 1737.49126
+[39 <./pages/developpement/images/module-transferts-entre-entrepots.png>]
+<pages/developpement/images/module-alertes-et-anomalies.png, id=449, 1737.49126
 pt x 592.2125pt>
 File: pages/developpement/images/module-alertes-et-anomalies.png Graphic file (
 type png)
@@ -1261,16 +1313,16 @@ Package pdftex.def Info: pages/developpement/images/module-alertes-et-anomalies
 .png  used on input line 744.
 (pdftex.def)             Requested size: 459.50508pt x 156.61928pt.
 
-[41 <./pages/developpement/images/module-distribution-beneficiaires-et-projets.
+[40 <./pages/developpement/images/module-distribution-beneficiaires-et-projets.
 png> <./pages/developpement/images/module-alertes-et-anomalies.png>]
-<pages/developpement/images/module-audit.png, id=440, 192.72pt x 388.45125pt>
+<pages/developpement/images/module-audit.png, id=455, 192.72pt x 388.45125pt>
 File: pages/developpement/images/module-audit.png Graphic file (type png)
 <use pages/developpement/images/module-audit.png>
 Package pdftex.def Info: pages/developpement/images/module-audit.png  used on i
 nput line 756.
 (pdftex.def)             Requested size: 155.28188pt x 312.99007pt.
 <pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png, id=
-441, 940.51375pt x 609.27625pt>
+456, 940.51375pt x 609.27625pt>
 File: pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png
  Graphic file (type png)
 <use pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png>
@@ -1278,9 +1330,9 @@ File: pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png
 Package pdftex.def Info: pages/developpement/images/module-ventes-retours-et-re
 buts-conceptuel.png  used on input line 768.
 (pdftex.def)             Requested size: 459.50677pt x 297.67407pt.
- [42 <./pages/developpement/images/module-audit.png>]
+ [41 <./pages/developpement/images/module-audit.png>]
 <pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.png, i
-d=447, 682.55pt x 726.715pt>
+d=462, 682.55pt x 726.715pt>
 File: pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.p
 ng Graphic file (type png)
 <use pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.pn
@@ -1288,10 +1340,10 @@ g>
 Package pdftex.def Info: pages/developpement/images/module-garanties-et-suivi-d
 -usage-conceptuel.png  used on input line 780.
 (pdftex.def)             Requested size: 293.95944pt x 312.98035pt.
- [43 <./pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.p
-ng>] [44 <./pages/developpement/images/module-garanties-et-suivi-d-usage-concep
-tuel.png>] [45] [46]
-<pages/developpement/technologies/icons/typescript.png, id=467, 27.10126pt x 26
+ [42 <./pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.p
+ng>] [43 <./pages/developpement/images/module-garanties-et-suivi-d-usage-concep
+tuel.png>] [44] [45]
+<pages/developpement/technologies/icons/typescript.png, id=485, 27.10126pt x 26
 .0975pt>
 File: pages/developpement/technologies/icons/typescript.png Graphic file (type 
 png)
@@ -1299,7 +1351,7 @@ png)
 Package pdftex.def Info: pages/developpement/technologies/icons/typescript.png 
  used on input line 922.
 (pdftex.def)             Requested size: 53.1921pt x 51.21504pt.
-<pages/developpement/technologies/icons/javascript.png, id=470, 486.31688pt x 4
+<pages/developpement/technologies/icons/javascript.png, id=488, 486.31688pt x 4
 86.31688pt>
 File: pages/developpement/technologies/icons/javascript.png Graphic file (type 
 png)
@@ -1307,9 +1359,9 @@ png)
 Package pdftex.def Info: pages/developpement/technologies/icons/javascript.png 
  used on input line 942.
 (pdftex.def)             Requested size: 51.20947pt x 51.21504pt.
- [47 <./pages/developpement/technologies/icons/typescript.png> <./pages/develop
+ [46 <./pages/developpement/technologies/icons/typescript.png> <./pages/develop
 pement/technologies/icons/javascript.png>]
-<pages/developpement/technologies/icons/icons8-nestjs-logo-48.png, id=482, 48.1
+<pages/developpement/technologies/icons/icons8-nestjs-logo-48.png, id=499, 48.1
 8pt x 48.18pt>
 File: pages/developpement/technologies/icons/icons8-nestjs-logo-48.png Graphic 
 file (type png)
@@ -1317,23 +1369,23 @@ file (type png)
 Package pdftex.def Info: pages/developpement/technologies/icons/icons8-nestjs-l
 ogo-48.png  used on input line 964.
 (pdftex.def)             Requested size: 51.21461pt x 51.21504pt.
-<pages/developpement/technologies/icons/react.png, id=485, 428.3202pt x 385.44p
+<pages/developpement/technologies/icons/react.png, id=502, 428.3202pt x 385.44p
 t>
 File: pages/developpement/technologies/icons/react.png Graphic file (type png)
 <use pages/developpement/technologies/icons/react.png>
 Package pdftex.def Info: pages/developpement/technologies/icons/react.png  used
  on input line 984.
 (pdftex.def)             Requested size: 56.91228pt x 51.21504pt.
- [48 <./pages/developpement/technologies/icons/icons8-nestjs-logo-48.png> <./pa
+ [47 <./pages/developpement/technologies/icons/icons8-nestjs-logo-48.png> <./pa
 ges/developpement/technologies/icons/react.png>]
-<pages/developpement/technologies/icons/vite.png, id=496, 261.97874pt x 261.225
+<pages/developpement/technologies/icons/vite.png, id=512, 261.97874pt x 261.225
 94pt>
 File: pages/developpement/technologies/icons/vite.png Graphic file (type png)
 <use pages/developpement/technologies/icons/vite.png>
 Package pdftex.def Info: pages/developpement/technologies/icons/vite.png  used 
 on input line 1004.
 (pdftex.def)             Requested size: 51.35947pt x 51.21504pt.
-<pages/developpement/technologies/icons/react_native.png, id=499, 428.3202pt x 
+<pages/developpement/technologies/icons/react_native.png, id=515, 428.3202pt x 
 385.44pt>
 File: pages/developpement/technologies/icons/react_native.png Graphic file (typ
 e png)
@@ -1341,17 +1393,17 @@ e png)
 Package pdftex.def Info: pages/developpement/technologies/icons/react_native.pn
 g  used on input line 1024.
 (pdftex.def)             Requested size: 56.91228pt x 51.21504pt.
-<pages/developpement/technologies/icons/expo.png, id=500, 128.48pt x 128.48pt>
+<pages/developpement/technologies/icons/expo.png, id=516, 128.48pt x 128.48pt>
 File: pages/developpement/technologies/icons/expo.png Graphic file (type png)
 <use pages/developpement/technologies/icons/expo.png>
 Package pdftex.def Info: pages/developpement/technologies/icons/expo.png  used 
 on input line 1026.
 (pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
 
-[49 <./pages/developpement/technologies/icons/vite.png> <./pages/developpement/
+[48 <./pages/developpement/technologies/icons/vite.png> <./pages/developpement/
 technologies/icons/react_native.png> <./pages/developpement/technologies/icons/
 expo.png>]
-<pages/developpement/technologies/icons/zustand.png, id=514, 334.24875pt x 335.
+<pages/developpement/technologies/icons/zustand.png, id=531, 334.24875pt x 335.
 75438pt>
 File: pages/developpement/technologies/icons/zustand.png Graphic file (type png
 )
@@ -1359,7 +1411,7 @@ File: pages/developpement/technologies/icons/zustand.png Graphic file (type png
 Package pdftex.def Info: pages/developpement/technologies/icons/zustand.png  us
 ed on input line 1046.
 (pdftex.def)             Requested size: 50.98178pt x 51.21504pt.
-<pages/developpement/technologies/icons/typeorm_dark.png, id=517, 128.48pt x 12
+<pages/developpement/technologies/icons/typeorm_dark.png, id=534, 128.48pt x 12
 8.48pt>
 File: pages/developpement/technologies/icons/typeorm_dark.png Graphic file (typ
 e png)
@@ -1367,9 +1419,9 @@ e png)
 Package pdftex.def Info: pages/developpement/technologies/icons/typeorm_dark.pn
 g  used on input line 1066.
 (pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
- [50 <./pages/developpement/technologies/icons/zustand.png> <./pages/developpem
+ [49 <./pages/developpement/technologies/icons/zustand.png> <./pages/developpem
 ent/technologies/icons/typeorm_dark.png>]
-<pages/developpement/technologies/icons/socketio.png, id=527, 451.6875pt x 451.
+<pages/developpement/technologies/icons/socketio.png, id=544, 451.6875pt x 451.
 6875pt>
 File: pages/developpement/technologies/icons/socketio.png Graphic file (type pn
 g)
@@ -1377,7 +1429,7 @@ g)
 Package pdftex.def Info: pages/developpement/technologies/icons/socketio.png  u
 sed on input line 1086.
 (pdftex.def)             Requested size: 51.20894pt x 51.21504pt.
-<pages/developpement/technologies/icons/postgresql.png, id=530, 128.48pt x 128.
+<pages/developpement/technologies/icons/postgresql.png, id=547, 128.48pt x 128.
 48pt>
 File: pages/developpement/technologies/icons/postgresql.png Graphic file (type 
 png)
@@ -1385,7 +1437,7 @@ png)
 Package pdftex.def Info: pages/developpement/technologies/icons/postgresql.png 
  used on input line 1108.
 (pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
-<pages/developpement/technologies/icons/postgis.png, id=531, 333.49594pt x 316.
+<pages/developpement/technologies/icons/postgis.png, id=548, 333.49594pt x 316.
 18124pt>
 File: pages/developpement/technologies/icons/postgis.png Graphic file (type png
 )
@@ -1393,17 +1445,17 @@ File: pages/developpement/technologies/icons/postgis.png Graphic file (type png
 Package pdftex.def Info: pages/developpement/technologies/icons/postgis.png  us
 ed on input line 1110.
 (pdftex.def)             Requested size: 54.01688pt x 51.21504pt.
- [51 <./pages/developpement/technologies/icons/socketio.png> <./pages/developpe
+ [50 <./pages/developpement/technologies/icons/socketio.png> <./pages/developpe
 ment/technologies/icons/postgresql.png> <./pages/developpement/technologies/ico
 ns/postgis.png>]
-<pages/developpement/technologies/icons/redis.png, id=544, 128.48pt x 128.48pt>
+<pages/developpement/technologies/icons/redis.png, id=561, 128.48pt x 128.48pt>
 
 File: pages/developpement/technologies/icons/redis.png Graphic file (type png)
 <use pages/developpement/technologies/icons/redis.png>
 Package pdftex.def Info: pages/developpement/technologies/icons/redis.png  used
  on input line 1130.
 (pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
-<pages/developpement/technologies/icons/docker.png, id=547, 128.48pt x 128.48pt
+<pages/developpement/technologies/icons/docker.png, id=564, 128.48pt x 128.48pt
 >
 File: pages/developpement/technologies/icons/docker.png Graphic file (type png)
 
@@ -1411,22 +1463,22 @@ File: pages/developpement/technologies/icons/docker.png Graphic file (type png)
 Package pdftex.def Info: pages/developpement/technologies/icons/docker.png  use
 d on input line 1150.
 (pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
- [52 <./pages/developpement/technologies/icons/redis.png> <./pages/developpemen
+ [51 <./pages/developpement/technologies/icons/redis.png> <./pages/developpemen
 t/technologies/icons/docker.png>]
-<pages/developpement/technologies/icons/pnpm.png, id=557, 180.675pt x 180.675pt
+<pages/developpement/technologies/icons/pnpm.png, id=574, 180.675pt x 180.675pt
 >
 File: pages/developpement/technologies/icons/pnpm.png Graphic file (type png)
 <use pages/developpement/technologies/icons/pnpm.png>
 Package pdftex.def Info: pages/developpement/technologies/icons/pnpm.png  used 
 on input line 1172.
 (pdftex.def)             Requested size: 51.21446pt x 51.21504pt.
-<pages/developpement/technologies/icons/jest.png, id=560, 513.92pt x 513.92pt>
+<pages/developpement/technologies/icons/jest.png, id=577, 513.92pt x 513.92pt>
 File: pages/developpement/technologies/icons/jest.png Graphic file (type png)
 <use pages/developpement/technologies/icons/jest.png>
 Package pdftex.def Info: pages/developpement/technologies/icons/jest.png  used 
 on input line 1192.
 (pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
-<pages/developpement/technologies/icons/dolibarr.png, id=563, 142.28156pt x 140
+<pages/developpement/technologies/icons/dolibarr.png, id=580, 142.28156pt x 140
 .02313pt>
 File: pages/developpement/technologies/icons/dolibarr.png Graphic file (type pn
 g)
@@ -1434,9 +1486,9 @@ g)
 Package pdftex.def Info: pages/developpement/technologies/icons/dolibarr.png  u
 sed on input line 1212.
 (pdftex.def)             Requested size: 52.04196pt x 51.21504pt.
- [53 <./pages/developpement/technologies/icons/pnpm.png> <./pages/developpement
+ [52 <./pages/developpement/technologies/icons/pnpm.png> <./pages/developpement
 /technologies/icons/jest.png>]
-<pages/developpement/technologies/icons/mariadb.png, id=573, 128.48pt x 128.48p
+<pages/developpement/technologies/icons/mariadb.png, id=591, 128.48pt x 128.48p
 t>
 File: pages/developpement/technologies/icons/mariadb.png Graphic file (type png
 )
@@ -1444,57 +1496,117 @@ File: pages/developpement/technologies/icons/mariadb.png Graphic file (type png
 Package pdftex.def Info: pages/developpement/technologies/icons/mariadb.png  us
 ed on input line 1232.
 (pdftex.def)             Requested size: 51.21465pt x 51.21504pt.
- [54 <./pages/developpement/technologies/icons/dolibarr.png> <./pages/developpe
-ment/technologies/icons/mariadb.png>] [55] [56] [57]
-pages/developpement/developpement.tex:1402: ignored error: Infinite glue shrink
-age found in box being split [58] [59] [60] [61]) (main.endtoc [62
+ [53 <./pages/developpement/technologies/icons/dolibarr.png> <./pages/developpe
+ment/technologies/icons/mariadb.png>] [54]
+pages/developpement/developpement.tex:1354: ignored error: Infinite glue shrink
+age found in box being split [55] [56] [57] [58]) (main.endtoc [59
 
 ])
 \tf@endtoc=\write8
 \openout8 = `main.endtoc'.
 
- [63]
+ [60]
 (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
  ) 
 Here is how much of TeX's memory you used:
- 35633 strings out of 467870
- 719644 string characters out of 5430855
- 1194894 words of memory out of 5000000
- 63790 multiletter control sequences out of 15000+600000
- 642616 words of font info for 72 fonts, out of 8000000 for 9000
+ 35805 strings out of 467870
+ 723151 string characters out of 5430855
+ 1196881 words of memory out of 5000000
+ 63943 multiletter control sequences out of 15000+600000
+ 643385 words of font info for 73 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  91i,12n,134p,1061b,1505s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ec
-tt0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
-pi600\ecrm0600.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
-pen/ec/dpi600\tcrm0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfo
-ur/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts
-/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\ZINASOA\AppData\Local\MiKT
-eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\ZINASOA\AppData\Lo
-cal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0800.pk> <C:\Users\ZINASOA\Ap
-pData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\ZI
-NASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\
-Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1200.
-pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\t
-crm1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/
-dpi600\ecit1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
-ppen/ec/dpi600\ecti1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljf
-our/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\font
-s/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\ZINASOA\AppData\Local\MiK
-TeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbi1200.pk> <C:\Users\ZINASOA\AppData\L
-ocal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\ZINASOA\A
-ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Users\Z
-INASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk><E:/
-installs/miktex/fonts/type1/public/amsfonts/cm/cmmi12.pfb><E:/installs/miktex/f
-onts/type1/public/amsfonts/cm/cmsy10.pfb><E:/installs/miktex/fonts/type1/public
-/amsfonts/cm/cmsy8.pfb>
-Output written on main.pdf (70 pages, 2648869 bytes).
+
+pdfTeX warning (dest): name{figure.caption.68} has been referenced but does not
+ exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.caption.22} has been referenced but does not
+ exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.caption.20} has been referenced but does not
+ exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.caption.17} has been referenced but does not
+ exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.caption.15} has been referenced but does not
+ exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.caption.13} has been referenced but does not
+ exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.caption.12} has been referenced but does not
+ exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.caption.5} has been referenced but does not 
+exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{table.caption.69} has been referenced but does not 
+exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{table.caption.11} has been referenced but does not 
+exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{table.6} has been referenced but does not exist, re
+placed by a fixed one
+
+
+pdfTeX warning (dest): name{table.caption.9} has been referenced but does not e
+xist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{table.caption.8} has been referenced but does not e
+xist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{table.caption.7} has been referenced but does not e
+xist, replaced by a fixed one
+
+ <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt
+0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi
+600\ecrm0600.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappe
+n/ec/dpi600\tcrm0800.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour
+/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/p
+k/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX
+\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\ZINASOA\AppData\Loca
+l\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0800.pk> <C:\Users\ZINASOA\AppD
+ata\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\ZINA
+SOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Us
+ers\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk
+> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecc
+c1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
+i600\tcrm1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknapp
+en/ec/dpi600\ecit1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfou
+r/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\ZINASOA\AppData\Local\MiKTeX\fonts/
+pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\ZINASOA\AppData\Local\MiKTe
+X\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\ZINASOA\AppData\Loc
+al\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbi1200.pk> <C:\Users\ZINASOA\App
+Data\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\ZIN
+ASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\U
+sers\ZINASOA\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.p
+k><E:/installs/miktex/fonts/type1/public/amsfonts/cm/cmsy10.pfb><E:/installs/mi
+ktex/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on main.pdf (67 pages, 2890131 bytes).
 PDF statistics:
- 1553 PDF objects out of 1728 (max. 8388607)
- 144 named destinations out of 1000 (max. 500000)
- 12200 words of extra memory for PDF output out of 14400 (max. 10000000)
+ 1584 PDF objects out of 1728 (max. 8388607)
+ 157 named destinations out of 1000 (max. 500000)
+ 12727 words of extra memory for PDF output out of 14400 (max. 10000000)
 
