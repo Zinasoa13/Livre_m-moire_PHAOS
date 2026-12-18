@@ -306,55 +306,85 @@ L'architecture générale repose sur une approche \textbf{modulaire, découplée
 
 \subsection{Modélisation des cas d'utilisation}
 
-Les diagrammes de cas d'utilisation suivants modélisent les \textbf{4 modules essentiels} du noyau central de PHAOS TRACE formant la chaîne complète de valeur : \textit{identifier (QR) $\rightarrow$ enregistrer les mouvements (ventes et distributions) $\rightarrow$ tracer (consultation / historique) $\rightarrow$ piloter (KPI / carte)}. Dans chaque diagramme, les acteurs humains figurent à gauche, la frontière du système PHAOS TRACE encadre les cas d'utilisation au centre, et Dolibarr API est positionné à droite.
+Les diagrammes de cas d'utilisation modélisent les \textbf{cinq fonctionnalités essentielles} de PHAOS TRACE, telles qu'elles sont effectivement codées dans l'API (contrôleurs, rôles autorisés et services). Chaque diagramme est positionné selon la plateforme réellement utilisée : la \textit{plateforme web} (back-office) ou l'\textit{application mobile} (terrain). Les acteurs humains figurent à gauche, la frontière du système PHAOS TRACE encadre les cas d'utilisation, et Dolibarr API, système externe, est positionné à droite. Les fonctionnalités de support (gestion des comptes, abonnements, organisations, imports, garanties, notifications) ne sont pas représentées.
 
-\subsubsection*{1. Module 1 : Génération et activation des QR codes}
+Les acteurs correspondent aux rôles existants : Superadmin, Responsable entreprise, Agent terrain, Revendeur et Ministère. Le Responsable produit, qui n'utilise que le mobile pour l'activation des QR codes, n'apparaît pas dans ces diagrammes.
 
-Assure l'identification unique de chaque produit : génération, contrôle des doublons, impression / export PDF et activation en masse, avec blocage ou régénération en cas d'anomalie. C'est le socle technique de la traçabilité produit.
+\subsubsection*{1. Fonctionnalité 1 : Génération des QR codes (plateforme web)}
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{pages/developpement/images/usecase_v2/module-1-generation-et-activation-des-qr-codes.png}
-    \caption{\textit{Cas d'utilisation -- Module 1 : Génération et activation des QR codes}}
-\end{figure}
-
-\textbf{Interprétation générale :} Ce diagramme montre le cycle complet de création et de mise en service des identifiants QR par le Superadmin. La génération et le stockage du QR code déclenchent systématiquement une vérification anti-doublon ; en cas de collision, le QR est bloqué avec émission d'alerte et peut être régénéré unitairement. Lors de l'activation en masse, seule la fiche descriptive du produit (sans QR code) est synchronisée avec Dolibarr API.
-
-\subsubsection*{2. Module 2 : Enregistrement des mouvements de sortie finale}
-
-Centralise l'ensemble des flux physiques de produits avec preuves terrain (photos, GPS, horodatage), contrôle des anomalies, mise à jour des stocks et synchronisation avec Dolibarr. Il regroupe l'enregistrement des ventes et des distributions (gratuites ou subventionnées) vers les clients ou ménages bénéficiaires.
+Le Superadmin soumet une liste de numéros de série. Le système prépare en mémoire les charges utiles QR signées (HMAC) pour la prévisualisation, puis génère le lot dans une transaction unique : chaque QR code (image PNG) est rattaché à son produit avec le statut initial \texttt{non attribué}. Le Responsable entreprise consulte la liste de ses QR codes.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{pages/developpement/images/usecase_v2/module-2-2-2-mouvements-de-sortie-finale-ventes-et-distributions.png}
-    \caption{\textit{Cas d'utilisation -- Module 2 : Mouvements de sortie finale (ventes et distributions)}}
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/usecase/f1-generation-qr.png}
+    \caption{\textit{Cas d'utilisation -- Fonctionnalité 1 : Génération des QR codes (plateforme web)}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce diagramme met en évidence les deux canaux de cession finale vers le client ou le ménage bénéficiaire : la vente terrain (par l'Agent Revendeur, avec facturation et synchronisation Dolibarr) et la distribution gratuite ou subventionnée (par l'Agent Distributeur). Dans les deux cas, le système impose la capture GPS et les preuves terrain avant de décrémenter le stock et de mettre à jour le statut du QR code (\texttt{vendu} ou \texttt{distribué}).
+\textbf{Interprétation générale :} Ce diagramme montre le cycle de création des identifiants QR par le Superadmin. Il peut contrôler les doublons, régénérer ou bloquer un QR code (le blocage déclenche une alerte) et exporter les planches d'étiquettes en PDF, tandis que le Responsable entreprise dispose d'un accès en consultation limité à son organisation.
 
-\subsubsection*{3. Module 3 : Consultation des produits, lots et historiques}
+\subsubsection*{2. Fonctionnalité 2 : Enregistrement des mouvements de produit (application mobile)}
 
-Permet de retrouver rapidement un produit ou un lot (par saisie ou scan QR) pour consulter sa fiche, son statut, son historique de mouvements, son stock, son QR et sa localisation / cartographie. Le système vérifie les données locales et Dolibarr.
+Cette fonctionnalité enregistre sur le terrain les mouvements de produits avec leurs preuves (photographies, coordonnées GPS) : la \textbf{vente} (à un revendeur ou à un ménage par l'agent terrain, à un ménage par le revendeur), la \textbf{distribution} gratuite ou subventionnée à un ménage dans le cadre d'un projet, et les opérations de \textbf{SAV} (retour, rebut et remplacement).
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{pages/developpement/images/usecase_v2/module-3-consultation-des-produits-lots-et-historiques.png}
-    \caption{\textit{Cas d'utilisation -- Module 3 : Consultation des produits, lots et historiques}}
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/usecase/f2-mouvements.png}
+    \caption{\textit{Cas d'utilisation -- Fonctionnalité 2 : Enregistrement des mouvements de produit (application mobile)}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce diagramme illustre l'accès multi-acteurs (Superadmin, Responsable d'entreprise, Responsable stock, Agent terrain) à la fiche complète d'un équipement. Après recherche textuelle ou scan QR, PHAOS TRACE interroge Dolibarr API pour enrichir les données locales et restitue la frise chronologique des mouvements ainsi que la localisation géographique.
+\textbf{Interprétation générale :} Les ventes sont réalisées par l'agent terrain et par le revendeur, tandis que les distributions, retours, rebuts et remplacements sont réservés à l'agent terrain. Chaque mouvement met à jour le stock, émet l'événement \texttt{stock.mouvement} et, pour les ventes, déclenche la synchronisation avec Dolibarr API.
 
-\subsubsection*{4. Module 4 : Tableau de bord, KPI et cartographie}
+\subsubsection*{3. Fonctionnalité 3 : Gestion des anomalies et alertes (plateforme web)}
 
-Consolide les indicateurs clés, mouvements, anomalies, stocks, ventes, distributions et zones géographiques pour le Superadmin, les responsables d'entreprise, les bailleurs et les ministères. Offre la vision globale nécessaire au pilotage du projet.
+Le système enregistre les anomalies détectées (doublon ou QR inconnu, dépassement de quota de distribution, preuve de facture manquante, etc.) et leur attribue une gravité (critique, élevée ou moyenne, correspondant aux couleurs rouge, orange et jaune) ainsi qu'un score de risque.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{pages/developpement/images/usecase_v2/module-4-tableau-de-bord-kpi-et-cartographie.png}
-    \caption{\textit{Cas d'utilisation -- Module 4 : Tableau de bord, KPI et cartographie}}
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/usecase/f3-anomalies.png}
+    \caption{\textit{Cas d'utilisation -- Fonctionnalité 3 : Gestion des anomalies et alertes (plateforme web)}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce dernier diagramme synthétise les fonctionnalités de pilotage et d'aide à la décision. Selon le profil connecté (Superadmin, Responsable d'entreprise, Bailleur ou Ministère), le système agrège les indicateurs de performance (KPI), les volumes de stocks, ventes et distributions, les alertes ainsi que la cartographie interactive des opérations sur le territoire.
+\textbf{Interprétation générale :} Les alertes sont consultables et filtrables par statut, couleur et type. Le Superadmin fait évoluer le statut d'une anomalie (ouverte, en cours, résolue) et la traite, ce qui conserve un historique exploitable pour l'audit.
+
+\subsubsection*{4. Fonctionnalité 4 : Consultation des produits et historiques}
+
+Cette fonctionnalité existe sur les deux supports et fait l'objet de deux diagrammes distincts.
+
+\subsubsection*{4.1 Plateforme web}
+
+Le Superadmin retrouve un produit par son numéro de série, consulte l'historique de ses mouvements (filtrable et exportable), vérifie le détail des mouvements et accède à la galerie des preuves photographiques (réservée au Superadmin).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/usecase/f4-1-consultation-web.png}
+    \caption{\textit{Cas d'utilisation -- Fonctionnalité 4.1 : Consultation des produits et historiques (plateforme web)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce diagramme décrit la traçabilité d'un produit sur le back-office : de la recherche par numéro de série à la vérification des mouvements et de leurs preuves.
+
+\subsubsection*{4.2 Application mobile}
+
+Le Superadmin et le Responsable entreprise recherchent un produit par saisie ou par scan du QR code, puis consultent sa fiche et son historique.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/usecase/f4-2-consultation-mobile.png}
+    \caption{\textit{Cas d'utilisation -- Fonctionnalité 4.2 : Consultation des produits (application mobile)}}
+\end{figure}
+
+\textbf{Interprétation générale :} La consultation mobile permet de vérifier un équipement directement sur le terrain, par saisie du numéro de série ou par scan du QR code.
+
+\subsubsection*{5. Fonctionnalité 5 : Tableau de bord et cartographie (plateforme web)}
+
+Trois vues de pilotage sont proposées selon le profil : le \textbf{Superadmin} (vue globale regroupant les vues entreprise et institutionnelle), le \textbf{Responsable entreprise} (stock, ventes du mois, chiffre d'affaires, distributions, QR codes actifs, taux d'atteinte) et le \textbf{Ministère} (projets actifs, quota, distributions réalisées, reste à distribuer, taux d'avancement).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/usecase/f5-dashboard-cartographie.png}
+    \caption{\textit{Cas d'utilisation -- Fonctionnalité 5 : Tableau de bord et cartographie (plateforme web)}}
+\end{figure}
+
+\textbf{Interprétation générale :} La cartographie positionne les mouvements à partir du GPS mobile ou, à défaut, de la région. Un rapport unifié, consultable et exportable, complète ces vues d'aide à la décision.
 
 % ==========================================
 % II.8 MODÉLISATION DES DONNÉES ET DIAGRAMME DE CLASSES
@@ -362,29 +392,29 @@ Consolide les indicateurs clés, mouvements, anomalies, stocks, ventes, distribu
 
 \subsection{Modélisation des données et diagramme de classes}
 
-Le diagramme de classes global de PHAOS TRACE est découpé en \textbf{10 modules cohérents} complétés par une vue d'ensemble. Dans chaque diagramme modulaire, les classes annotées \texttt{<<externe>>} (sans attributs) appartiennent à un autre module et ne sont affichées que pour matérialiser les liens inter-modules.
+Le diagramme de classes de PHAOS TRACE est établi à partir des entités effectivement présentes dans l'API. Le modèle étant volumineux, il est découpé en \textbf{11 modules cohérents} précédés d'une vue d'ensemble. Dans chaque diagramme, les attributs et les fonctions des classes sont précédés du signe \texttt{+} (visibilité publique) ; les fonctions regroupent les méthodes de l'entité et les opérations métier exposées par le service correspondant ; les classes annotées \texttt{<<externe>>} (sans attributs) appartiennent à un autre module et ne figurent que pour matérialiser les liens inter-modules.
 
 \subsubsection*{0. Vue d'ensemble des modules}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/vue-d-ensemble-des-modules.png}
-    \caption{\textit{Vue d'ensemble des modules du modèle de données PHAOS TRACE}}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/00-vue-ensemble.png}
+    \caption{\textit{Vue d'ensemble des 11 modules du modèle de données PHAOS TRACE}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce diagramme d'architecture modulaire illustre les dépendances entre les domaines du système. Le module \textit{Produits, lots et QR} constitue le cœur métier auquel se rattachent les \textit{Entrepôts}, la terrain (\textit{Distribution}, \textit{Ventes/Retours/Rebuts}) et le suivi aval (\textit{Garanties}). Les modules transverses (\textit{Identité et accès}, \textit{Organisations}, \textit{Abonnements}, \textit{Audit}) encadrent la sécurité, tandis que le module \textit{Alertes} référence les autres modules par identifiants UUID sans couplage ORM direct.
+\textbf{Interprétation générale :} Le module \textit{Produits, lots et codes QR} constitue le cœur métier auquel se rattachent les \textit{Entrepôts}, les opérations terrain (\textit{Distribution}, \textit{Ventes}, \textit{SAV}) et le suivi aval (\textit{Garanties et suivi d'usage}). Les modules transverses (\textit{Identité et accès}, \textit{Organisations}, \textit{Abonnements}, \textit{Audit et notifications}) encadrent la sécurité et les acteurs, tandis que le module \textit{Alertes et anomalies} référence les autres modules par de simples identifiants UUID, sans couplage ORM direct.
 
 \subsubsection*{1. Identité et accès}
 
-Utilisateurs, rôles, permissions (RBAC) et sessions.
+Utilisateurs, rôles, permissions (RBAC), sessions et jetons de réinitialisation de mot de passe.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-identite-et-acces.png}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/01-identite-acces.png}
     \caption{\textit{Diagramme de classes -- Module 1 : Identité et accès}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce module structure le contrôle d'accès basé sur les rôles (RBAC) autour des entités \texttt{Utilisateur}, \texttt{Role}, \texttt{Permission}, \texttt{RolePermission} et \texttt{UserSession}. Chaque utilisateur possède un rôle métier (\texttt{RoleName}), un type d'agent le cas échéant (\texttt{AgentType}) et peut être rattaché à une \texttt{Organisation} externe, tout en conservant ses sessions actives par jeton de rafraîchissement.
+\textbf{Interprétation générale :} Ce module structure le contrôle d'accès par rôles autour des entités \texttt{Utilisateur}, \texttt{Role}, \texttt{Permission}, \texttt{RolePermission} et \texttt{UserSession}, complétées par les jetons de réinitialisation de mot de passe. Chaque utilisateur possède un rôle métier, éventuellement un type d'agent, et peut être rattaché à une organisation.
 
 \subsubsection*{2. Organisations}
 
@@ -392,23 +422,23 @@ Organisations (PHAOS, entreprises, ministères, bailleurs, revendeurs, distribut
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-organisations.png}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/02-organisations.png}
     \caption{\textit{Diagramme de classes -- Module 2 : Organisations}}
 \end{figure}
 
-\textbf{Interprétation générale :} L'entité centrale \texttt{Organisation} unifie les différentes structures partenaires (\texttt{OrganizationType}) et leur statut de validation (\texttt{StatutValidationCompte}), tout en déléguant les attributs spécifiques à des profils dédiés (\texttt{CompanyProfile}, \texttt{DonorProfile}, \texttt{MinistryProfile}) et en gérant les autorisations d'accès aux entrepôts.
+\textbf{Interprétation générale :} L'entité \texttt{Organisation} unifie les structures partenaires et leur statut de validation, tout en déléguant les attributs spécifiques à des profils dédiés (entreprise, bailleur, ministère).
 
 \subsubsection*{3. Abonnements}
 
-Abonnement individuel d'un utilisateur (cycle de 30 jours) et abonnement d'une organisation à un plan de souscription avec ses fonctionnalités.
+Abonnement individuel d'un utilisateur (cycle d'un mois avec pourcentage restant) et souscription d'une organisation à un plan avec ses fonctionnalités.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-abonnements.png}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/03-abonnements.png}
     \caption{\textit{Diagramme de classes -- Module 3 : Abonnements}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce diagramme modélise la double logique d'abonnement : d'une part le cycle individuel de 30 jours porté par \texttt{Abonnement} (avec calcul dynamique du pourcentage restant, activation et expiration), et d'autre part la souscription organisationnelle (\texttt{Subscription}) à des plans et fonctionnalités paramétrables.
+\textbf{Interprétation générale :} Ce diagramme modélise la double logique d'abonnement : le cycle mensuel individuel avec calcul du pourcentage restant, l'activation et l'expiration, et la souscription organisationnelle à des plans et fonctionnalités paramétrables.
 
 \subsubsection*{4. Produits, lots et codes QR}
 
@@ -416,86 +446,374 @@ Import de fichiers, lots métier, produits (numéro de série, conformité, stoc
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-produits-lots-et-codes-qr.png}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/04-produits-lots-qr.png}
     \caption{\textit{Diagramme de classes -- Module 4 : Produits, lots et codes QR}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce module relie la traçabilité d'importation (\texttt{LotImport}, \texttt{LotProduit}) à l'entité unitaire \texttt{Produit} et à son identifiant cryptographique \texttt{CodeQR}. Il encapsule les statuts de conformité, les états de stock et le cycle de vie complet du QR code sans exposer ces données sensibles à l'ERP externe.
+\textbf{Interprétation générale :} Ce module relie la traçabilité d'importation (lots d'import et lots de produits) à l'entité unitaire \texttt{Produit} et à son code QR. Il porte les statuts de conformité, les états de stock et le cycle de vie du QR code, sans exposer ces données à l'ERP externe.
 
 \subsubsection*{5. Entrepôts et pièces justificatives}
 
-Entrepôts géolocalisés (synchronisés avec Dolibarr), affectation des produits aux entrepôts et pièces justificatives.
+Entrepôts géolocalisés (synchronisés avec Dolibarr), affectation des produits aux entrepôts et pièces justificatives (photos, factures) rattachées aux mouvements.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-entrepots-et-controle-d-inventaire.png}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/05-entrepots-pieces.png}
     \caption{\textit{Diagramme de classes -- Module 5 : Entrepôts et pièces justificatives}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce diagramme associe chaque \texttt{Entrepot} géolocalisé aux produits qui lui sont affectés et aux \texttt{PiecePreuve} (photographies, justificatifs) collectées sur le terrain. Les stocks par entrepôt sont mis à jour lors des ventes, distributions, retours et rebuts, tout ajustement conduisant à un stock négatif étant refusé.
+\textbf{Interprétation générale :} Chaque \texttt{Entrepot} géolocalisé est associé aux produits qui lui sont affectés et à son stock. Les pièces justificatives collectées sur le terrain (photographies, factures) sont rattachées aux mouvements correspondants.
 
 \subsubsection*{6. Distribution, bénéficiaires et projets}
 
-Distribution des produits aux ménages (gratuite ou subventionnée), bénéficiaires et projets rattachés aux ministères et bailleurs.
+Distribution des produits aux ménages (gratuite ou subventionnée), ménages bénéficiaires et projets rattachés aux ministères et bailleurs, avec quotas régionaux.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-distribution-beneficiaires-et-projets.png}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/06-distribution-projets.png}
     \caption{\textit{Diagramme de classes -- Module 6 : Distribution, bénéficiaires et projets}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce module articule les opérations de distribution terrain (gratuites ou subventionnées) avec les ménages bénéficiaires, les projets financés par les bailleurs ou ministères et les preuves géolocalisées associées.
+\textbf{Interprétation générale :} Ce module articule les distributions terrain avec les ménages bénéficiaires, les projets financés et leurs régions, chaque région portant un quota de foyers et un compteur de réalisation, ainsi que les preuves géolocalisées associées.
 
-\subsubsection*{7. Alertes et anomalies}
+\subsubsection*{7. Ventes}
 
-Alertes de gravité et de couleur variables. Les références vers les autres modules sont stockées comme simples UUID (aucune relation ORM directe), d'où l'absence de relations entre classes dans ce diagramme.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-alertes-et-anomalies.png}
-    \caption{\textit{Diagramme de classes -- Module 7 : Alertes et anomalies}}
-\end{figure}
-
-\textbf{Interprétation générale :} Ce diagramme met en évidence l'indépendance technique du registre des alertes (\texttt{AlerteAnomalie}) : le référencement par UUID découplé permet de signaler et historiser toute anomalie (doublon QR, incohérence de données, incohérence GPS) sans créer de dépendance circulaire ORM.
-
-\subsubsection*{8. Audit}
-
-Journal d'audit des actions des utilisateurs.
+Ventes terrain en trois canaux : vente à un revendeur, vente à un ménage par l'agent terrain, vente à un ménage par le revendeur ; avec lignes de produits vendus, paiement, GPS et preuves.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-audit.png}
-    \caption{\textit{Diagramme de classes -- Module 8 : Audit}}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/07-ventes.png}
+    \caption{\textit{Diagramme de classes -- Module 7 : Ventes}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce module garantit la traçabilité et la non-répudiation des actions critiques réalisées dans le système en consignant l'auteur, l'horodatage, la nature de l'opération et les métadonnées associées.
+\textbf{Interprétation générale :} Ce diagramme modélise la vente et ses lignes de produits vendus pour les trois canaux de cession, avec le paiement, la position GPS et les preuves, en cohérence avec les produits et leurs codes QR.
 
-\subsubsection*{9. Ventes, retours et rebuts (conceptuel)}
+\subsubsection*{8. SAV : retours, rebuts et remplacements}
 
-Classes marquées \texttt{<<conceptuel>>} : elles complètent le modèle persistant pour couvrir les flux commerciaux et SAV de sortie ou réintégration.
+Retour en stock, mise au rebut et remplacement d'un produit, avec agent, entrepôt, GPS et preuves.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-ventes-retours-et-rebuts-conceptuel.png}
-    \caption{\textit{Diagramme de classes -- Module 9 : Ventes, retours et rebuts (conceptuel)}}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/08-sav.png}
+    \caption{\textit{Diagramme de classes -- Module 8 : SAV (retours, rebuts et remplacements)}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce diagramme conceptuel modélise les transactions de vente terrain par les revendeurs ainsi que les flux de retour en stock et de mise au rebut définitive, en assurant la cohérence avec les produits et leurs pièces justificatives.
+\textbf{Interprétation générale :} Les trois opérations SAV sont des mouvements indépendants : le retour réintègre le produit en stock, le rebut le retire définitivement et bloque son QR code, et le remplacement attribue un nouveau produit au bénéficiaire.
 
-\subsubsection*{10. Garanties et suivi d'usage (conceptuel)}
+\subsubsection*{9. Garanties et suivi d'usage}
 
-Garantie d'un produit pour un ménage bénéficiaire et suivi de l'usage après distribution.
+Garantie d'un produit remis à un bénéficiaire et fiches de suivi d'usage SAV (utilisation ou incident, sensibilisation, satisfaction).
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth,height=11cm,keepaspectratio]{pages/developpement/images/module-garanties-et-suivi-d-usage-conceptuel.png}
-    \caption{\textit{Diagramme de classes -- Module 10 : Garanties et suivi d'usage (conceptuel)}}
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/09-garanties-suivi-usage.png}
+    \caption{\textit{Diagramme de classes -- Module 9 : Garanties et suivi d'usage}}
 \end{figure}
 
-\textbf{Interprétation générale :} Ce dernier module conceptuel relie la couverture de garantie d'un mois activée à la remise au bénéficiaire aux fiches de suivi d'usage SAV (sensibilisation, utilisation, incidents et satisfaction), clôturant ainsi le cycle de vie complet de l'équipement.
+\textbf{Interprétation générale :} Ce module relie la garantie activée à la remise du produit aux fiches de suivi d'usage (sensibilisation, utilisation ou incident, satisfaction), qui clôturent le cycle de vie de l'équipement.
+
+\subsubsection*{10. Alertes et anomalies}
+
+Registre des anomalies et alertes de gravité et de couleur variables. Les références vers les autres modules sont stockées comme simples UUID, d'où l'absence d'associations entre classes.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/10-alertes-anomalies.png}
+    \caption{\textit{Diagramme de classes -- Module 10 : Alertes et anomalies}}
+\end{figure}
+
+\textbf{Interprétation générale :} Le registre des alertes est techniquement indépendant : le référencement par UUID permet de signaler et d'historiser toute anomalie (doublon de QR code, preuve manquante, dépassement de quota, incident d'usage) sans dépendance circulaire.
+
+\subsubsection*{11. Audit et notifications}
+
+Journal d'audit des actions des utilisateurs et notifications adressées aux utilisateurs.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/class/11-audit-notifications.png}
+    \caption{\textit{Diagramme de classes -- Module 11 : Audit et notifications}}
+\end{figure}
+
+\textbf{Interprétation générale :} Ce module garantit la traçabilité et la non-répudiation des actions critiques en consignant l'auteur, l'horodatage, la nature de l'opération et ses métadonnées, et gère les notifications adressées aux utilisateurs.
 
 % ==========================================
-% II.9 CONCEPTION DES MÉCANISMES DE CONTRÔLE, VALIDATION ET ANOMALIES
+% II.9 MODÉLISATION DES PROCESSUS : DIAGRAMMES D'ACTIVITÉ
+% ==========================================
+
+\subsection{Modélisation des processus : diagrammes d'activité}
+
+À chaque diagramme de cas d'utilisation correspond un diagramme d'activité qui décrit le déroulement détaillé de la fonctionnalité. Le déroulement de chaque diagramme est établi à partir du code de l'API ; les décisions reprennent les contrôles réellement présents (stock, statut du QR code, quota de la région, etc.). La notation UML utilisée comprend le nœud initial, les actions, les décisions et fusions, les barres de synchronisation pour les traitements parallèles et un nœud final pour chaque fin de flux.
+
+\subsubsection*{1. Génération des QR codes (plateforme web)}
+
+Prévisualisation en mémoire, génération transactionnelle du lot, puis contrôle des doublons, blocage avec alerte, régénération ou export PDF.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/activite/f1-generation-qr.png}
+    \caption{\textit{Diagramme d'activité -- Fonctionnalité 1 : Génération des QR codes (plateforme web)}}
+\end{figure}
+
+\textbf{Interprétation générale :} La génération n'est autorisée que si la référence de lot est valide, si les numéros de série sont uniques et si aucun QR code n'existe déjà ; dans le cas contraire, une erreur est renvoyée. Une fois le lot enregistré en une seule transaction, le Superadmin choisit entre le contrôle des doublons, le blocage (avec motif, score de risque et alerte \texttt{DOUBLON\_QR}), la régénération (blocage de l'ancien QR et création du nouveau) et l'export PDF des étiquettes.
+
+\subsubsection*{2. Enregistrement des mouvements de produit (application mobile)}
+
+Vente, distribution ou opération SAV saisie sur le terrain avec GPS et photographies ; chaque mouvement met à jour le stock et émet un événement.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/activite/f2-mouvements.png}
+    \caption{\textit{Diagramme d'activité -- Fonctionnalité 2 : Enregistrement des mouvements de produit (application mobile)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Après capture du GPS et des photos, le déroulement dépend du type de mouvement. La vente enregistre ses lignes, passe le produit et le QR à \texttt{distribué}, signale l'anomalie \texttt{MANQUE\_PREUVE\_FACTURE} en l'absence de facture et se synchronise avec Dolibarr sans bloquer l'opération. La distribution contrôle le stock, le QR actif, le projet, le ménage et le quota de la région avant d'être enregistrée, puis décrémente le stock (anomalie \texttt{STOCK\_NEGATIF} si le stock devient négatif). Le retour réintègre le produit en stock, le rebut le réforme et bloque son QR, et le remplacement exige un prix si le produit n'est plus sous garantie.
+
+\subsubsection*{3. Gestion des anomalies et alertes (plateforme web)}
+
+Détection d'une anomalie, définition de la gravité et du score de risque, génération de l'alerte, puis consultation et traitement.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/activite/f3-anomalies.png}
+    \caption{\textit{Diagramme d'activité -- Fonctionnalité 3 : Gestion des anomalies et alertes (plateforme web)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Une alerte \texttt{DOUBLON\_QR} déjà ouverte ou en cours pour un même QR code est réutilisée au lieu d'être dupliquée. Sinon, le système définit la gravité, en déduit la couleur et le score de risque, enregistre l'alerte au statut \texttt{ouverte} et lance en parallèle les traitements associés, notamment la journalisation dans l'audit.
+
+\subsubsection*{4. Consultation des produits et historiques}
+
+\subsubsection*{4.1 Plateforme web}
+
+Traçabilité d'un produit par numéro de série, historique des mouvements, vérification des mouvements et galerie des preuves.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/activite/f4-1-consultation-web.png}
+    \caption{\textit{Diagramme d'activité -- Fonctionnalité 4.1 : Consultation des produits et historiques (plateforme web)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Après vérification du rôle de l'utilisateur, quatre consultations sont possibles : la traçabilité d'un produit par numéro de série, l'historique des mouvements (filtré, paginé et exportable en CSV, dans le périmètre de l'utilisateur), la vérification des mouvements avec leurs statuts, anomalies et détail, et la galerie des preuves photographiques, dont l'accès est refusé à tout utilisateur autre que le Superadmin.
+
+\subsubsection*{4.2 Application mobile}
+
+Recherche d'un produit par saisie ou scan du QR code, puis consultation de sa fiche et de son historique.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/activite/f4-2-consultation-mobile.png}
+    \caption{\textit{Diagramme d'activité -- Fonctionnalité 4.2 : Consultation des produits (application mobile)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Le produit est recherché par numéro de série ou scan du QR code ; s'il est introuvable, le message « aucun résultat » s'affiche. Sinon, la fiche locale est chargée et, si le produit est synchronisé avec Dolibarr, enrichie par la fiche Dolibarr (avec mise en cache), puis l'historique des mouvements peut être affiché à la demande.
+
+\subsubsection*{5. Tableau de bord et cartographie (plateforme web)}
+
+Affichage des indicateurs selon le profil, cartographie des mouvements et rapport unifié.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/activite/f5-dashboard-cartographie.png}
+    \caption{\textit{Diagramme d'activité -- Fonctionnalité 5 : Tableau de bord et cartographie (plateforme web)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Selon le rôle, le système construit les vues entreprise et institutionnelle en parallèle pour le Superadmin, ou calcule les indicateurs propres au Responsable entreprise (stock, ventes du mois, chiffre d'affaires, distributions, QR codes actifs, taux d'atteinte) ou au Ministère (projets actifs, quota, distributions réalisées, reste à distribuer, taux d'avancement). La cartographie, filtrable par région, positionne les mouvements par GPS ou par région, et le rapport unifié peut être exporté en CSV, XLSX ou PDF.
+
+% ==========================================
+% II.10 MODÉLISATION DES INTERACTIONS : DIAGRAMMES DE SÉQUENCE
+% ==========================================
+
+\subsection{Modélisation des interactions : diagrammes de séquence}
+
+Les diagrammes de séquence détaillent les échanges entre l'utilisateur, l'interface (plateforme web ou application mobile), l'API, les services métier, la base de données PHAOS et Dolibarr API pour chacune des fonctionnalités modélisées en cas d'utilisation. Pour rester lisibles, les diagrammes les plus volumineux sont divisés en deux. Les échanges sont établis à partir de ce qui est effectivement codé dans l'API (contrôleurs, services, événements) et dans les applications web et mobile : les noms de messages correspondent aux routes et méthodes réelles, et les blocs \texttt{alt} et \texttt{opt} représentent les branches présentes dans le code.
+
+\subsubsection*{1. Génération des QR codes (plateforme web)}
+
+\subsubsection*{1.1 Prévisualisation et génération d'un lot}
+
+Le Superadmin prévisualise puis génère un lot de QR codes à partir de numéros de série.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s1-1-generation-lot.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 1.1 : Prévisualisation et génération d'un lot de QR codes}}
+\end{figure}
+
+\textbf{Interprétation générale :} La prévisualisation (\texttt{POST /qrcodes/preview-batch}) calcule en mémoire les charges utiles signées (HMAC) et les compare aux QR codes existants, sans aucune écriture. La validation (\texttt{POST /qrcodes/generate-batch}) charge les produits par numéro de série, génère pour chacun la charge utile et l'image PNG, sauvegarde l'image, puis enregistre tous les QR codes au statut \texttt{non attribué} dans une seule transaction. Les numéros de série inconnus sont signalés dans le résultat.
+
+\subsubsection*{1.2 Contrôle, blocage, régénération et export}
+
+Le Superadmin vérifie les doublons, bloque ou régénère un QR code, ou exporte les étiquettes.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s1-2-controle-blocage.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 1.2 : Contrôle, blocage, régénération et export des QR codes}}
+\end{figure}
+
+\textbf{Interprétation générale :} Quatre branches sont possibles : la vérification des doublons (sains, doublons, anomalies) ; le blocage d'un QR avec motif, score de risque du produit à 1 et déclenchement d'une alerte rouge \texttt{DOUBLON\_QR} ; la régénération, qui bloque l'ancien QR, génère et enregistre le nouveau au statut \texttt{non attribué} et passe l'alerte au statut \textit{en cours} ; et l'export d'une planche d'étiquettes au format PDF.
+
+\subsubsection*{2. Enregistrement des mouvements de produit (application mobile)}
+
+\subsubsection*{2.1 Vente}
+
+L'agent terrain ou le revendeur enregistre une vente depuis l'application mobile.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s2-1-vente.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 2.1 : Enregistrement d'une vente (application mobile)}}
+\end{figure}
+
+\textbf{Interprétation générale :} L'application capture le GPS, joint les photos et la facture, puis appelle la route correspondant au canal (vente à un revendeur, à un ménage par l'agent, ou à un ménage par le revendeur). Si aucun produit n'est trouvé, une erreur 400 est renvoyée. Sinon, la vente et ses lignes sont enregistrées dans une transaction, le produit et le QR passent à \texttt{distribué}, les photos sont conservées comme preuves et l'anomalie de preuve de facture manquante est enregistrée le cas échéant. L'événement de vente validée est émis et la synchronisation avec Dolibarr s'effectue sans bloquer l'opération.
+
+\subsubsection*{2.2 Distribution et SAV}
+
+L'agent terrain enregistre une distribution ou une opération de service après-vente.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s2-2-distribution-sav.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 2.2 : Enregistrement d'une distribution ou d'une opération SAV (application mobile)}}
+\end{figure}
+
+\textbf{Interprétation générale :} La distribution contrôle le produit en stock, le QR actif, le projet, le ménage et le quota de la région ; en cas d'échec, une erreur (409, 400 ou 404) est renvoyée. En cas de succès, la distribution et ses preuves sont enregistrées, le stock de l'entrepôt est décrémenté, une anomalie est créée en cas d'écart de quota ou de stock insuffisant, et la synchronisation Dolibarr passe de \textit{en attente} à \textit{synchronisée}. Le retour réintègre le produit en stock et réactive son QR, le rebut le retire définitivement, et le remplacement attribue un nouveau produit. Chaque mouvement émet l'événement \texttt{stock.mouvement}.
+
+\subsubsection*{3. Gestion des anomalies et alertes (plateforme web)}
+
+\subsubsection*{3.1 Détection et génération de l'alerte}
+
+Un service métier détecte une anomalie qui donne lieu à une alerte.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s3-1-detection-alerte.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 3.1 : Détection d'une anomalie et génération de l'alerte}}
+\end{figure}
+
+\textbf{Interprétation générale :} Un service métier (QR, ventes, distributions) déclenche l'enregistrement d'une anomalie. Si une alerte de doublon de QR est déjà ouverte ou en cours, elle est réutilisée. Sinon, le service définit la gravité (critique rouge, élevée orange ou moyenne jaune), enregistre l'alerte avec son score de risque au statut \texttt{ouverte}, journalise l'événement dans l'audit, diffuse l'alerte en temps réel au Superadmin par WebSocket et émet l'événement \texttt{anomalie.detectee} destiné aux notifications.
+
+\subsubsection*{3.2 Consultation et traitement}
+
+Le Superadmin et le Responsable entreprise consultent les alertes ; le Superadmin les traite.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s3-2-traitement-alertes.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 3.2 : Consultation et traitement des alertes}}
+\end{figure}
+
+\textbf{Interprétation générale :} Les alertes sont listées avec des filtres de statut et de couleur, triées par gravité puis par date. Le Superadmin peut changer le statut (ouverte, en cours, résolue) ou traiter l'anomalie ; la date de résolution est alors enregistrée, la mise à jour est diffusée en temps réel et les événements correspondants sont émis. Le Responsable entreprise dispose d'un accès en lecture.
+
+\subsubsection*{4. Consultation des produits et historiques}
+
+\subsubsection*{4.1.1 Traçabilité et historique (plateforme web)}
+
+Consultation de la traçabilité d'un produit et du journal des mouvements.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s4-1-1-tracabilite.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 4.1.1 : Traçabilité et historique des mouvements (plateforme web)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Après vérification du rôle, la traçabilité d'un produit (Superadmin, Responsable entreprise) charge le produit et ses mouvements à partir du numéro de série. L'historique des mouvements (Superadmin, Responsable entreprise, Ministère) applique le périmètre de l'utilisateur, filtre et pagine le journal, et peut être exporté en CSV.
+
+\subsubsection*{4.1.2 Vérification et preuves (plateforme web)}
+
+Vérification des mouvements et consultation de la galerie des preuves photographiques.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s4-1-2-verification-preuves.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 4.1.2 : Vérification des mouvements et galerie des preuves}}
+\end{figure}
+
+\textbf{Interprétation générale :} La vérification liste les ventes, distributions, retours et rebuts avec leur statut et leurs anomalies, et permet d'afficher le détail d'un mouvement. La galerie des preuves photographiques, réservée au Superadmin, liste les photos selon des filtres et permet d'afficher chaque fichier.
+
+\subsubsection*{4.2 Application mobile}
+
+Recherche et consultation d'une fiche produit depuis l'application mobile.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s4-2-consultation-mobile.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 4.2 : Consultation des produits (application mobile)}}
+\end{figure}
+
+\textbf{Interprétation générale :} La recherche porte sur un numéro de série, même partiel, ou sur le QR code. Après sélection d'un produit, la fiche locale et la situation du produit sont chargées ; si le produit est synchronisé avec Dolibarr, la fiche descriptive Dolibarr est récupérée (avec cache), sinon la fiche locale seule est utilisée. L'historique des mouvements du produit peut ensuite être consulté à la demande.
+
+\subsubsection*{5. Tableau de bord et cartographie (plateforme web)}
+
+\subsubsection*{5.1 Tableau de bord et indicateurs}
+
+Affichage des indicateurs selon le profil de l'utilisateur.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s5-1-indicateurs.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 5.1 : Tableau de bord et indicateurs (plateforme web)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Selon le rôle, le contrôleur appelle la vue correspondante : le Superadmin obtient la construction des vues entreprise et institutionnelle à l'échelle globale, le Responsable entreprise obtient ses indicateurs (stock total, ventes récentes, taux d'atteinte) et le Ministère les siens (reste à distribuer, taux d'avancement).
+
+\subsubsection*{5.2 Cartographie et rapport unifié}
+
+Consultation de la carte des mouvements et du rapport unifié.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/sequence/s5-2-cartographie-rapport.png}
+    \caption{\textit{Diagramme de séquence -- Fonctionnalité 5.2 : Cartographie et rapport unifié (plateforme web)}}
+\end{figure}
+
+\textbf{Interprétation générale :} La cartographie, filtrable par région, restitue les mouvements (ventes, distributions, SAV) sous forme de points positionnés par GPS mobile ou, à défaut, par région. Le rapport unifié agrège les indicateurs et peut être exporté aux formats CSV, XLSX ou PDF.
+
+% ==========================================
+% II.11 DIAGRAMMES DE DÉPLOIEMENT
+% ==========================================
+
+\subsection{Diagrammes de déploiement}
+
+Le déploiement de PHAOS TRACE est présenté en trois diagrammes selon la cible : l'application mobile compilée en APK Android, la plateforme web hébergée sur le serveur Alapandas, et le serveur qui héberge Dolibarr, MariaDB et l'API PHAOS TRACE. Dans la notation UML utilisée, les nœuds représentent les appareils et serveurs, les artefacts les livrables déployés, et les liens indiquent le protocole et, lorsqu'il est connu, le port.
+
+\subsubsection*{1. Application mobile (APK Android)}
+
+L'application \textbf{COOKTRACE} (Expo / React Native) est compilée en \textbf{APK} et installée sur le smartphone Android de l'agent terrain, du revendeur, du Responsable produit et du Responsable entreprise. Les données saisies hors connexion sont stockées dans une base \textbf{SQLite} locale puis synchronisées avec l'API ; l'appareil photo et le GPS fournissent les preuves de mouvement.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/deploiement/d1-mobile-apk.png}
+    \caption{\textit{Diagramme de déploiement -- 1 : Application mobile (APK Android)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Le smartphone embarque l'application, sa base locale et ses capteurs, et communique avec l'API en HTTPS / REST avec authentification par jeton JWT.
+
+\subsubsection*{2. Plateforme web (serveur Alapandas)}
+
+L'application \textbf{React} est compilée par \texttt{vite build} et le dossier généré est hébergé sur le serveur \textbf{Alapandas}. Le navigateur télécharge l'application, puis communique directement avec l'API (REST, cookie de rafraîchissement HttpOnly, WebSocket pour les alertes en temps réel) et avec un serveur de tuiles OpenStreetMap pour le fond de carte.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/deploiement/d2-web-alapandas.png}
+    \caption{\textit{Diagramme de déploiement -- 2 : Plateforme web (serveur Alapandas)}}
+\end{figure}
+
+\textbf{Interprétation générale :} Le serveur Alapandas ne sert que les fichiers statiques de la plateforme ; la logique métier reste portée par l'API, dont l'adresse est fixée au moment du build.
+
+\subsubsection*{3. Dolibarr, MariaDB et API PHAOS TRACE}
+
+Un serveur héberge Dolibarr, MariaDB et l'API PHAOS TRACE (NestJS). \textbf{Nginx} avec \textbf{Let's Encrypt} (HTTPS, port 443) est l'unique point d'entrée depuis Internet. Dolibarr n'est pas exposé directement et les bases de données (MariaDB, PostgreSQL/PostGIS, Redis) ne sont accessibles que sur le réseau privé. L'API échange avec Dolibarr en REST avec la clé \texttt{DOLAPIKEY}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{pages/developpement/images/diagrammes_v2/deploiement/d3-dolibarr-api.png}
+    \caption{\textit{Diagramme de déploiement -- 3 : Dolibarr, MariaDB et API PHAOS TRACE}}
+\end{figure}
+
+\textbf{Interprétation générale :} Cette architecture isole les bases de données du réseau public et centralise la sécurité des accès sur Nginx, tandis que l'API s'appuie sur PostgreSQL/PostGIS pour les données de traçabilité et sur Redis pour le cache et les sessions.
+
+% ==========================================
+% II.12 CONCEPTION DES MÉCANISMES DE CONTRÔLE, VALIDATION ET ANOMALIES
 % ==========================================
 
 \subsection{Conception des mécanismes de contrôle, de validation et de gestion des anomalies}

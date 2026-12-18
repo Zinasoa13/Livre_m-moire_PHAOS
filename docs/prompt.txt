@@ -1,0 +1,5 @@
+passons maintenant au diagramme de déploiement à mettre dans le fichier encore à créer 'deploiement.md' dans le dossier @diagramme_final_v2/deploiement/ :
+
+* mobile je vais le builder en apk
+* dolibar je vais le déployer
+* le plateforme web je vais le déployer avec le serveur 'Alapandas'

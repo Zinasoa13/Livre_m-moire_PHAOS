@@ -30,30 +30,33 @@
 \contentsline {subsection}{\numberline {II.5}Analyse des processus métier et des flux de données}{27}{subsection.22}%
 \contentsline {subsection}{\numberline {II.6}Conception de l'architecture générale du système}{28}{subsection.23}%
 \contentsline {subsection}{\numberline {II.7}Modélisation des cas d'utilisation}{29}{subsection.24}%
-\contentsline {subsection}{\numberline {II.8}Modélisation des données et diagramme de classes}{34}{subsection.25}%
-\contentsline {subsection}{\numberline {II.9}Conception des mécanismes de contrôle, de validation et de gestion des anomalies}{43}{subsection.26}%
-\contentsline {section}{III. RÉALISATION}{46}{figure.caption.40}%
-\contentsline {subsection}{\numberline {III.1}Choix et présentation des outils et technologies}{46}{subsection.27}%
-\contentsline {paragraph}{TypeScript}{46}{paragraph*.41}%
-\contentsline {paragraph}{JavaScript}{46}{paragraph*.43}%
-\contentsline {paragraph}{NestJS}{47}{paragraph*.45}%
-\contentsline {paragraph}{React}{47}{paragraph*.47}%
-\contentsline {paragraph}{Vite}{48}{paragraph*.49}%
-\contentsline {paragraph}{React Native avec Expo}{48}{paragraph*.51}%
-\contentsline {paragraph}{Zustand}{49}{paragraph*.53}%
-\contentsline {paragraph}{TypeORM}{49}{paragraph*.55}%
-\contentsline {paragraph}{Socket.IO}{50}{paragraph*.57}%
-\contentsline {paragraph}{PostgreSQL avec PostGIS}{50}{paragraph*.59}%
-\contentsline {paragraph}{Redis}{51}{paragraph*.61}%
-\contentsline {paragraph}{Docker et Docker Compose}{51}{paragraph*.63}%
-\contentsline {paragraph}{pnpm}{52}{paragraph*.65}%
-\contentsline {paragraph}{Jest}{52}{paragraph*.67}%
-\contentsline {paragraph}{Dolibarr}{53}{paragraph*.69}%
-\contentsline {paragraph}{MariaDB}{53}{paragraph*.71}%
-\contentsline {subsection}{\numberline {III.2}Structure générale de l'application et architecture technique}{54}{subsection.28}%
-\contentsline {subsection}{\numberline {III.3}Tableaux de bord, reporting, gestion des accès et interopérabilité}{54}{subsection.29}%
-\contentsline {section}{IV. ÉVALUATION DU PROJET ET PERSPECTIVES}{55}{subsection.29}%
-\contentsline {subsection}{\numberline {IV.1}Étude des risques techniques, fonctionnels et organisationnels}{55}{subsection.30}%
-\contentsline {subsection}{\numberline {IV.2}Coût de mise en œuvre et estimation des ressources nécessaires}{56}{subsection.31}%
-\contentsline {subsection}{\numberline {IV.3}Limites de la solution réalisée}{56}{subsection.32}%
-\contentsline {subsection}{\numberline {IV.4}Perspectives d'évolution et améliorations envisageables}{57}{subsection.33}%
+\contentsline {subsection}{\numberline {II.8}Modélisation des données et diagramme de classes}{35}{subsection.25}%
+\contentsline {subsection}{\numberline {II.9}Modélisation des processus : diagrammes d'activité}{44}{subsection.26}%
+\contentsline {subsection}{\numberline {II.10}Modélisation des interactions : diagrammes de séquence}{50}{subsection.27}%
+\contentsline {subsection}{\numberline {II.11}Diagrammes de déploiement}{60}{subsection.28}%
+\contentsline {subsection}{\numberline {II.12}Conception des mécanismes de contrôle, de validation et de gestion des anomalies}{63}{subsection.29}%
+\contentsline {section}{III. RÉALISATION}{66}{figure.caption.63}%
+\contentsline {subsection}{\numberline {III.1}Choix et présentation des outils et technologies}{66}{subsection.30}%
+\contentsline {paragraph}{TypeScript}{66}{paragraph*.64}%
+\contentsline {paragraph}{JavaScript}{66}{paragraph*.66}%
+\contentsline {paragraph}{NestJS}{67}{paragraph*.68}%
+\contentsline {paragraph}{React}{67}{paragraph*.70}%
+\contentsline {paragraph}{Vite}{68}{paragraph*.72}%
+\contentsline {paragraph}{React Native avec Expo}{68}{paragraph*.74}%
+\contentsline {paragraph}{Zustand}{69}{paragraph*.76}%
+\contentsline {paragraph}{TypeORM}{69}{paragraph*.78}%
+\contentsline {paragraph}{Socket.IO}{70}{paragraph*.80}%
+\contentsline {paragraph}{PostgreSQL avec PostGIS}{70}{paragraph*.82}%
+\contentsline {paragraph}{Redis}{71}{paragraph*.84}%
+\contentsline {paragraph}{Docker et Docker Compose}{71}{paragraph*.86}%
+\contentsline {paragraph}{pnpm}{72}{paragraph*.88}%
+\contentsline {paragraph}{Jest}{72}{paragraph*.90}%
+\contentsline {paragraph}{Dolibarr}{73}{paragraph*.92}%
+\contentsline {paragraph}{MariaDB}{73}{paragraph*.94}%
+\contentsline {subsection}{\numberline {III.2}Structure générale de l'application et architecture technique}{74}{subsection.31}%
+\contentsline {subsection}{\numberline {III.3}Tableaux de bord, reporting, gestion des accès et interopérabilité}{74}{subsection.32}%
+\contentsline {section}{IV. ÉVALUATION DU PROJET ET PERSPECTIVES}{75}{subsection.32}%
+\contentsline {subsection}{\numberline {IV.1}Étude des risques techniques, fonctionnels et organisationnels}{75}{subsection.33}%
+\contentsline {subsection}{\numberline {IV.2}Coût de mise en œuvre et estimation des ressources nécessaires}{76}{subsection.34}%
+\contentsline {subsection}{\numberline {IV.3}Limites de la solution réalisée}{76}{subsection.35}%
+\contentsline {subsection}{\numberline {IV.4}Perspectives d'évolution et améliorations envisageables}{77}{subsection.36}%

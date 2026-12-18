@@ -7,38 +7,61 @@
 \contentsline {figure}{\numberline {6}{\ignorespaces \textit {L'ADN de PHAOS : vision, mission et valeurs (source : cabinetphaos.com)}}}{11}{figure.caption.13}%
 \contentsline {figure}{\numberline {7}{\ignorespaces \textit {Chaîne de valeur de la plateforme PHAOS TRACE (source : PHAOS, 2026)}}}{15}{figure.caption.15}%
 \contentsline {figure}{\numberline {8}{\ignorespaces \textit {Architecture générale en quatre couches du système PHAOS TRACE}}}{29}{figure.caption.22}%
-\contentsline {figure}{\numberline {9}{\ignorespaces \textit {Cas d'utilisation -- Module 1 : Génération et activation des QR codes}}}{30}{figure.caption.23}%
-\contentsline {figure}{\numberline {10}{\ignorespaces \textit {Cas d'utilisation -- Module 2 : Mouvements de sortie finale (ventes et distributions)}}}{31}{figure.caption.24}%
-\contentsline {figure}{\numberline {11}{\ignorespaces \textit {Cas d'utilisation -- Module 3 : Consultation des produits, lots et historiques}}}{32}{figure.caption.25}%
-\contentsline {figure}{\numberline {12}{\ignorespaces \textit {Cas d'utilisation -- Module 4 : Tableau de bord, KPI et cartographie}}}{33}{figure.caption.26}%
-\contentsline {figure}{\numberline {13}{\ignorespaces \textit {Vue d'ensemble des modules du modèle de données PHAOS TRACE}}}{34}{figure.caption.27}%
-\contentsline {figure}{\numberline {14}{\ignorespaces \textit {Diagramme de classes -- Module 1 : Identité et accès}}}{35}{figure.caption.28}%
-\contentsline {figure}{\numberline {15}{\ignorespaces \textit {Diagramme de classes -- Module 2 : Organisations}}}{36}{figure.caption.29}%
-\contentsline {figure}{\numberline {16}{\ignorespaces \textit {Diagramme de classes -- Module 3 : Abonnements}}}{37}{figure.caption.30}%
-\contentsline {figure}{\numberline {17}{\ignorespaces \textit {Diagramme de classes -- Module 4 : Produits, lots et codes QR}}}{38}{figure.caption.31}%
-\contentsline {figure}{\numberline {18}{\ignorespaces \textit {Diagramme de classes -- Module 5 : Entrepôts et pièces justificatives}}}{39}{figure.caption.32}%
-\contentsline {figure}{\numberline {19}{\ignorespaces \textit {Diagramme de classes -- Module 6 : Distribution, bénéficiaires et projets}}}{40}{figure.caption.33}%
-\contentsline {figure}{\numberline {20}{\ignorespaces \textit {Diagramme de classes -- Module 7 : Alertes et anomalies}}}{40}{figure.caption.34}%
-\contentsline {figure}{\numberline {21}{\ignorespaces \textit {Diagramme de classes -- Module 8 : Audit}}}{41}{figure.caption.35}%
-\contentsline {figure}{\numberline {22}{\ignorespaces \textit {Diagramme de classes -- Module 9 : Ventes, retours et rebuts (conceptuel)}}}{42}{figure.caption.36}%
-\contentsline {figure}{\numberline {23}{\ignorespaces \textit {Diagramme de classes -- Module 10 : Garanties et suivi d'usage (conceptuel)}}}{43}{figure.caption.37}%
-\contentsline {figure}{\numberline {24}{\ignorespaces \textit {Schéma du mécanisme de contrôle automatique et de classement par gravité}}}{44}{figure.caption.38}%
-\contentsline {figure}{\numberline {25}{\ignorespaces \textit {Schéma du mécanisme de validation hybride}}}{44}{figure.caption.39}%
-\contentsline {figure}{\numberline {26}{\ignorespaces \textit {Schéma du mécanisme de gestion et de résolution des anomalies}}}{45}{figure.caption.40}%
-\contentsline {figure}{\numberline {27}{\ignorespaces \textit {Logo de TypeScript (source : \url {https://www.typescriptlang.org/})}}}{46}{figure.caption.42}%
-\contentsline {figure}{\numberline {28}{\ignorespaces \textit {Logo de JavaScript (source : \url {https://developer.mozilla.org/fr/docs/Web/JavaScript})}}}{46}{figure.caption.44}%
-\contentsline {figure}{\numberline {29}{\ignorespaces \textit {Logo de NestJS (source : \url {https://nestjs.com/})}}}{47}{figure.caption.46}%
-\contentsline {figure}{\numberline {30}{\ignorespaces \textit {Logo de React (source : \url {https://react.dev/})}}}{47}{figure.caption.48}%
-\contentsline {figure}{\numberline {31}{\ignorespaces \textit {Logo de Vite (source : \url {https://vite.dev/})}}}{48}{figure.caption.50}%
-\contentsline {figure}{\numberline {32}{\ignorespaces \textit {Logos de React Native et Expo (sources : \url {https://reactnative.dev/} et \url {https://expo.dev/})}}}{48}{figure.caption.52}%
-\contentsline {figure}{\numberline {33}{\ignorespaces \textit {Logo de Zustand (source : \url {https://zustand-demo.pmnd.rs/})}}}{49}{figure.caption.54}%
-\contentsline {figure}{\numberline {34}{\ignorespaces \textit {Logo de TypeORM (source : \url {https://typeorm.io/})}}}{49}{figure.caption.56}%
-\contentsline {figure}{\numberline {35}{\ignorespaces \textit {Logo de Socket.IO (source : \url {https://socket.io/})}}}{50}{figure.caption.58}%
-\contentsline {figure}{\numberline {36}{\ignorespaces \textit {Logos de PostgreSQL et PostGIS (sources : \url {https://www.postgresql.org/} et \url {https://postgis.net/})}}}{50}{figure.caption.60}%
-\contentsline {figure}{\numberline {37}{\ignorespaces \textit {Logo de Redis (source : \url {https://redis.io/})}}}{51}{figure.caption.62}%
-\contentsline {figure}{\numberline {38}{\ignorespaces \textit {Logo de Docker (source : \url {https://www.docker.com/})}}}{51}{figure.caption.64}%
-\contentsline {figure}{\numberline {39}{\ignorespaces \textit {Logo de pnpm (source : \url {https://pnpm.io/})}}}{52}{figure.caption.66}%
-\contentsline {figure}{\numberline {40}{\ignorespaces \textit {Logo de Jest (source : \url {https://jestjs.io/})}}}{52}{figure.caption.68}%
-\contentsline {figure}{\numberline {41}{\ignorespaces \textit {Logo de Dolibarr ERP/CRM (source : \url {https://www.dolibarr.org/})}}}{53}{figure.caption.70}%
-\contentsline {figure}{\numberline {42}{\ignorespaces \textit {Logo de MariaDB (source : \url {https://mariadb.org/})}}}{53}{figure.caption.72}%
-\contentsline {figure}{\numberline {43}{\ignorespaces \textit {Architecture technique globale de PHAOS TRACE et ses interfaces}}}{54}{figure.caption.73}%
+\contentsline {figure}{\numberline {9}{\ignorespaces \textit {Cas d'utilisation -- Fonctionnalité 1 : Génération des QR codes (plateforme web)}}}{30}{figure.caption.23}%
+\contentsline {figure}{\numberline {10}{\ignorespaces \textit {Cas d'utilisation -- Fonctionnalité 2 : Enregistrement des mouvements de produit (application mobile)}}}{31}{figure.caption.24}%
+\contentsline {figure}{\numberline {11}{\ignorespaces \textit {Cas d'utilisation -- Fonctionnalité 3 : Gestion des anomalies et alertes (plateforme web)}}}{32}{figure.caption.25}%
+\contentsline {figure}{\numberline {12}{\ignorespaces \textit {Cas d'utilisation -- Fonctionnalité 4.1 : Consultation des produits et historiques (plateforme web)}}}{33}{figure.caption.26}%
+\contentsline {figure}{\numberline {13}{\ignorespaces \textit {Cas d'utilisation -- Fonctionnalité 4.2 : Consultation des produits (application mobile)}}}{33}{figure.caption.27}%
+\contentsline {figure}{\numberline {14}{\ignorespaces \textit {Cas d'utilisation -- Fonctionnalité 5 : Tableau de bord et cartographie (plateforme web)}}}{34}{figure.caption.28}%
+\contentsline {figure}{\numberline {15}{\ignorespaces \textit {Vue d'ensemble des 11 modules du modèle de données PHAOS TRACE}}}{35}{figure.caption.29}%
+\contentsline {figure}{\numberline {16}{\ignorespaces \textit {Diagramme de classes -- Module 1 : Identité et accès}}}{36}{figure.caption.30}%
+\contentsline {figure}{\numberline {17}{\ignorespaces \textit {Diagramme de classes -- Module 2 : Organisations}}}{37}{figure.caption.31}%
+\contentsline {figure}{\numberline {18}{\ignorespaces \textit {Diagramme de classes -- Module 3 : Abonnements}}}{37}{figure.caption.32}%
+\contentsline {figure}{\numberline {19}{\ignorespaces \textit {Diagramme de classes -- Module 4 : Produits, lots et codes QR}}}{38}{figure.caption.33}%
+\contentsline {figure}{\numberline {20}{\ignorespaces \textit {Diagramme de classes -- Module 5 : Entrepôts et pièces justificatives}}}{39}{figure.caption.34}%
+\contentsline {figure}{\numberline {21}{\ignorespaces \textit {Diagramme de classes -- Module 6 : Distribution, bénéficiaires et projets}}}{40}{figure.caption.35}%
+\contentsline {figure}{\numberline {22}{\ignorespaces \textit {Diagramme de classes -- Module 7 : Ventes}}}{41}{figure.caption.36}%
+\contentsline {figure}{\numberline {23}{\ignorespaces \textit {Diagramme de classes -- Module 8 : SAV (retours, rebuts et remplacements)}}}{41}{figure.caption.37}%
+\contentsline {figure}{\numberline {24}{\ignorespaces \textit {Diagramme de classes -- Module 9 : Garanties et suivi d'usage}}}{42}{figure.caption.38}%
+\contentsline {figure}{\numberline {25}{\ignorespaces \textit {Diagramme de classes -- Module 10 : Alertes et anomalies}}}{43}{figure.caption.39}%
+\contentsline {figure}{\numberline {26}{\ignorespaces \textit {Diagramme de classes -- Module 11 : Audit et notifications}}}{44}{figure.caption.40}%
+\contentsline {figure}{\numberline {27}{\ignorespaces \textit {Diagramme d'activité -- Fonctionnalité 1 : Génération des QR codes (plateforme web)}}}{45}{figure.caption.41}%
+\contentsline {figure}{\numberline {28}{\ignorespaces \textit {Diagramme d'activité -- Fonctionnalité 2 : Enregistrement des mouvements de produit (application mobile)}}}{46}{figure.caption.42}%
+\contentsline {figure}{\numberline {29}{\ignorespaces \textit {Diagramme d'activité -- Fonctionnalité 3 : Gestion des anomalies et alertes (plateforme web)}}}{47}{figure.caption.43}%
+\contentsline {figure}{\numberline {30}{\ignorespaces \textit {Diagramme d'activité -- Fonctionnalité 4.1 : Consultation des produits et historiques (plateforme web)}}}{48}{figure.caption.44}%
+\contentsline {figure}{\numberline {31}{\ignorespaces \textit {Diagramme d'activité -- Fonctionnalité 4.2 : Consultation des produits (application mobile)}}}{49}{figure.caption.45}%
+\contentsline {figure}{\numberline {32}{\ignorespaces \textit {Diagramme d'activité -- Fonctionnalité 5 : Tableau de bord et cartographie (plateforme web)}}}{50}{figure.caption.46}%
+\contentsline {figure}{\numberline {33}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 1.1 : Prévisualisation et génération d'un lot de QR codes}}}{51}{figure.caption.47}%
+\contentsline {figure}{\numberline {34}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 1.2 : Contrôle, blocage, régénération et export des QR codes}}}{52}{figure.caption.48}%
+\contentsline {figure}{\numberline {35}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 2.1 : Enregistrement d'une vente (application mobile)}}}{52}{figure.caption.49}%
+\contentsline {figure}{\numberline {36}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 2.2 : Enregistrement d'une distribution ou d'une opération SAV (application mobile)}}}{53}{figure.caption.50}%
+\contentsline {figure}{\numberline {37}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 3.1 : Détection d'une anomalie et génération de l'alerte}}}{54}{figure.caption.51}%
+\contentsline {figure}{\numberline {38}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 3.2 : Consultation et traitement des alertes}}}{55}{figure.caption.52}%
+\contentsline {figure}{\numberline {39}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 4.1.1 : Traçabilité et historique des mouvements (plateforme web)}}}{56}{figure.caption.53}%
+\contentsline {figure}{\numberline {40}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 4.1.2 : Vérification des mouvements et galerie des preuves}}}{57}{figure.caption.54}%
+\contentsline {figure}{\numberline {41}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 4.2 : Consultation des produits (application mobile)}}}{58}{figure.caption.55}%
+\contentsline {figure}{\numberline {42}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 5.1 : Tableau de bord et indicateurs (plateforme web)}}}{59}{figure.caption.56}%
+\contentsline {figure}{\numberline {43}{\ignorespaces \textit {Diagramme de séquence -- Fonctionnalité 5.2 : Cartographie et rapport unifié (plateforme web)}}}{59}{figure.caption.57}%
+\contentsline {figure}{\numberline {44}{\ignorespaces \textit {Diagramme de déploiement -- 1 : Application mobile (APK Android)}}}{60}{figure.caption.58}%
+\contentsline {figure}{\numberline {45}{\ignorespaces \textit {Diagramme de déploiement -- 2 : Plateforme web (serveur Alapandas)}}}{61}{figure.caption.59}%
+\contentsline {figure}{\numberline {46}{\ignorespaces \textit {Diagramme de déploiement -- 3 : Dolibarr, MariaDB et API PHAOS TRACE}}}{62}{figure.caption.60}%
+\contentsline {figure}{\numberline {47}{\ignorespaces \textit {Schéma du mécanisme de contrôle automatique et de classement par gravité}}}{63}{figure.caption.61}%
+\contentsline {figure}{\numberline {48}{\ignorespaces \textit {Schéma du mécanisme de validation hybride}}}{64}{figure.caption.62}%
+\contentsline {figure}{\numberline {49}{\ignorespaces \textit {Schéma du mécanisme de gestion et de résolution des anomalies}}}{64}{figure.caption.63}%
+\contentsline {figure}{\numberline {50}{\ignorespaces \textit {Logo de TypeScript (source : \url {https://www.typescriptlang.org/})}}}{66}{figure.caption.65}%
+\contentsline {figure}{\numberline {51}{\ignorespaces \textit {Logo de JavaScript (source : \url {https://developer.mozilla.org/fr/docs/Web/JavaScript})}}}{66}{figure.caption.67}%
+\contentsline {figure}{\numberline {52}{\ignorespaces \textit {Logo de NestJS (source : \url {https://nestjs.com/})}}}{67}{figure.caption.69}%
+\contentsline {figure}{\numberline {53}{\ignorespaces \textit {Logo de React (source : \url {https://react.dev/})}}}{67}{figure.caption.71}%
+\contentsline {figure}{\numberline {54}{\ignorespaces \textit {Logo de Vite (source : \url {https://vite.dev/})}}}{68}{figure.caption.73}%
+\contentsline {figure}{\numberline {55}{\ignorespaces \textit {Logos de React Native et Expo (sources : \url {https://reactnative.dev/} et \url {https://expo.dev/})}}}{68}{figure.caption.75}%
+\contentsline {figure}{\numberline {56}{\ignorespaces \textit {Logo de Zustand (source : \url {https://zustand-demo.pmnd.rs/})}}}{69}{figure.caption.77}%
+\contentsline {figure}{\numberline {57}{\ignorespaces \textit {Logo de TypeORM (source : \url {https://typeorm.io/})}}}{69}{figure.caption.79}%
+\contentsline {figure}{\numberline {58}{\ignorespaces \textit {Logo de Socket.IO (source : \url {https://socket.io/})}}}{70}{figure.caption.81}%
+\contentsline {figure}{\numberline {59}{\ignorespaces \textit {Logos de PostgreSQL et PostGIS (sources : \url {https://www.postgresql.org/} et \url {https://postgis.net/})}}}{70}{figure.caption.83}%
+\contentsline {figure}{\numberline {60}{\ignorespaces \textit {Logo de Redis (source : \url {https://redis.io/})}}}{71}{figure.caption.85}%
+\contentsline {figure}{\numberline {61}{\ignorespaces \textit {Logo de Docker (source : \url {https://www.docker.com/})}}}{71}{figure.caption.87}%
+\contentsline {figure}{\numberline {62}{\ignorespaces \textit {Logo de pnpm (source : \url {https://pnpm.io/})}}}{72}{figure.caption.89}%
+\contentsline {figure}{\numberline {63}{\ignorespaces \textit {Logo de Jest (source : \url {https://jestjs.io/})}}}{72}{figure.caption.91}%
+\contentsline {figure}{\numberline {64}{\ignorespaces \textit {Logo de Dolibarr ERP/CRM (source : \url {https://www.dolibarr.org/})}}}{73}{figure.caption.93}%
+\contentsline {figure}{\numberline {65}{\ignorespaces \textit {Logo de MariaDB (source : \url {https://mariadb.org/})}}}{73}{figure.caption.95}%
+\contentsline {figure}{\numberline {66}{\ignorespaces \textit {Architecture technique globale de PHAOS TRACE et ses interfaces}}}{74}{figure.caption.96}%
